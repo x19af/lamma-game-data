@@ -1,0 +1,1506 @@
+{
+  "id": "history",
+  "title": "التاريخ",
+  "questions": [
+    {
+      "id": "history-001",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "في أي عام هبطت أبولو 11 على سطح القمر، حاملة أول إنسانين وصلا إليه؟",
+      "answer": "1969م.",
+      "hint": "حدث ذلك في النصف الثاني من القرن العشرين خلال سباق الفضاء.",
+      "sourceLabel": "المتحف الوطني للطيران والفضاء — سميثسونيان",
+      "sourceUrl": "https://www.si.edu/spotlight/apollo-11",
+      "sourceNote": "هبط نيل أرمسترونغ وباز ألدرن على القمر في 20 يوليو 1969.",
+      "visualHint": [
+        "🚀",
+        "🌕"
+      ]
+    },
+    {
+      "id": "history-002",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "لأي إلهة أُقيم معبد البارثينون في أثينا؟",
+      "answer": "أثينا.",
+      "hint": "يحمل المعبد اسم المدينة التي شُيّد فيها.",
+      "sourceLabel": "المتحف البريطاني — مقدمة إلى البارثينون",
+      "sourceUrl": "https://www.britishmuseum.org/blog/introduction-parthenon-and-its-sculptures",
+      "sourceNote": "بُني البارثينون معبدًا مكرسًا للإلهة أثينا بارثينوس.",
+      "visualHint": [
+        "🏛️",
+        "🦉"
+      ]
+    },
+    {
+      "id": "history-003",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم المدينة التي حكم منها حمورابي، الملك المرتبط بمسلة القوانين الشهيرة؟",
+      "answer": "بابل.",
+      "hint": "كانت مركزًا سياسيًا مهمًا في بلاد الرافدين.",
+      "sourceLabel": "متحف المتروبوليتان للفنون — بابل القديمة",
+      "sourceUrl": "https://www.metmuseum.org/essays/the-isin-larsa-and-old-babylonian-periods-2004-1595-b-c",
+      "sourceNote": "اعتلى حمورابي عرش بابل وجعلها مركزًا سياسيًا لبلاد الرافدين.",
+      "visualHint": [
+        "🏺",
+        "📜"
+      ]
+    },
+    {
+      "id": "history-004",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "في أي سنة قبل الميلاد نُقشت الكتابة على حجر رشيد؟",
+      "answer": "196 ق.م.",
+      "hint": "يرتبط التاريخ بالعام الأول بعد تتويج بطليموس الخامس.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "يؤرخ المتحف النقوش على حجر رشيد إلى سنة 196 قبل الميلاد.",
+      "visualHint": [
+        "🪨",
+        "🔤"
+      ]
+    },
+    {
+      "id": "history-005",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "أي إمبراطورية قامت عواصمها المتعاقبة في موقع أنغكور الأثري بكمبوديا؟",
+      "answer": "إمبراطورية الخمير.",
+      "hint": "ترتبط بتاريخ كمبوديا وبمعابد مثل أنغكور وات.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — أنغكور",
+      "sourceUrl": "https://whc.unesco.org/en/list/668/",
+      "sourceNote": "تضم أنغكور بقايا عواصم مختلفة لإمبراطورية الخمير.",
+      "visualHint": [
+        "🏯",
+        "🌿"
+      ]
+    },
+    {
+      "id": "history-006",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "في عهد أي ملك خميري شُيّد معبد بنغ مياليا في القرن الثاني عشر؟",
+      "answer": "سوريافارمان الثاني.",
+      "hint": "يرتبط اسمه أيضًا ببناء معبد مشهور في منطقة أنغكور.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — معبد بنغ مياليا",
+      "sourceUrl": "https://whc.unesco.org/en/tentativelists/6457/",
+      "sourceNote": "تذكر القائمة الإرشادية لليونسكو أن المعبد بُني في عهد سوريافارمان الثاني.",
+      "visualHint": [
+        "🛕",
+        "👑"
+      ]
+    },
+    {
+      "id": "history-007",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم الكتابة التي استُخدمت في بلاد الرافدين ونُقشت على ألواح الطين؟",
+      "answer": "الكتابة المسمارية.",
+      "hint": "تأخذ اسمها من شكل العلامات الوتدية.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "يشرح المتحف تطور الكتابة المسمارية على ألواح الطين في بلاد الرافدين.",
+      "visualHint": [
+        "🧱",
+        "✍️"
+      ]
+    },
+    {
+      "id": "history-008",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي نهري بلاد الرافدين ارتبطا بنشوء المجتمعات الزراعية القديمة؟",
+      "answer": "دجلة والفرات.",
+      "hint": "يمرّان في المنطقة التي تحمل اسم «ما بين النهرين».",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "يعرض المتحف استقرار المجتمعات الزراعية بمحاذاة دجلة والفرات.",
+      "visualHint": [
+        "🌊",
+        "🌾"
+      ]
+    },
+    {
+      "id": "history-009",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم المدينة السومرية التي كانت من أكبر مدن جنوب بلاد الرافدين القديمة؟",
+      "answer": "أوروك.",
+      "hint": "برزت في الألفية الرابعة قبل الميلاد.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تسجل صفحة المتحف بروز أوروك بوصفها أكبر مدينة في تلك المرحلة.",
+      "visualHint": [
+        "🏙️",
+        "🏺"
+      ]
+    },
+    {
+      "id": "history-010",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "من الملك الذي وحّد أجزاء واسعة من بلاد الرافدين وأسس الإمبراطورية الأكدية؟",
+      "answer": "سرجون الأكدي.",
+      "hint": "ارتبط اسمه بمدينة أكد.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "يذكر المتحف أن سرجون وحّد بلاد الرافدين وشمال سوريا وأنشأ أول إمبراطورية.",
+      "visualHint": [
+        "👑",
+        "🗺️"
+      ]
+    },
+    {
+      "id": "history-011",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم المادة التي كانت تُكتب عليها كثير من النصوص المسمارية؟",
+      "answer": "ألواح الطين.",
+      "hint": "كانت العلامات تُضغط فيها بقلم قصبي.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تشرح صفحة المتحف نقش العلامات المسمارية على ألواح طينية.",
+      "visualHint": [
+        "🧱",
+        "✍️"
+      ]
+    },
+    {
+      "id": "history-012",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم المباني المدرّجة الشاهقة التي شيّدها سكان بلاد الرافدين قرب المعابد؟",
+      "answer": "الزقورات.",
+      "hint": "من أمثلتها منشآت مدينة أور.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "يصف المتحف الزقورات بأنها أبراج مدرجة من اللِبن تعلوها مزارات.",
+      "visualHint": [
+        "🛕",
+        "🪜"
+      ]
+    },
+    {
+      "id": "history-013",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي نهر ارتبطت به حضارة مصر القديمة؟",
+      "answer": "نهر النيل.",
+      "hint": "كان فيضانه السنوي يساعد على الزراعة.",
+      "sourceLabel": "Encyclopaedia Britannica — Ancient Civilizations",
+      "sourceUrl": "https://kids.britannica.com/students/article/ancient-civilization/272856",
+      "sourceNote": "تتناول المقالة الحضارة المصرية ونشأتها حول وادي النيل.",
+      "visualHint": [
+        "🌊",
+        "🌾"
+      ]
+    },
+    {
+      "id": "history-014",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم الكتابة التصويرية الشهيرة التي استخدمها المصريون القدماء؟",
+      "answer": "الهيروغليفية.",
+      "hint": "تظهر رموزها على جدران المعابد والمقابر.",
+      "sourceLabel": "Encyclopaedia Britannica — Ancient Civilizations",
+      "sourceUrl": "https://kids.britannica.com/students/article/ancient-civilization/272856",
+      "sourceNote": "تذكر المقالة الكتابة الهيروغليفية ضمن نظم الكتابة المصرية القديمة.",
+      "visualHint": [
+        "🪶",
+        "🏺"
+      ]
+    },
+    {
+      "id": "history-015",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي حضارة قديمة ازدهرت في وادي نهر السند، ومن مدنها موهينجو دارو؟",
+      "answer": "حضارة وادي السند.",
+      "hint": "امتد موطنها في أراضٍ تقع اليوم ضمن باكستان والهند.",
+      "sourceLabel": "Encyclopaedia Britannica — Ancient Civilizations",
+      "sourceUrl": "https://kids.britannica.com/students/article/ancient-civilization/272856",
+      "sourceNote": "تحدد المقالة حضارة وادي السند وموقعها ومدنها القديمة.",
+      "visualHint": [
+        "🏙️",
+        "🌾"
+      ]
+    },
+    {
+      "id": "history-016",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما النهر الصيني الذي ارتبط بإحدى الحضارات الصينية الأولى؟",
+      "answer": "النهر الأصفر (هوانغ خه).",
+      "hint": "اسمه الصيني يعني «النهر الأصفر».",
+      "sourceLabel": "Encyclopaedia Britannica — Ancient Civilizations",
+      "sourceUrl": "https://kids.britannica.com/students/article/ancient-civilization/272856",
+      "sourceNote": "تذكر المقالة وادي هوانغ خه بوصفه موطنًا لحضارة صينية مبكرة.",
+      "visualHint": [
+        "🌊",
+        "🟡"
+      ]
+    },
+    {
+      "id": "history-017",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم الجزيرة التي ازدهرت عليها حضارة مينوية في بحر إيجه؟",
+      "answer": "كريت.",
+      "hint": "هي أكبر جزر اليونان.",
+      "sourceLabel": "Encyclopaedia Britannica — Ancient Civilizations",
+      "sourceUrl": "https://kids.britannica.com/students/article/ancient-civilization/272856",
+      "sourceNote": "تشير المقالة إلى حضارة كريت ضمن الحضارات القديمة المستقلة.",
+      "visualHint": [
+        "🏝️",
+        "🌊"
+      ]
+    },
+    {
+      "id": "history-018",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم النهرين اللذين أعطيا بلاد الرافدين اسمها؟",
+      "answer": "دجلة والفرات.",
+      "hint": "تُترجم التسمية إلى «الأرض بين النهرين».",
+      "sourceLabel": "Encyclopaedia Britannica — Ancient Civilizations",
+      "sourceUrl": "https://kids.britannica.com/students/article/ancient-civilization/272856",
+      "sourceNote": "تضع صفحة المتحف نشأة مجتمعات بلاد الرافدين بين نهري دجلة والفرات.",
+      "visualHint": [
+        "🌊",
+        "🗺️"
+      ]
+    },
+    {
+      "id": "history-019",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "في أي مدينة إيطالية يقع الكولوسيوم؟",
+      "answer": "روما.",
+      "hint": "هو مدرّج أثري شهير في عاصمة إيطاليا الحالية.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "يعرّف سجل اليونسكو مركز روما التاريخي ومواقعه الأثرية.",
+      "visualHint": [
+        "🏟️",
+        "🏛️"
+      ]
+    },
+    {
+      "id": "history-020",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي شعب قديم بنى مدينة البتراء المنحوتة في الصخر؟",
+      "answer": "الأنباط.",
+      "hint": "ازدهرت المدينة في الأردن على طرق التجارة.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تصف اليونسكو البتراء بأنها مدينة نبطية أثرية.",
+      "visualHint": [
+        "🪨",
+        "🐪"
+      ]
+    },
+    {
+      "id": "history-021",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "في أي دولة تقع مدينة ماتشو بيتشو الأثرية؟",
+      "answer": "بيرو.",
+      "hint": "تقع في جبال الأنديز.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/274/",
+      "sourceNote": "سجل اليونسكو يحدد الموقع الأثري في بيرو ويربطه بحضارة الإنكا.",
+      "visualHint": [
+        "⛰️",
+        "🏛️"
+      ]
+    },
+    {
+      "id": "history-022",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي حضارة بنت مدينة ماتشو بيتشو؟",
+      "answer": "حضارة الإنكا.",
+      "hint": "كانت عاصمتها في منطقة كوسكو.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/274/",
+      "sourceNote": "تنسب اليونسكو الموقع إلى حضارة الإنكا في القرن الخامس عشر.",
+      "visualHint": [
+        "🦙",
+        "⛰️"
+      ]
+    },
+    {
+      "id": "history-023",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي مدينة مكسيكية قديمة تضم هرم الشمس وهرم القمر؟",
+      "answer": "تيوتيهواكان.",
+      "hint": "كانت من أكبر مدن أمريكا الوسطى القديمة.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/414/",
+      "sourceNote": "تصف اليونسكو الموقع الأثري ومعبدي الشمس والقمر.",
+      "visualHint": [
+        "🔺",
+        "🌄"
+      ]
+    },
+    {
+      "id": "history-024",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "في أي دولة تقع مدينة أنغكور الأثرية؟",
+      "answer": "كمبوديا.",
+      "hint": "تضم معابد الخمير، ومنها أنغكور وات.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/668/",
+      "sourceNote": "يعرض سجل اليونسكو مجمع أنغكور في كمبوديا.",
+      "visualHint": [
+        "🛕",
+        "🌿"
+      ]
+    },
+    {
+      "id": "history-025",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي معبد مصري قديم نُقل إلى جزيرة أغيلكيا بعد بناء السد العالي؟",
+      "answer": "معبد فيلة.",
+      "hint": "خُصص للإلهة إيزيس.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/88/",
+      "sourceNote": "تشرح اليونسكو إنقاذ معابد فيلة ونقلها إلى موقعها الحالي.",
+      "visualHint": [
+        "🛕",
+        "🚤"
+      ]
+    },
+    {
+      "id": "history-026",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أين يقع موقع المعمودية الأثري «المغطس» الذي تُعرّفه اليونسكو؟",
+      "answer": "على الضفة الشرقية لنهر الأردن.",
+      "hint": "يقع إلى الشمال من البحر الميت.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — موقع المعمودية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1446/",
+      "sourceNote": "تحدد اليونسكو الموقع على الضفة الشرقية لنهر الأردن، على بعد تسعة كيلومترات شمال البحر الميت.",
+      "visualHint": [
+        "🌊",
+        "🕊️"
+      ]
+    },
+    {
+      "id": "history-027",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم الجدار الدفاعي القديم الممتد في شمال الصين؟",
+      "answer": "سور الصين العظيم.",
+      "hint": "شُيّدت أجزاؤه عبر قرون لحماية الحدود الشمالية.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/438/",
+      "sourceNote": "تسجل اليونسكو سور الصين منشأة دفاعية ممتدة عبر أقاليم متعددة.",
+      "visualHint": [
+        "🧱",
+        "🛡️"
+      ]
+    },
+    {
+      "id": "history-028",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي مدينة قديمة في الأردن كانت عاصمة الأنباط؟",
+      "answer": "البتراء.",
+      "hint": "اسمها مرتبط بلون الصخور الوردية.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/326/",
+      "sourceNote": "تصف اليونسكو البتراء بأنها مركز المملكة النبطية.",
+      "visualHint": [
+        "🪨",
+        "🌹"
+      ]
+    },
+    {
+      "id": "history-029",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "في أي بلد يقع معبد بوروبودور البوذي؟",
+      "answer": "إندونيسيا.",
+      "hint": "يقع في جزيرة جاوة.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/592/",
+      "sourceNote": "تحدد صفحة اليونسكو موقع بوروبودور في جاوة الوسطى بإندونيسيا.",
+      "visualHint": [
+        "🛕",
+        "🌋"
+      ]
+    },
+    {
+      "id": "history-030",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي ملك بابلي ارتبط بمسلة القوانين الشهيرة؟",
+      "answer": "حمورابي.",
+      "hint": "حكم مدينة بابل في بلاد الرافدين.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تذكر صفحة المتروبوليتان أن حمورابي ملك بابل ارتبط بالمجموعة القانونية الشهيرة.",
+      "visualHint": [
+        "👑",
+        "🪨"
+      ]
+    },
+    {
+      "id": "history-031",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم حضارة أمريكا الوسطى التي بنت مدنًا مثل تيكال؟",
+      "answer": "حضارة المايا.",
+      "hint": "اشتهرت بالتقويم والكتابة الهرمية.",
+      "sourceLabel": "Encyclopaedia Britannica — Ancient Civilizations",
+      "sourceUrl": "https://kids.britannica.com/students/article/ancient-civilization/272856",
+      "sourceNote": "تورد الموسوعة حضارات أمريكا الوسطى ضمن الحضارات القديمة.",
+      "visualHint": [
+        "🌿",
+        "📜"
+      ]
+    },
+    {
+      "id": "history-032",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي موقع أثري في إنجلترا يضم دوائر حجرية ما قبل التاريخ؟",
+      "answer": "ستونهنج.",
+      "hint": "يقع في سهل سالزبري.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/373/",
+      "sourceNote": "تصف اليونسكو مجمع ستونهنج وآفبري بأنه يضم آثارًا ما قبل تاريخية.",
+      "visualHint": [
+        "🪨",
+        "🌾"
+      ]
+    },
+    {
+      "id": "history-033",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "في أي مدينة تركية تقع آثار طروادة؟",
+      "answer": "جناق قلعة (شمال غرب تركيا).",
+      "hint": "ارتبطت المدينة بحكايات حرب طروادة القديمة.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/849/",
+      "sourceNote": "تحدد اليونسكو موقع طروادة الأثري في شمال غرب تركيا.",
+      "visualHint": [
+        "🏺",
+        "🌊"
+      ]
+    },
+    {
+      "id": "history-034",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "في أي دولة تقع مدينة بومبي الرومانية التي دفنها ثوران بركاني؟",
+      "answer": "إيطاليا.",
+      "hint": "تقع قرب جبل فيزوف.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/829/",
+      "sourceNote": "تسجل اليونسكو بومبي وهيركولانيوم مدينتين رومانيّتين دفنهما ثوران فيزوف.",
+      "visualHint": [
+        "🌋",
+        "🏛️"
+      ]
+    },
+    {
+      "id": "history-035",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم البركان الذي دفن مدينة بومبي سنة 79م؟",
+      "answer": "فيزوف.",
+      "hint": "يرتفع قرب خليج نابولي.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/829/",
+      "sourceNote": "تذكر اليونسكو تدمير بومبي بفعل ثوران فيزوف سنة 79م.",
+      "visualHint": [
+        "🌋",
+        "💨"
+      ]
+    },
+    {
+      "id": "history-036",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "في أي دولة يقع موقع أهرامات الجيزة؟",
+      "answer": "مصر.",
+      "hint": "تضم المنطقة أهرامات خوفو وخفرع ومنقرع.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/86/",
+      "sourceNote": "تعرض اليونسكو منطقة الأهرامات ضمن ممفيس ومقبرتها في مصر.",
+      "visualHint": [
+        "🔺",
+        "🏜️"
+      ]
+    },
+    {
+      "id": "history-037",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي حضارة بنت مدينة تشيتشن إيتزا في شبه جزيرة يوكاتان؟",
+      "answer": "حضارة المايا.",
+      "hint": "يقع الموقع في المكسيك.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/483/",
+      "sourceNote": "تصف اليونسكو تشيتشن إيتزا مدينةً من حضارة المايا.",
+      "visualHint": [
+        "🗿",
+        "🌴"
+      ]
+    },
+    {
+      "id": "history-038",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم المعبد الشهير الذي شيّده الخمير في أنغكور؟",
+      "answer": "أنغكور وات.",
+      "hint": "يُعد من أكبر المجمعات الدينية التاريخية.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/668/",
+      "sourceNote": "تذكر صفحة اليونسكو معابد أنغكور ومنها أنغكور وات.",
+      "visualHint": [
+        "🛕",
+        "🌿"
+      ]
+    },
+    {
+      "id": "history-039",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي شعب قديم أنشأ موقع شاكو الثقافي في جنوب غرب الولايات المتحدة؟",
+      "answer": "شعوب بويبلو الأجداد.",
+      "hint": "ضم الموقع بيوتًا كبيرة ومراكز احتفالية.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/353/",
+      "sourceNote": "تنسب اليونسكو ثقافة شاكو إلى شعوب بويبلو الأجداد.",
+      "visualHint": [
+        "🏜️",
+        "🏠"
+      ]
+    },
+    {
+      "id": "history-040",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما النشاطان اللذان جعلَا وادي شاكو مركزًا إقليميًا إلى جانب المراسم؟",
+      "answer": "التجارة والسياسة.",
+      "hint": "كان للموقع دور عام يتجاوز السكن.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/353/",
+      "sourceNote": "تذكر اليونسكو أن شاكو كان مركزًا احتفاليًا وتجاريًا وسياسيًا بين 850 و1250م.",
+      "visualHint": [
+        "🛤️",
+        "🏛️"
+      ]
+    },
+    {
+      "id": "history-041",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم نظام الكتابة الذي طوّره سكان بلاد الرافدين القدماء؟",
+      "answer": "الكتابة المسمارية.",
+      "hint": "بدأت رموزه على ألواح طينية.",
+      "sourceLabel": "Encyclopaedia Britannica — Ancient Civilizations",
+      "sourceUrl": "https://kids.britannica.com/students/article/ancient-civilization/272856",
+      "sourceNote": "تشرح المقالة تطور الكتابة لدى حضارات بلاد الرافدين.",
+      "visualHint": [
+        "🧱",
+        "✍️"
+      ]
+    },
+    {
+      "id": "history-042",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "أي حضارة طوّرت مدنًا مخططة في وادي السند؟",
+      "answer": "حضارة وادي السند.",
+      "hint": "من مواقعها هارابا وموهينجو دارو.",
+      "sourceLabel": "Encyclopaedia Britannica — Ancient Civilizations",
+      "sourceUrl": "https://kids.britannica.com/students/article/ancient-civilization/272856",
+      "sourceNote": "تذكر المقالة مدن حضارة وادي السند ونظمها الحضرية.",
+      "visualHint": [
+        "🌾",
+        "🏙️"
+      ]
+    },
+    {
+      "id": "history-043",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم المنطقة التي ظهرت فيها الحضارة السومرية؟",
+      "answer": "جنوب بلاد الرافدين.",
+      "hint": "تقع في العراق الحالي.",
+      "sourceLabel": "Encyclopaedia Britannica — Ancient Civilizations",
+      "sourceUrl": "https://kids.britannica.com/students/article/ancient-civilization/272856",
+      "sourceNote": "تحدد المقالة بلاد الرافدين بوصفها موطنًا للحضارات الأولى.",
+      "visualHint": [
+        "🌾",
+        "🗺️"
+      ]
+    },
+    {
+      "id": "history-044",
+      "categoryId": "history",
+      "difficulty": "easy",
+      "question": "ما اسم النهر الذي قامت على ضفافه حضارات صينية مبكرة في الشمال؟",
+      "answer": "النهر الأصفر.",
+      "hint": "يعرف أيضًا باسم هوانغ خه.",
+      "sourceLabel": "Encyclopaedia Britannica — Ancient Civilizations",
+      "sourceUrl": "https://kids.britannica.com/students/article/ancient-civilization/272856",
+      "sourceNote": "تشير المقالة إلى وادي النهر الأصفر بالصين.",
+      "visualHint": [
+        "🌊",
+        "🟡"
+      ]
+    },
+    {
+      "id": "history-045",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "كم نظام كتابة يظهر على حجر رشيد؟",
+      "answer": "ثلاثة أنظمة كتابة.",
+      "hint": "تكررت الرسالة بثلاثة أشكال كتابية.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "نقش المرسوم بالهيروغليفية والديموطيقية واليونانية القديمة.",
+      "visualHint": [
+        "🪨",
+        "🔤"
+      ]
+    },
+    {
+      "id": "history-046",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اللغة التي مكّنت العلماء من قراءة مضمون حجر رشيد ومقارنته بالهيروغليفية؟",
+      "answer": "اليونانية القديمة.",
+      "hint": "كانت لغة مفهومة للباحثين في زمن فك الرموز.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "كان النص اليوناني مقروءًا وأسهم في فك الكتابة الهيروغليفية.",
+      "visualHint": [
+        "📜",
+        "🏛️"
+      ]
+    },
+    {
+      "id": "history-047",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "من العالم الفرنسي الذي أعلن خطوة حاسمة في فك رموز الهيروغليفية عام 1822؟",
+      "answer": "جان فرانسوا شامبليون.",
+      "hint": "أعلن اكتشافه في باريس.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "يذكر المتحف إعلان شامبليون اكتشافه في 27 سبتمبر 1822.",
+      "visualHint": [
+        "🇫🇷",
+        "🔤"
+      ]
+    },
+    {
+      "id": "history-048",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "في أي مدينة مصرية عُثر على حجر رشيد؟",
+      "answer": "رشيد.",
+      "hint": "عرفها الفرنسيون باسم روزيتا.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "يشرح المتحف اسم الحجر ومكان العثور عليه في مدينة رشيد.",
+      "visualHint": [
+        "🌊",
+        "🏺"
+      ]
+    },
+    {
+      "id": "history-049",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "أي ملك مصري ورد اسمه في المرسوم المنقوش على حجر رشيد؟",
+      "answer": "بطليموس الخامس.",
+      "hint": "حكم مصر في العصر البطلمي.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "النقش مرسوم رسمي يخص بطليموس الخامس.",
+      "visualHint": [
+        "👑",
+        "🏺"
+      ]
+    },
+    {
+      "id": "history-050",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "في أي سنة عُثر على حجر رشيد؟",
+      "answer": "1799م.",
+      "hint": "اكتُشف خلال الحملة الفرنسية على مصر.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "يؤرخ المتحف العثور على الحجر في رشيد إلى 1799.",
+      "visualHint": [
+        "⚓",
+        "📜"
+      ]
+    },
+    {
+      "id": "history-051",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم الخط المصري المتصل المستخدم في الحياة اليومية، الظاهر على حجر رشيد؟",
+      "answer": "الديموطيقية.",
+      "hint": "يعني الاسم «خط الشعب» تقريبًا.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "يسمي المتحف الخط الديموطيقي كتابة مصرية متصلة للاستعمال اليومي.",
+      "visualHint": [
+        "✍️",
+        "🏺"
+      ]
+    },
+    {
+      "id": "history-052",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم العالم الإنجليزي الذي أظهر أن بعض رموز الحجر تسجل أصوات اسم بطليموس؟",
+      "answer": "توماس يونغ.",
+      "hint": "كان من أوائل دارسي حجر رشيد في القرن التاسع عشر.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "يذكر المتحف إسهام توماس يونغ في قراءة اسم بطليموس صوتيًا.",
+      "visualHint": [
+        "🔬",
+        "📜"
+      ]
+    },
+    {
+      "id": "history-053",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "متى أُعلن دخول الولايات المتحدة الحرب العالمية الأولى ضد ألمانيا؟",
+      "answer": "عام 1917م.",
+      "hint": "طلب الرئيس وودرو ويلسون إعلان الحرب في أبريل.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "يسرد مكتب المؤرخ طلب ويلسون إعلان الحرب في 2 أبريل 1917.",
+      "visualHint": [
+        "🇺🇸",
+        "🪖"
+      ]
+    },
+    {
+      "id": "history-054",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم البرقية الألمانية التي ساهمت في تغيير الرأي العام الأمريكي قبل دخول الحرب العالمية الأولى؟",
+      "answer": "برقية زيمرمان.",
+      "hint": "اعترضتها الاستخبارات البريطانية.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "يشرح مكتب المؤرخ مضمون البرقية الموجهة إلى المكسيك وأثرها.",
+      "visualHint": [
+        "📨",
+        "🔐"
+      ]
+    },
+    {
+      "id": "history-055",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "إلى أي دولة حاولت ألمانيا استمالة المكسيك عبر برقية زيمرمان؟",
+      "answer": "المكسيك.",
+      "hint": "كان العرض الألماني يتضمن تحالفًا ضد الولايات المتحدة.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "تذكر الوثيقة أن ألمانيا طلبت دعم المكسيك في الحرب.",
+      "visualHint": [
+        "🇲🇽",
+        "🤝"
+      ]
+    },
+    {
+      "id": "history-056",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "من كان رئيس الولايات المتحدة عند دخولها الحرب العالمية الأولى؟",
+      "answer": "وودرو ويلسون.",
+      "hint": "قاد البلاد خلال الفترة 1913–1921.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "يورد المصدر أن ويلسون طلب من الكونغرس إعلان الحرب على ألمانيا.",
+      "visualHint": [
+        "🏛️",
+        "🇺🇸"
+      ]
+    },
+    {
+      "id": "history-057",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "في أي شهر من عام 1917 استأنفت ألمانيا حرب الغواصات غير المقيدة؟",
+      "answer": "فبراير.",
+      "hint": "سبق ذلك إعلان ألماني في نهاية يناير.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "يذكر مكتب المؤرخ استئناف الهجمات غير المقيدة في فبراير 1917.",
+      "visualHint": [
+        "🚢",
+        "❄️"
+      ]
+    },
+    {
+      "id": "history-058",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم التعهد الألماني الذي وعد بتقييد استهداف السفن بعد حادثة ساسكس؟",
+      "answer": "تعهد ساسكس.",
+      "hint": "أُعلن في مايو 1916.",
+      "sourceLabel": "المتحف البريطاني — حجر رشيد",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceNote": "يصف مكتب المؤرخ قبول ألمانيا شروط التعهد في 4 مايو 1916.",
+      "visualHint": [
+        "📜",
+        "🚢"
+      ]
+    },
+    {
+      "id": "history-059",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "أي مدينة يابانية تضم النصب التذكاري للسلام المعروف بقبة القنبلة الذرية؟",
+      "answer": "هيروشيما.",
+      "hint": "يُبقي المبنى ذكرى انفجار عام 1945.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/775/",
+      "sourceNote": "تسجل اليونسكو النصب التذكاري للسلام في هيروشيما.",
+      "visualHint": [
+        "🏙️",
+        "🕊️"
+      ]
+    },
+    {
+      "id": "history-060",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم المدينة اليابانية التي دمّرها انفجار نووي في 1945 قبل هيروشيما بثلاثة أيام؟",
+      "answer": "ناغازاكي.",
+      "hint": "تقع في جزيرة كيوشو.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "توثق مصادر التاريخ الرسمية استخدام القنبلة النووية على ناغازاكي في أغسطس 1945.",
+      "visualHint": [
+        "🏙️",
+        "💥"
+      ]
+    },
+    {
+      "id": "history-061",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "أي مدينة ألمانية ارتبطت بمحاكمة كبار قادة النظام النازي بعد الحرب العالمية الثانية؟",
+      "answer": "نورمبرغ.",
+      "hint": "عُقدت فيها محاكمات دولية شهيرة.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "يوثق متحف الهولوكوست الأمريكي المحاكمات التي انعقدت في نورمبرغ.",
+      "visualHint": [
+        "⚖️",
+        "🏛️"
+      ]
+    },
+    {
+      "id": "history-062",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "من القائد المقدوني الذي أسس إمبراطورية امتدت من اليونان إلى مصر وغرب آسيا؟",
+      "answer": "الإسكندر الأكبر.",
+      "hint": "هزم الإمبراطورية الفارسية الأخمينية.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تصف الموسوعة الفتوحات الواسعة للإسكندر الأكبر.",
+      "visualHint": [
+        "🐎",
+        "🗺️"
+      ]
+    },
+    {
+      "id": "history-063",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم المدينة المصرية التي أسسها الإسكندر الأكبر على ساحل البحر المتوسط؟",
+      "answer": "الإسكندرية.",
+      "hint": "أصبحت مركزًا للعلم والثقافة في العصور القديمة.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تذكر الموسوعة تأسيس الإسكندر مدينة الإسكندرية في مصر.",
+      "visualHint": [
+        "🌊",
+        "🏙️"
+      ]
+    },
+    {
+      "id": "history-064",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "من الملكة المصرية التي ارتبط اسمها بآخر حكم الأسرة البطلمية؟",
+      "answer": "كليوباترا السابعة.",
+      "hint": "كانت آخر حكام مصر البطالمة.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تؤرخ الموسوعة حكم كليوباترا السابعة ونهاية الحكم البطلمي.",
+      "visualHint": [
+        "👑",
+        "🐍"
+      ]
+    },
+    {
+      "id": "history-065",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم القائد القرطاجي الذي عبر جبال الألب لمواجهة روما؟",
+      "answer": "حنبعل.",
+      "hint": "قاد قوات قرطاج في الحرب البونيقية الثانية.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تذكر الموسوعة عبور حنبعل الألب بالفيلة والجيش.",
+      "visualHint": [
+        "🐘",
+        "⛰️"
+      ]
+    },
+    {
+      "id": "history-066",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "أي إمبراطورية قديمة جعلت مدينة قرطاج مركزًا لها؟",
+      "answer": "الإمبراطورية القرطاجية.",
+      "hint": "كانت منافسًا بحريًا لروما في غرب المتوسط.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تصف الموسوعة قرطاج دولةً وإمبراطورية في شمال أفريقيا.",
+      "visualHint": [
+        "⚓",
+        "🏛️"
+      ]
+    },
+    {
+      "id": "history-067",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "من القائد الروماني الذي اغتيل في مجلس الشيوخ سنة 44 ق.م؟",
+      "answer": "يوليوس قيصر.",
+      "hint": "اغتيل في يوم عُرف باسم «إيديس مارس».",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تسجل الموسوعة اغتيال قيصر في 15 مارس 44 ق.م.",
+      "visualHint": [
+        "🏛️",
+        "🗡️"
+      ]
+    },
+    {
+      "id": "history-068",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "أي إمبراطور روماني ارتبط ببناء جدار دفاعي في بريطانيا؟",
+      "answer": "هادريان.",
+      "hint": "يحمل الجدار اسمه ويمتد في شمال إنجلترا.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/430/",
+      "sourceNote": "تسجل اليونسكو جدار هادريان بوصفه حدًا دفاعيًا رومانيًا.",
+      "visualHint": [
+        "🧱",
+        "🛡️"
+      ]
+    },
+    {
+      "id": "history-069",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم الطريق التجاري القديم الذي ربط شرق آسيا بغربها؟",
+      "answer": "طريق الحرير.",
+      "hint": "لم يكن طريقًا واحدًا بل شبكة مسارات.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://en.unesco.org/silkroad/",
+      "sourceNote": "تعرض اليونسكو طرق الحرير شبكةً للتبادل عبر القارات.",
+      "visualHint": [
+        "🐫",
+        "🧵"
+      ]
+    },
+    {
+      "id": "history-070",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "أي إمبراطورية بنت مدينة برسبوليس الأثرية في إيران؟",
+      "answer": "الإمبراطورية الأخمينية الفارسية.",
+      "hint": "تأسست المدينة الملكية في عهد دارا الأول.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/114/",
+      "sourceNote": "تعرف اليونسكو برسبوليس عاصمةً احتفالية للأخمينيين.",
+      "visualHint": [
+        "🏛️",
+        "🦁"
+      ]
+    },
+    {
+      "id": "history-071",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم المدينة القديمة التي بناها الملك نبوخذنصر الثاني وارتبطت ببوابة عشتار؟",
+      "answer": "بابل.",
+      "hint": "تقع آثارها في العراق.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/278/",
+      "sourceNote": "تصف اليونسكو بابل وبقايا بوابة عشتار في الموقع الأثري.",
+      "visualHint": [
+        "🧱",
+        "🚪"
+      ]
+    },
+    {
+      "id": "history-072",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "أي ملك أمر بنقش مسلة النصر التي تسجل انتصارًا أكديًا على قبائل اللولّوبي؟",
+      "answer": "نارام سين.",
+      "hint": "كان حفيد سرجون الأكدي.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تعرض صفحة المتروبوليتان مسلة نارام سين وانتصاراته.",
+      "visualHint": [
+        "🗿",
+        "🏔️"
+      ]
+    },
+    {
+      "id": "history-073",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "من القائد المغولي الذي أسس إمبراطورية امتدت عبر أجزاء واسعة من آسيا؟",
+      "answer": "جنكيز خان.",
+      "hint": "وُلد باسم تيموجين.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تذكر الموسوعة توحيد المغول تحت قيادة جنكيز خان.",
+      "visualHint": [
+        "🐎",
+        "🏹"
+      ]
+    },
+    {
+      "id": "history-074",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم العاصمة التي أسسها المغول في الصين وجعلها مقرًا لحكمهم؟",
+      "answer": "دادو (بكين).",
+      "hint": "تعرف اليوم باسم بكين.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تذكر الموسوعة جعل قوبلاي خان دادو عاصمةً للصين المغولية.",
+      "visualHint": [
+        "🏙️",
+        "🏯"
+      ]
+    },
+    {
+      "id": "history-075",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "من الرحالة المغربي الذي دوّن رحلات واسعة عبر أفريقيا وآسيا؟",
+      "answer": "ابن بطوطة.",
+      "hint": "بدأ رحلته الكبرى من طنجة.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تصف الموسوعة رحلات ابن بطوطة التي امتدت عقودًا.",
+      "visualHint": [
+        "⛵",
+        "🧭"
+      ]
+    },
+    {
+      "id": "history-076",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم المعركة البحرية التي أوقفت التوسع العثماني في غرب المتوسط سنة 1571؟",
+      "answer": "معركة ليبانتو.",
+      "hint": "واجه فيها الأسطول العثماني تحالفًا أوروبيًا.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تؤرخ الموسوعة معركة ليبانتو البحرية سنة 1571.",
+      "visualHint": [
+        "⛵",
+        "⚔️"
+      ]
+    },
+    {
+      "id": "history-077",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "في أي عام سقطت القسطنطينية بيد العثمانيين؟",
+      "answer": "1453م.",
+      "hint": "كان السلطان محمد الثاني قائد الفتح.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تؤرخ الموسوعة فتح القسطنطينية عام 1453.",
+      "visualHint": [
+        "🏰",
+        "🌙"
+      ]
+    },
+    {
+      "id": "history-078",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم السلطان العثماني الذي فتح القسطنطينية؟",
+      "answer": "محمد الثاني (الفاتح).",
+      "hint": "كان في الحادية والعشرين عند الفتح.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تذكر الموسوعة فتحه القسطنطينية عام 1453.",
+      "visualHint": [
+        "👑",
+        "🏰"
+      ]
+    },
+    {
+      "id": "history-079",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "في أي عام بدأت الثورة الفرنسية باقتحام سجن الباستيل؟",
+      "answer": "1789م.",
+      "hint": "يوافق اقتحام الباستيل يوم 14 يوليو.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تسجل الموسوعة الثورة الفرنسية وحدث الباستيل في 1789.",
+      "visualHint": [
+        "🏰",
+        "🔥"
+      ]
+    },
+    {
+      "id": "history-080",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "ما اسم السجن الذي اقتحمه الثوار في باريس عام 1789؟",
+      "answer": "الباستيل.",
+      "hint": "كان رمزًا للسلطة الملكية.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تصف الموسوعة اقتحام الباستيل في بداية الثورة الفرنسية.",
+      "visualHint": [
+        "🏰",
+        "🔓"
+      ]
+    },
+    {
+      "id": "history-081",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "من القائد الفرنسي الذي هُزم في معركة واترلو عام 1815؟",
+      "answer": "نابليون بونابرت.",
+      "hint": "كانت معركته الأخيرة في بلجيكا الحالية.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تؤرخ الموسوعة هزيمة نابليون في واترلو سنة 1815.",
+      "visualHint": [
+        "🐎",
+        "⚔️"
+      ]
+    },
+    {
+      "id": "history-082",
+      "categoryId": "history",
+      "difficulty": "medium",
+      "question": "في أي عام أُلغيت تجارة الرقيق عبر الأطلسي في الإمبراطورية البريطانية؟",
+      "answer": "1807م.",
+      "hint": "سبق ذلك إلغاء العبودية في المستعمرات بعقود.",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "يؤرخ البرلمان البريطاني قانون إلغاء تجارة الرقيق لعام 1807.",
+      "visualHint": [
+        "🚢",
+        "⛓️"
+      ]
+    },
+    {
+      "id": "history-083",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "ما اسم الفترة التي شهدت بناء أوروك وظهور بدايات الكتابة المسمارية في جنوب بلاد الرافدين؟",
+      "answer": "فترة أوروك.",
+      "hint": "تؤرخ تقريبًا إلى الألفية الرابعة قبل الميلاد.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "يصنف المتحف فترة أوروك نحو 4000–3100 ق.م ويربطها بظهور المدن والكتابة.",
+      "visualHint": [
+        "🏙️",
+        "✍️"
+      ]
+    },
+    {
+      "id": "history-084",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "أي لغة سامية أصبحت لغة إدارة واسعة الانتشار في الإمبراطورية الأكدية؟",
+      "answer": "الأكدية.",
+      "hint": "تنتمي إلى عائلة لغوية تضم العربية والعبرية.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "يذكر المتحف أن الأكدية غدت لغة الإدارة المشتركة في الإمبراطورية الأكدية.",
+      "visualHint": [
+        "🗣️",
+        "📜"
+      ]
+    },
+    {
+      "id": "history-085",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "ما اسم المدينة التي جعلها سرجون مركزًا للإمبراطورية الأكدية؟",
+      "answer": "أكد.",
+      "hint": "لم يُحدد موقعها الأثري على نحو مؤكد حتى الآن.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تذكر صفحة المتحف انطلاق سرجون من أكد، مع بقاء الموقع غير محدد.",
+      "visualHint": [
+        "🏺",
+        "🗺️"
+      ]
+    },
+    {
+      "id": "history-086",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "ما اسم الدولة القديمة التي شيدت فيها المعابد المدرجة في مدينة أور؟",
+      "answer": "سومر.",
+      "hint": "تقع المدينة الأثرية في جنوب العراق.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "يذكر المتحف إنشاء الزقورات في أور ومدن جنوب بلاد الرافدين.",
+      "visualHint": [
+        "🛕",
+        "🌾"
+      ]
+    },
+    {
+      "id": "history-087",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "ما الدور الذي أدته الأختام الأسطوانية في مدن بلاد الرافدين؟",
+      "answer": "توثيق المعاملات وإظهار مشاهد ورموز عبر طبعاتها.",
+      "hint": "كانت تُدحرج على الطين الرطب.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "يوضح المتحف انتشار الأختام الأسطوانية واستخدامها في التسجيل والزخرفة.",
+      "visualHint": [
+        "🔏",
+        "🧱"
+      ]
+    },
+    {
+      "id": "history-088",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "أي حضارة أمريكية قديمة شيدت طرقًا حجرية تربط مركز شاكو بمستوطنات أخرى؟",
+      "answer": "ثقافة شاكو (شعوب بويبلو الأجداد).",
+      "hint": "تقع آثارها في نيو مكسيكو.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تذكر اليونسكو شبكة طرق هندسية ربطت مواقع شاكو.",
+      "visualHint": [
+        "🛤️",
+        "🏜️"
+      ]
+    },
+    {
+      "id": "history-089",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "في أي فترة بلغت ثقافة شاكو ذروتها بحسب اليونسكو؟",
+      "answer": "نحو 1020–1110م.",
+      "hint": "تقع ضمن القرنين الحادي عشر والثاني عشر.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تحدد اليونسكو أوج المجتمع الشاكي بين نحو 1020 و1110.",
+      "visualHint": [
+        "🏙️",
+        "📅"
+      ]
+    },
+    {
+      "id": "history-090",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "ما اسم أقدم الأهرامات المصرية الذي شيّد في سقارة للملك زوسر؟",
+      "answer": "الهرم المدرج.",
+      "hint": "صممه المعماري إمحوتب وفق التقليد التاريخي.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تذكر الموسوعة أن أول هرم أُقيم في سقارة في عهد زوسر.",
+      "visualHint": [
+        "🔺",
+        "🪜"
+      ]
+    },
+    {
+      "id": "history-091",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "ما اسم المعركة التي أنهت حكم نابليون نهائيًا؟",
+      "answer": "واترلو.",
+      "hint": "وقعت سنة 1815 في بلجيكا الحالية.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "توضح الموسوعة أن هزيمته في واترلو أنهت عودته إلى الحكم.",
+      "visualHint": [
+        "🐎",
+        "🌧️"
+      ]
+    },
+    {
+      "id": "history-092",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "ما اسم المعاهدة التي أنهت الحرب العالمية الأولى رسميًا بين ألمانيا والحلفاء؟",
+      "answer": "معاهدة فرساي.",
+      "hint": "وُقعت في قصر فرنسي سنة 1919.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "يعرض مكتب المؤرخ مؤتمر باريس للسلام ومعاهدة فرساي.",
+      "visualHint": [
+        "📜",
+        "🕊️"
+      ]
+    },
+    {
+      "id": "history-093",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "في أي عام وُقعت معاهدة فرساي؟",
+      "answer": "1919م.",
+      "hint": "جاءت بعد الهدنة التي أوقفت القتال في نوفمبر 1918.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "يسرد مكتب المؤرخ توقيع المعاهدة في مؤتمر باريس للسلام عام 1919.",
+      "visualHint": [
+        "📜",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "history-094",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "أي ملكة بريطانية ارتبط اسمها بالعصر الفيكتوري؟",
+      "answer": "الملكة فيكتوريا.",
+      "hint": "حكمت من 1837 إلى 1901.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تؤرخ الموسوعة حكم فيكتوريا الطويل الذي حمل العصر اسمه.",
+      "visualHint": [
+        "👑",
+        "🏰"
+      ]
+    },
+    {
+      "id": "history-095",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "من الرحالة البرتغالي الذي قاد أول حملة بحرية دارت حول العالم، وأكملها طاقمه؟",
+      "answer": "فرديناند ماجلان؛ وأكملها خوان سباستيان إلكانو.",
+      "hint": "قُتل ماجلان قبل عودة السفينة إلى أوروبا.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تسجل الموسوعة أن حملة ماجلان الأولى حول العالم عادت بقيادة إلكانو.",
+      "visualHint": [
+        "⛵",
+        "🌍"
+      ]
+    },
+    {
+      "id": "history-096",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "ما اسم السفينة التي عادت إلى إسبانيا بعد إتمام أول رحلة بحرية حول العالم؟",
+      "answer": "فيكتوريا.",
+      "hint": "كانت واحدة من سفن حملة ماجلان.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تفيد الموسوعة بأن سفينة فيكتوريا أكملت الرحلة وعادت سنة 1522.",
+      "visualHint": [
+        "⛵",
+        "🌊"
+      ]
+    },
+    {
+      "id": "history-097",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "من الرحالة الصيني الذي قاد أساطيل بحرية في رحلات المحيط الهندي في القرن الخامس عشر؟",
+      "answer": "تشنغ خه.",
+      "hint": "قاد سبع بعثات بحرية في عهد أسرة مينغ.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تذكر الموسوعة رحلات تشنغ خه البحرية في عهد مينغ.",
+      "visualHint": [
+        "⛵",
+        "🧭"
+      ]
+    },
+    {
+      "id": "history-098",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "أي إمبراطورية حكمت مدن حضارة وادي السند في عصرها الناضج؟",
+      "answer": "لم تُعرف لها إمبراطورية حاكمة محددة؛ كانت حضارة مدن مترابطة.",
+      "hint": "تجنب افتراض وجود ملك أو عاصمة لم يثبتها الدليل.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تصف الموسوعة حضارة وادي السند بأنها شبكة مدن، ولا تثبت ملكًا موحدًا بعينه.",
+      "visualHint": [
+        "🏙️",
+        "🤝"
+      ]
+    },
+    {
+      "id": "history-099",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "ما اسم نظام الحكم الذي حل محل الجمهورية الرومانية مع قيام الإمبراطورية؟",
+      "answer": "الحكم الإمبراطوري.",
+      "hint": "بدأ عهد أوغسطس بعد صراعات الجمهورية.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تصف الموسوعة انتقال روما من الجمهورية إلى الإمبراطورية في عهد أوغسطس.",
+      "visualHint": [
+        "🏛️",
+        "🦅"
+      ]
+    },
+    {
+      "id": "history-100",
+      "categoryId": "history",
+      "difficulty": "challenge",
+      "question": "أي إمبراطور روماني أصدر مرسوم ميلانو الذي أتاح التسامح الديني للمسيحيين؟",
+      "answer": "قسطنطين الأول، بالاشتراك مع ليسينيوس.",
+      "hint": "صدر المرسوم في القرن الرابع الميلادي.",
+      "sourceLabel": "The Metropolitan Museum of Art — Heilbrunn Timeline",
+      "sourceUrl": "https://www.metmuseum.org/toah/ht/02/wam.html",
+      "sourceNote": "تذكر الموسوعة مرسوم ميلانو عام 313م الصادر عن قسطنطين وليسينيوس.",
+      "visualHint": [
+        "📜",
+        "✝️"
+      ]
+    }
+  ]
+}

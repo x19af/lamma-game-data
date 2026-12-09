@@ -1,0 +1,1506 @@
+{
+  "id": "football",
+  "title": "كرة القدم",
+  "questions": [
+    {
+      "difficulty": "easy",
+      "question": "كم مدة كل شوط من الوقت الأصلي في مباراة كرة القدم؟",
+      "answer": "45 دقيقة.",
+      "hint": "المدة نفسها للشوطين، قبل احتساب الوقت بدل الضائع.",
+      "sourceLabel": "IFAB — القانون 7: مدة المباراة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-duration-of-the-match/",
+      "sourceNote": "يتكون الوقت الأصلي من شوطين متساويين، مدة كل منهما 45 دقيقة.",
+      "id": "football-001",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما الحد الأدنى لعدد لاعبي الفريق الذي يسمح ببدء المباراة أو استمرارها؟",
+      "answer": "سبعة لاعبين.",
+      "hint": "هو أقل من التشكيلة الكاملة بأربعة لاعبين.",
+      "sourceLabel": "IFAB — القانون 3: اللاعبون",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-players/",
+      "sourceNote": "لا يجوز بدء المباراة أو استمرارها إذا كان لدى فريق أقل من سبعة لاعبين.",
+      "id": "football-002",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "في تحديد خط التسلل، أي لاعب منافس يُعتد به: أقرب لاعب إلى مرماه أم ثاني أقرب لاعب؟",
+      "answer": "ثاني أقرب لاعب إلى خط مرماه (ثاني آخر لاعب منافس).",
+      "hint": "العدّ يبدأ من جهة مرمى الفريق المدافع.",
+      "sourceLabel": "IFAB — القانون 11: التسلل",
+      "sourceUrl": "https://www.theifab.com/laws/latest/offside/",
+      "sourceNote": "يقارن موضع اللاعب بثاني آخر منافس وبالكرة وفق شروط القانون.",
+      "id": "football-003",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما المنتخب الذي أحرز أول لقب له في كأس العالم سنة 1958؟",
+      "answer": "البرازيل.",
+      "hint": "بدأت ألقابه خلال نسخة أقيمت في شمال أوروبا.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1930–1978",
+      "sourceUrl": "https://www.fifa.com/fifaplus/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "sourceNote": "أحرزت البرازيل لقبها الأول في نسخة السويد 1958.",
+      "id": "football-004",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "أي منتخب توّج ببطولة كأس العالم الافتتاحية عام 1930؟",
+      "answer": "أوروغواي.",
+      "hint": "استضافت البطولة وفازت في النهائي على منافس من أميركا الجنوبية.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1930–1978",
+      "sourceUrl": "https://www.fifa.com/fifaplus/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "sourceNote": "توّجت أوروغواي بلقب نسخة 1930 بعد فوزها على الأرجنتين.",
+      "id": "football-005",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "وفق سجل FIFA، ما المنتخب الذي شارك في كل نسخ كأس العالم للرجال حتى تاريخ المصدر؟",
+      "answer": "البرازيل.",
+      "hint": "يملك أيضًا أكبر عدد من ألقاب البطولة.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1930–1978",
+      "sourceUrl": "https://www.fifa.com/fifaplus/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "sourceNote": "يذكر سجل FIFA أن البرازيل شاركت في كل نسخ البطولة حتى تاريخ المصدر.",
+      "id": "football-006",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "كم لاعبًا كحد أقصى يضم الفريق داخل الملعب؟",
+      "answer": "11 لاعبًا بينهم الحارس.",
+      "hint": "التشكيلة الكاملة.",
+      "sourceLabel": "IFAB — القانون 3: اللاعبون",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-players/",
+      "sourceNote": "يحدد عدد اللاعبين والحد الأدنى والتبديلات.",
+      "id": "football-007",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما المنطقة التي يجوز للحارس فيها إمساك الكرة؟",
+      "answer": "منطقة جزاء فريقه.",
+      "hint": "تقع أمام مرماه.",
+      "sourceLabel": "IFAB — القانون 12: الأخطاء وسوء السلوك",
+      "sourceUrl": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+      "sourceNote": "يحدد الأخطاء والعقوبات الانضباطية.",
+      "id": "football-008",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما اسما الخطين الطويلين على جانبي الملعب؟",
+      "answer": "خطي التماس.",
+      "hint": "منهما تنفذ رمية.",
+      "sourceLabel": "IFAB — القانون 1: ميدان اللعب",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "sourceNote": "يشرح أبعاد الملعب وعلاماته.",
+      "id": "football-009",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما اسما الخطين عند طرفي الملعب؟",
+      "answer": "خطي المرمى.",
+      "hint": "على كل منهما مرمى.",
+      "sourceLabel": "IFAB — القانون 1: ميدان اللعب",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "sourceNote": "يشرح أبعاد الملعب وعلاماته.",
+      "id": "football-010",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "كم مرمى في الملعب؟",
+      "answer": "مرميان.",
+      "hint": "لكل فريق واحد.",
+      "sourceLabel": "IFAB — القانون 1: ميدان اللعب",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "sourceNote": "يشرح أبعاد الملعب وعلاماته.",
+      "id": "football-011",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما اسم الدائرة في منتصف الملعب؟",
+      "answer": "دائرة المنتصف.",
+      "hint": "تحيط بنقطة البداية.",
+      "sourceLabel": "IFAB — القانون 1: ميدان اللعب",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "sourceNote": "يشرح أبعاد الملعب وعلاماته.",
+      "id": "football-012",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "من أين تبدأ المباراة؟",
+      "answer": "نقطة المنتصف بضربة البداية.",
+      "hint": "مركز الملعب.",
+      "sourceLabel": "IFAB — القانون 8: بدء اللعب واستئنافه",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-start-and-restart-of-play/",
+      "sourceNote": "يشرح الاستئنافات وضربة البداية.",
+      "id": "football-013",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "كم شوطًا في الوقت الأصلي؟",
+      "answer": "شوطان.",
+      "hint": "متساويان في المدة.",
+      "sourceLabel": "IFAB — القانون 7: مدة المباراة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-duration-of-the-match/",
+      "sourceNote": "يحدد مدة الشوطين والاستراحة والوقت بدل الضائع.",
+      "id": "football-014",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما لون بطاقة الطرد؟",
+      "answer": "الحمراء.",
+      "hint": "تعني مغادرة اللعب.",
+      "sourceLabel": "IFAB — القانون 12: الأخطاء وسوء السلوك",
+      "sourceUrl": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+      "sourceNote": "يحدد الأخطاء والعقوبات الانضباطية.",
+      "id": "football-015",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما لون بطاقة الإنذار؟",
+      "answer": "الصفراء.",
+      "hint": "أخف من الطرد.",
+      "sourceLabel": "IFAB — القانون 12: الأخطاء وسوء السلوك",
+      "sourceUrl": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+      "sourceNote": "يحدد الأخطاء والعقوبات الانضباطية.",
+      "id": "football-016",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما اسم الركلة المنفذة من زاوية الملعب؟",
+      "answer": "ركلة ركنية.",
+      "hint": "تمنح بعد خروج الكرة من خط المرمى بلمسة مدافع.",
+      "sourceLabel": "IFAB — القانون 17: الركلة الركنية",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-corner-kick/",
+      "sourceNote": "يشرح الركلة الركنية.",
+      "id": "football-017",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما الاستئناف بعد خروج الكرة من خط التماس؟",
+      "answer": "رمية تماس.",
+      "hint": "تستخدم اليدان.",
+      "sourceLabel": "IFAB — القانون 15: رمية التماس",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-throw-in/",
+      "sourceNote": "يحدد تنفيذ رمية التماس.",
+      "id": "football-018",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "من أي منطقة تنفذ ركلة المرمى؟",
+      "answer": "من منطقة المرمى.",
+      "hint": "ينفذها الفريق المدافع.",
+      "sourceLabel": "IFAB — القانون 16: ركلة المرمى",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-goal-kick/",
+      "sourceNote": "يشرح ركلة المرمى.",
+      "id": "football-019",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما الركلة المنفذة من علامة الجزاء؟",
+      "answer": "ركلة جزاء.",
+      "hint": "تأتي بعد مخالفة تستوجبها.",
+      "sourceLabel": "IFAB — القانون 14: ركلة الجزاء",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-penalty-kick/",
+      "sourceNote": "يشرح إجراءات ركلة الجزاء.",
+      "id": "football-020",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "من اللاعب الذي يرتدي عادة زيًا مميزًا؟",
+      "answer": "حارس المرمى.",
+      "hint": "له صلاحيات خاصة.",
+      "sourceLabel": "IFAB — القانون 3: اللاعبون",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-players/",
+      "sourceNote": "يحدد عدد اللاعبين والحد الأدنى والتبديلات.",
+      "id": "football-021",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "كم دقيقة في الشوط الواحد؟",
+      "answer": "45 دقيقة.",
+      "hint": "دون الوقت المضاف.",
+      "sourceLabel": "IFAB — القانون 7: مدة المباراة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-duration-of-the-match/",
+      "sourceNote": "يحدد مدة الشوطين والاستراحة والوقت بدل الضائع.",
+      "id": "football-022",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما اسم المساحة الصغيرة أمام المرمى؟",
+      "answer": "منطقة المرمى.",
+      "hint": "تقع داخل المنطقة الأكبر.",
+      "sourceLabel": "IFAB — القانون 1: ميدان اللعب",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "sourceNote": "يشرح أبعاد الملعب وعلاماته.",
+      "id": "football-023",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما اسم المساحة الكبيرة أمام المرمى؟",
+      "answer": "منطقة الجزاء.",
+      "hint": "للحارس فيها صلاحيات خاصة.",
+      "sourceLabel": "IFAB — القانون 1: ميدان اللعب",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "sourceNote": "يشرح أبعاد الملعب وعلاماته.",
+      "id": "football-024",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "مم يتكون إطار المرمى؟",
+      "answer": "قائمان وعارضة.",
+      "hint": "تحدد فتحة التسجيل.",
+      "sourceLabel": "IFAB — القانون 1: ميدان اللعب",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "sourceNote": "يشرح أبعاد الملعب وعلاماته.",
+      "id": "football-025",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما اسم المسؤول عن إدارة المباراة داخل الملعب؟",
+      "answer": "حكم المباراة.",
+      "hint": "يتولى تطبيق قوانين اللعب.",
+      "sourceLabel": "IFAB — القانون 3: اللاعبون",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-players/",
+      "sourceNote": "يحدد عدد اللاعبين والحد الأدنى والتبديلات.",
+      "id": "football-026",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ماذا يمنح عند خروج الكرة بالكامل من خط التماس؟",
+      "answer": "رمية تماس للفريق المنافس لمن لمسها أخيرًا.",
+      "hint": "اللمسة الأخيرة تحدد الفريق.",
+      "sourceLabel": "IFAB — القانون 15: رمية التماس",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-throw-in/",
+      "sourceNote": "يحدد تنفيذ رمية التماس.",
+      "id": "football-027",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "هل يسجل هدف مباشرة من رمية تماس؟",
+      "answer": "لا.",
+      "hint": "دخولها مباشرة في مرمى المنافس يستأنف بركلة مرمى.",
+      "sourceLabel": "IFAB — القانون 15: رمية التماس",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-throw-in/",
+      "sourceNote": "يحدد تنفيذ رمية التماس.",
+      "id": "football-028",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "هل يقع التسلل في نصف ملعب اللاعب؟",
+      "answer": "لا.",
+      "hint": "يشترط وجود اللاعب في نصف ملعب المنافس.",
+      "sourceLabel": "IFAB — القانون 11: التسلل",
+      "sourceUrl": "https://www.theifab.com/laws/latest/offside/",
+      "sourceNote": "يوضح حالات التسلل والاستثناءات.",
+      "id": "football-029",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما أداة اللعب التي يحدد القانون وزنها ومحيطها؟",
+      "answer": "الكرة.",
+      "hint": "لها مقاسات نظامية.",
+      "sourceLabel": "IFAB — القانون 2: الكرة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-ball/",
+      "sourceNote": "يحدد مواصفات الكرة ومقاساتها.",
+      "id": "football-030",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما اسم الدقائق المضافة لتعويض توقفات اللعب؟",
+      "answer": "الوقت بدل الضائع.",
+      "hint": "تضاف لنهاية الشوط.",
+      "sourceLabel": "IFAB — القانون 7: مدة المباراة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-duration-of-the-match/",
+      "sourceNote": "يحدد مدة الشوطين والاستراحة والوقت بدل الضائع.",
+      "id": "football-031",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "هل تصبح الكرة خارج اللعب لمجرد ارتفاعها داخل الحدود؟",
+      "answer": "لا.",
+      "hint": "العبرة بتجاوزها الحدود بالكامل.",
+      "sourceLabel": "IFAB — القانون 9: الكرة داخل اللعب وخارجه",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-ball-in-and-out-of-play/",
+      "sourceNote": "يحدد متى تكون الكرة داخل اللعب.",
+      "id": "football-032",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "كم فريقًا يتواجه في المباراة؟",
+      "answer": "فريقان.",
+      "hint": "لكل فريق مرمى يدافع عنه.",
+      "sourceLabel": "IFAB — القانون 3: اللاعبون",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-players/",
+      "sourceNote": "يحدد عدد اللاعبين والحد الأدنى والتبديلات.",
+      "id": "football-033",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "كيف يستأنف اللعب بعد تسجيل هدف؟",
+      "answer": "ضربة بداية للفريق الذي استقبل الهدف.",
+      "hint": "من منتصف الملعب.",
+      "sourceLabel": "IFAB — القانون 8: بدء اللعب واستئنافه",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-start-and-restart-of-play/",
+      "sourceNote": "يشرح الاستئنافات وضربة البداية.",
+      "id": "football-034",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما الإشارة الصوتية التي يستخدمها الحكم لإيقاف اللعب؟",
+      "answer": "الصافرة.",
+      "hint": "تسمع عند المخالفة.",
+      "sourceLabel": "IFAB — القانون 3: اللاعبون",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-players/",
+      "sourceNote": "يحدد عدد اللاعبين والحد الأدنى والتبديلات.",
+      "id": "football-035",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ما الركلة التي لا يسجل منها هدف مباشرة دون لمس آخر؟",
+      "answer": "ركلة حرة غير مباشرة.",
+      "hint": "يرفع الحكم ذراعه.",
+      "sourceLabel": "IFAB — القانون 13: الركلات الحرة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/free-kicks/",
+      "sourceNote": "يشرح أنواع الركلات الحرة.",
+      "id": "football-036",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "من ينفذ ركلة المرمى بعد خروج الكرة بلمسة مهاجم؟",
+      "answer": "الفريق المدافع.",
+      "hint": "لم تدخل الكرة المرمى.",
+      "sourceLabel": "IFAB — القانون 16: ركلة المرمى",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-goal-kick/",
+      "sourceNote": "يشرح ركلة المرمى.",
+      "id": "football-037",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "أين ينفذ بدء الشوط الثاني؟",
+      "answer": "نقطة المنتصف.",
+      "hint": "يتناوب الفريقان البداية.",
+      "sourceLabel": "IFAB — القانون 8: بدء اللعب واستئنافه",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-start-and-restart-of-play/",
+      "sourceNote": "يشرح الاستئنافات وضربة البداية.",
+      "id": "football-038",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "هل توقف كل لمسة للكرة بالحكم اللعب؟",
+      "answer": "لا.",
+      "hint": "تستمر عادة إلا في حالات محددة.",
+      "sourceLabel": "IFAB — القانون 9: الكرة داخل اللعب وخارجه",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-ball-in-and-out-of-play/",
+      "sourceNote": "يحدد متى تكون الكرة داخل اللعب.",
+      "id": "football-039",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "ماذا يحدث إذا تلفت الكرة أثناء اللعب؟",
+      "answer": "يوقف اللعب ويستأنف بإسقاط الكرة بعد استبدالها.",
+      "hint": "القانون يعالج الكرة غير الصالحة.",
+      "sourceLabel": "IFAB — القانون 2: الكرة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-ball/",
+      "sourceNote": "يحدد مواصفات الكرة ومقاساتها.",
+      "id": "football-040",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "متى يحدد موضع التسلل؟",
+      "answer": "لحظة لعب الكرة أو لمسها من زميل اللاعب.",
+      "hint": "توقيت التمريرة أساسي.",
+      "sourceLabel": "IFAB — القانون 11: التسلل",
+      "sourceUrl": "https://www.theifab.com/laws/latest/offside/",
+      "sourceNote": "يوضح حالات التسلل والاستثناءات.",
+      "id": "football-041",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "هل يعد اللاعب متسللًا بمجرد وجوده في موقف تسلل؟",
+      "answer": "لا، إلا إذا شارك أو أثر في اللعب.",
+      "hint": "مجرد الموقف ليس مخالفة.",
+      "sourceLabel": "IFAB — القانون 11: التسلل",
+      "sourceUrl": "https://www.theifab.com/laws/latest/offside/",
+      "sourceNote": "يوضح حالات التسلل والاستثناءات.",
+      "id": "football-042",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "easy",
+      "question": "هل يحتسب التسلل عند استلام الكرة مباشرة من رمية تماس؟",
+      "answer": "لا.",
+      "hint": "إحدى حالات الاستثناء.",
+      "sourceLabel": "IFAB — القانون 11: التسلل",
+      "sourceUrl": "https://www.theifab.com/laws/latest/offside/",
+      "sourceNote": "يوضح حالات التسلل والاستثناءات.",
+      "id": "football-043",
+      "categoryId": "football",
+      "visualHint": [
+        "⚽",
+        "🥅"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "هل يحتسب التسلل عند استلام الكرة مباشرة من ركلة مرمى؟",
+      "answer": "لا.",
+      "hint": "إحدى حالات الاستثناء.",
+      "sourceLabel": "IFAB — القانون 11: التسلل",
+      "sourceUrl": "https://www.theifab.com/laws/latest/offside/",
+      "sourceNote": "يوضح حالات التسلل والاستثناءات.",
+      "id": "football-044",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "هل يحتسب التسلل عند استلام الكرة مباشرة من ركلة ركنية؟",
+      "answer": "لا.",
+      "hint": "إحدى حالات الاستثناء.",
+      "sourceLabel": "IFAB — القانون 11: التسلل",
+      "sourceUrl": "https://www.theifab.com/laws/latest/offside/",
+      "sourceNote": "يوضح حالات التسلل والاستثناءات.",
+      "id": "football-045",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "هل يمكن التسجيل مباشرة من ضربة البداية في مرمى المنافس؟",
+      "answer": "نعم.",
+      "hint": "إذا دخلت في مرمى المنفذ فاستئنافها مختلف.",
+      "sourceLabel": "IFAB — القانون 8: بدء اللعب واستئنافه",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-start-and-restart-of-play/",
+      "sourceNote": "يشرح الاستئنافات وضربة البداية.",
+      "id": "football-046",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "إذا دخلت ركلة حرة غير مباشرة مباشرة في مرمى المنافس، ما القرار؟",
+      "answer": "ركلة مرمى.",
+      "hint": "لا يحتسب الهدف المباشر.",
+      "sourceLabel": "IFAB — القانون 13: الركلات الحرة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/free-kicks/",
+      "sourceNote": "يشرح أنواع الركلات الحرة.",
+      "id": "football-047",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما الاستئناف إذا لمست الكرة سقفًا فوق الملعب؟",
+      "answer": "إسقاط الكرة.",
+      "hint": "وفق الموضع الذي يحدده القانون.",
+      "sourceLabel": "IFAB — القانون 8: بدء اللعب واستئنافه",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-start-and-restart-of-play/",
+      "sourceNote": "يشرح الاستئنافات وضربة البداية.",
+      "id": "football-048",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "كم يبتعد المنافس عن الكرة عند الركلة الحرة؟",
+      "answer": "9.15 مترًا على الأقل.",
+      "hint": "نحو عشرة ياردات.",
+      "sourceLabel": "IFAB — القانون 13: الركلات الحرة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/free-kicks/",
+      "sourceNote": "يشرح أنواع الركلات الحرة.",
+      "id": "football-049",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "كم تبعد علامة الجزاء عن خط المرمى؟",
+      "answer": "11 مترًا.",
+      "hint": "تقاس من العلامة.",
+      "sourceLabel": "IFAB — القانون 1: ميدان اللعب",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "sourceNote": "يشرح أبعاد الملعب وعلاماته.",
+      "id": "football-050",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما عرض المرمى بين القائمين؟",
+      "answer": "7.32 مترًا.",
+      "hint": "نحو ثمانية ياردات.",
+      "sourceLabel": "IFAB — القانون 1: ميدان اللعب",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "sourceNote": "يشرح أبعاد الملعب وعلاماته.",
+      "id": "football-051",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما ارتفاع عارضة المرمى؟",
+      "answer": "2.44 متر.",
+      "hint": "نحو ثمانية أقدام.",
+      "sourceLabel": "IFAB — القانون 1: ميدان اللعب",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "sourceNote": "يشرح أبعاد الملعب وعلاماته.",
+      "id": "football-052",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "من أين تنفذ رمية التماس؟",
+      "answer": "من النقطة التي خرجت منها الكرة.",
+      "hint": "على خط التماس.",
+      "sourceLabel": "IFAB — القانون 15: رمية التماس",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-throw-in/",
+      "sourceNote": "يحدد تنفيذ رمية التماس.",
+      "id": "football-053",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "هل يجوز لمنفذ ركلة الجزاء لمس الكرة ثانية قبل لمس لاعب آخر؟",
+      "answer": "لا.",
+      "hint": "لا يجوز لعبها مرتين متتاليتين.",
+      "sourceLabel": "IFAB — القانون 14: ركلة الجزاء",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-penalty-kick/",
+      "sourceNote": "يشرح إجراءات ركلة الجزاء.",
+      "id": "football-054",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "متى تصبح الكرة في اللعب عند رمية التماس؟",
+      "answer": "عندما تدخل ميدان اللعب.",
+      "hint": "بعد مغادرتها يدي المنفذ.",
+      "sourceLabel": "IFAB — القانون 15: رمية التماس",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-throw-in/",
+      "sourceNote": "يحدد تنفيذ رمية التماس.",
+      "id": "football-055",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "متى تصبح الكرة في اللعب عند ركلة المرمى؟",
+      "answer": "عندما تركل وتتحرك بوضوح.",
+      "hint": "لا يشترط أن تغادر منطقة الجزاء.",
+      "sourceLabel": "IFAB — القانون 16: ركلة المرمى",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-goal-kick/",
+      "sourceNote": "يشرح ركلة المرمى.",
+      "id": "football-056",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "لمن تمنح الركلة الركنية إذا لمس مدافع الكرة أخيرًا وخرجت من خط المرمى؟",
+      "answer": "للفريق المهاجم.",
+      "hint": "لم يدخل هدف.",
+      "sourceLabel": "IFAB — القانون 17: الركلة الركنية",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-corner-kick/",
+      "sourceNote": "يشرح الركلة الركنية.",
+      "id": "football-057",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "هل اللاعب على خط واحد مع ثاني آخر منافس متسلل؟",
+      "answer": "لا.",
+      "hint": "يشترط التقدم عن خطه وفق القانون.",
+      "sourceLabel": "IFAB — القانون 11: التسلل",
+      "sourceUrl": "https://www.theifab.com/laws/latest/offside/",
+      "sourceNote": "يوضح حالات التسلل والاستثناءات.",
+      "id": "football-058",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما الركلة المحتسبة عادة عند عرقلة منافس بإهمال؟",
+      "answer": "ركلة حرة مباشرة.",
+      "hint": "من الأخطاء المباشرة.",
+      "sourceLabel": "IFAB — القانون 12: الأخطاء وسوء السلوك",
+      "sourceUrl": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+      "sourceNote": "يحدد الأخطاء والعقوبات الانضباطية.",
+      "id": "football-059",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما العقوبة المعتادة للعب المتهور؟",
+      "answer": "إنذار ببطاقة صفراء.",
+      "hint": "أشد من الإهمال.",
+      "sourceLabel": "IFAB — القانون 12: الأخطاء وسوء السلوك",
+      "sourceUrl": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+      "sourceNote": "يحدد الأخطاء والعقوبات الانضباطية.",
+      "id": "football-060",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما عقوبة استخدام قوة مفرطة ضد منافس؟",
+      "answer": "الطرد ببطاقة حمراء.",
+      "hint": "يعد لعبًا عنيفًا.",
+      "sourceLabel": "IFAB — القانون 12: الأخطاء وسوء السلوك",
+      "sourceUrl": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+      "sourceNote": "يحدد الأخطاء والعقوبات الانضباطية.",
+      "id": "football-061",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما الحد الأقصى للاستراحة بين الشوطين؟",
+      "answer": "15 دقيقة.",
+      "hint": "تجيز اللوائح تقليلها.",
+      "sourceLabel": "IFAB — القانون 7: مدة المباراة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-duration-of-the-match/",
+      "sourceNote": "يحدد مدة الشوطين والاستراحة والوقت بدل الضائع.",
+      "id": "football-062",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "كيف يحسم التعادل في مباراة تتطلب فائزًا؟",
+      "answer": "بالوقت الإضافي أو ركلات الترجيح وفق اللوائح.",
+      "hint": "تحدد لائحة البطولة الطريقة.",
+      "sourceLabel": "IFAB — القانون 10: تحديد نتيجة المباراة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+      "sourceNote": "يشرح تسجيل الأهداف وركلات الترجيح.",
+      "id": "football-063",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "كم ركلة أساسية ينفذها كل فريق في الترجيح؟",
+      "answer": "خمس ركلات.",
+      "hint": "قد يحسم الفوز قبل اكتمالها.",
+      "sourceLabel": "IFAB — القانون 10: تحديد نتيجة المباراة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+      "sourceNote": "يشرح تسجيل الأهداف وركلات الترجيح.",
+      "id": "football-064",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "هل يجوز للحارس إمساك تمريرة زميله المتعمدة بالقدم؟",
+      "answer": "لا.",
+      "hint": "هناك قيد على التمريرة المتعمدة.",
+      "sourceLabel": "IFAB — القانون 12: الأخطاء وسوء السلوك",
+      "sourceUrl": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+      "sourceNote": "يحدد الأخطاء والعقوبات الانضباطية.",
+      "id": "football-065",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما الحد الأعلى لوزن الكرة؟",
+      "answer": "450 غرامًا.",
+      "hint": "القانون يحدد نطاقًا للوزن.",
+      "sourceLabel": "IFAB — القانون 2: الكرة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-ball/",
+      "sourceNote": "يحدد مواصفات الكرة ومقاساتها.",
+      "id": "football-066",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما الحد الأدنى لوزن الكرة؟",
+      "answer": "410 غرامات.",
+      "hint": "القيمة عند بدء اللعب.",
+      "sourceLabel": "IFAB — القانون 2: الكرة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-ball/",
+      "sourceNote": "يحدد مواصفات الكرة ومقاساتها.",
+      "id": "football-067",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما محيط الكرة النظامية؟",
+      "answer": "68 إلى 70 سنتيمترًا.",
+      "hint": "قياس الكرة النظامية.",
+      "sourceLabel": "IFAB — القانون 2: الكرة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-ball/",
+      "sourceNote": "يحدد مواصفات الكرة ومقاساتها.",
+      "id": "football-068",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "من ينفذ ضربة البداية في الشوط الثاني؟",
+      "answer": "الفريق الذي لم ينفذ بداية المباراة.",
+      "hint": "يتناوب الفريقان.",
+      "sourceLabel": "IFAB — القانون 8: بدء اللعب واستئنافه",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-start-and-restart-of-play/",
+      "sourceNote": "يشرح الاستئنافات وضربة البداية.",
+      "id": "football-069",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما الذي يحدد ركلة المرمى أو الركنية بعد خروج الكرة من خط المرمى؟",
+      "answer": "الفريق الذي لمسها أخيرًا وما إذا دخل هدف.",
+      "hint": "اللمسة الأخيرة مهمة.",
+      "sourceLabel": "IFAB — القانون 9: الكرة داخل اللعب وخارجه",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-ball-in-and-out-of-play/",
+      "sourceNote": "يحدد متى تكون الكرة داخل اللعب.",
+      "id": "football-070",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما القرار إذا لمس منفذ رمية التماس الكرة ثانية قبل أي لاعب؟",
+      "answer": "ركلة حرة غير مباشرة للمنافس، أو مباشرة إن كانت لمسة يد.",
+      "hint": "لا يلعب المنفذ الكرة مرتين.",
+      "sourceLabel": "IFAB — القانون 15: رمية التماس",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-throw-in/",
+      "sourceNote": "يحدد تنفيذ رمية التماس.",
+      "id": "football-071",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "إذا دخلت الكرة مباشرة في مرمى المنفذ من ركلة حرة مباشرة؟",
+      "answer": "ركلة ركنية للمنافس.",
+      "hint": "لا يحتسب هدف مباشر في مرماه.",
+      "sourceLabel": "IFAB — القانون 13: الركلات الحرة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/free-kicks/",
+      "sourceNote": "يشرح أنواع الركلات الحرة.",
+      "id": "football-072",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "كم حكمًا مساعدًا يراقب عادة خطي التماس؟",
+      "answer": "حكمان مساعدان.",
+      "hint": "لكل منهما جانب.",
+      "sourceLabel": "IFAB — القانون 3: اللاعبون",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-players/",
+      "sourceNote": "يحدد عدد اللاعبين والحد الأدنى والتبديلات.",
+      "id": "football-073",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما محيط الكرة المقبول وفق القانون؟",
+      "answer": "68–70 سم.",
+      "hint": "قياس الكرة المعتمدة.",
+      "sourceLabel": "IFAB — القانون 2: الكرة",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-ball/",
+      "sourceNote": "يحدد مواصفات الكرة ومقاساتها.",
+      "id": "football-074",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما طول خط المرمى الدولي المقبول؟",
+      "answer": "من 64 إلى 75 مترًا.",
+      "hint": "تختلف الأبعاد ضمن نطاق القانون.",
+      "sourceLabel": "IFAB — القانون 1: ميدان اللعب",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "sourceNote": "يشرح أبعاد الملعب وعلاماته.",
+      "id": "football-075",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "كم يبعد اللاعبون عن الكرة عند الركلة الركنية؟",
+      "answer": "9.15 مترًا.",
+      "hint": "مسافة قانونية محددة.",
+      "sourceLabel": "IFAB — القانون 17: الركلة الركنية",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-corner-kick/",
+      "sourceNote": "يشرح الركلة الركنية.",
+      "id": "football-076",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "هل تحتسب مخالفة التسلل من رمية تماس؟",
+      "answer": "لا عند تلقيها مباشرة.",
+      "hint": "استثناء منصوص عليه.",
+      "sourceLabel": "IFAB — القانون 11: التسلل",
+      "sourceUrl": "https://www.theifab.com/laws/latest/offside/",
+      "sourceNote": "يوضح حالات التسلل والاستثناءات.",
+      "id": "football-077",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "هل تحتسب مخالفة التسلل من ركلة ركنية؟",
+      "answer": "لا عند تلقيها مباشرة.",
+      "hint": "استثناء منصوص عليه.",
+      "sourceLabel": "IFAB — القانون 11: التسلل",
+      "sourceUrl": "https://www.theifab.com/laws/latest/offside/",
+      "sourceNote": "يوضح حالات التسلل والاستثناءات.",
+      "id": "football-078",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "كيف تستأنف المباراة إذا دخلت الكرة مباشرة في مرمى المنفذ من رمية تماس؟",
+      "answer": "ركلة ركنية للمنافس.",
+      "hint": "لا يسجل هدف ذاتي مباشرة منها.",
+      "sourceLabel": "IFAB — القانون 15: رمية التماس",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-throw-in/",
+      "sourceNote": "يحدد تنفيذ رمية التماس.",
+      "id": "football-079",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "medium",
+      "question": "ما المسافة النظامية التي يجب أن يبتعد عنها اللاعبون المنافسون عن الكرة عند تنفيذ ركلة ركنية؟",
+      "answer": "9.15 مترًا.",
+      "hint": "المسافة نفسها تقريبًا في الركلات الحرة.",
+      "sourceLabel": "IFAB — القانون 17: الركلة الركنية",
+      "sourceUrl": "https://www.theifab.com/laws/latest/the-corner-kick/",
+      "sourceNote": "يشرح الركلة الركنية.",
+      "id": "football-080",
+      "categoryId": "football",
+      "visualHint": [
+        "📏",
+        "🟨"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "أي منتخب فاز بنهائي كأس العالم 1982 وبأي نتيجة؟",
+      "answer": "إيطاليا 3–1 ألمانيا الغربية.",
+      "hint": "أقيم النهائي في مدريد.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "يسجل FIFA فوز إيطاليا 3-1 في نهائي 1982.",
+      "id": "football-081",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "أي منتخب أحرز لقب كأس العالم 1986؟",
+      "answer": "الأرجنتين.",
+      "hint": "قاد مارادونا المنتخب في المكسيك.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "الأرجنتين بطلة نسخة 1986.",
+      "id": "football-082",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "من سجل هدف فوز الأرجنتين في نهائي 1986؟",
+      "answer": "خورخي بوروتشاغا.",
+      "hint": "جاء الهدف قبل النهاية بسبع دقائق.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "يسجل FIFA هدف بوروتشاغا الحاسم.",
+      "id": "football-083",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "أي منتخب فاز بكأس العالم 1990؟",
+      "answer": "ألمانيا الغربية.",
+      "hint": "حسم النهائي بركلة جزاء.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "ألمانيا الغربية بطلة 1990.",
+      "id": "football-084",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "من سجل ركلة الجزاء الحاسمة في نهائي 1990؟",
+      "answer": "أندرياس بريمه.",
+      "hint": "سجل في الدقيقة 85.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "سجل بريمه ركلة الفوز.",
+      "id": "football-085",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "أي منتخب توج بكأس العالم 1998؟",
+      "answer": "فرنسا.",
+      "hint": "فازت في النهائي على البرازيل.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "فرنسا بطلة 1998.",
+      "id": "football-086",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "أي منتخب فاز بكأس العالم 2002؟",
+      "answer": "البرازيل.",
+      "hint": "واجهت ألمانيا في النهائي.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "البرازيل بطلة 2002.",
+      "id": "football-087",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "أي منتخب أحرز أول لقب له بكأس العالم 2010؟",
+      "answer": "إسبانيا.",
+      "hint": "حسمت النهائي بهدف في الوقت الإضافي.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "إسبانيا بطلة 2010.",
+      "id": "football-088",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "من توج بكأس العالم 2014؟",
+      "answer": "ألمانيا.",
+      "hint": "فازت على الأرجنتين في النهائي.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "ألمانيا بطلة 2014.",
+      "id": "football-089",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "أي منتخب فاز بكأس العالم 2018؟",
+      "answer": "فرنسا.",
+      "hint": "تغلبت على كرواتيا في النهائي.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "فرنسا بطلة 2018.",
+      "id": "football-090",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "أي منتخب فاز بكأس العالم 2022؟",
+      "answer": "الأرجنتين.",
+      "hint": "حسمت النهائي بركلات الترجيح.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "الأرجنتين بطلة 2022.",
+      "id": "football-091",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "أي نادٍ الأكثر تتويجًا بدوري الأبطال وفق سجل UEFA؟",
+      "answer": "ريال مدريد.",
+      "hint": "يتصدر سجل الألقاب التاريخي.",
+      "sourceLabel": "UEFA — تاريخ دوري أبطال أوروبا",
+      "sourceUrl": "https://www.uefa.com/uefachampionsleague/history/",
+      "sourceNote": "UEFA يضع ريال مدريد على رأس قائمة الألقاب.",
+      "id": "football-092",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "من يتصدر هدافي دوري الأبطال التاريخيين حسب UEFA؟",
+      "answer": "كريستيانو رونالدو.",
+      "hint": "يتقدم في القائمة التاريخية.",
+      "sourceLabel": "UEFA — تاريخ دوري أبطال أوروبا",
+      "sourceUrl": "https://www.uefa.com/uefachampionsleague/history/",
+      "sourceNote": "صفحة UEFA تعرضه في الصدارة.",
+      "id": "football-093",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "من فاز بأول بطولة أمم أوروبا عام 1960؟",
+      "answer": "الاتحاد السوفيتي.",
+      "hint": "كانت النسخة الأولى في فرنسا.",
+      "sourceLabel": "UEFA — تاريخ بطولة أوروبا",
+      "sourceUrl": "https://www.uefa.com/uefaeuro/history/",
+      "sourceNote": "أرشيف UEFA يثبت وجود نسخة 1960؛ الاتحاد السوفيتي بطلها.",
+      "id": "football-094",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "في أي عام أقيمت أول بطولة أمم أوروبا؟",
+      "answer": "1960.",
+      "hint": "أقدم موسم في أرشيف UEFA.",
+      "sourceLabel": "UEFA — تاريخ بطولة أوروبا",
+      "sourceUrl": "https://www.uefa.com/uefaeuro/history/",
+      "sourceNote": "يعرض أرشيف UEFA مواسم البطولة منذ 1960.",
+      "id": "football-095",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "من فاز بكأس العالم 1934؟",
+      "answer": "إيطاليا.",
+      "hint": "النسخة الثانية للبطولة.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1930–1978",
+      "sourceUrl": "https://www.fifa.com/fifaplus/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "sourceNote": "FIFA يسجل إيطاليا بطلة 1934.",
+      "id": "football-096",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "أي منتخب توج بكأس العالم 1970؟",
+      "answer": "البرازيل.",
+      "hint": "أقيمت البطولة في المكسيك.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1930–1978",
+      "sourceUrl": "https://www.fifa.com/fifaplus/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "sourceNote": "FIFA يسجل البرازيل بطلة 1970.",
+      "id": "football-097",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "ما نتيجة نهائي كأس العالم 1958؟",
+      "answer": "البرازيل 5–2 السويد.",
+      "hint": "أقيم النهائي على أرض السويد.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1930–1978",
+      "sourceUrl": "https://www.fifa.com/fifaplus/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "sourceNote": "سجل FIFA نتيجة النهائي 5-2 للبرازيل.",
+      "id": "football-098",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "ما نتيجة نهائي كأس العالم 2022 بعد الوقت الإضافي؟",
+      "answer": "3–3.",
+      "hint": "حسمت ركلات الترجيح البطل.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1982–2026",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain",
+      "sourceNote": "انتهى النهائي بالتعادل 3-3 قبل الترجيح.",
+      "id": "football-099",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "question": "في أي عام فازت إنجلترا بكأس العالم للمرة الأولى؟",
+      "answer": "1966.",
+      "hint": "استضافت البطولة.",
+      "sourceLabel": "FIFA — سجل أبطال كأس العالم 1930–1978",
+      "sourceUrl": "https://www.fifa.com/fifaplus/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+      "sourceNote": "قائمة FIFA تسجل إنجلترا بطلة 1966.",
+      "id": "football-100",
+      "categoryId": "football",
+      "visualHint": [
+        "🏆",
+        "🌍"
+      ]
+    }
+  ]
+}

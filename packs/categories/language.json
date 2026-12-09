@@ -1,0 +1,1487 @@
+{
+  "id": "language",
+  "title": "اللغة والثقافة",
+  "questions": [
+    {
+      "question": "في أي تاريخ اعتمدت الأمم المتحدة العربية لغةً رسميةً سادسةً للمنظمة؟",
+      "answer": "18 ديسمبر 1973م.",
+      "hint": "يوافق هذا التاريخ اليوم العالمي للغة العربية.",
+      "sourceLabel": "اليونسكو — اليوم العالمي للغة العربية",
+      "sourceUrl": "https://www.unesco.org/en/world-arabic-language-day",
+      "sourceNote": "اعتمدت الجمعية العامة العربية لغة رسمية سادسة في 18 ديسمبر 1973.",
+      "id": "language-001",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "visualHint": [
+        "🖼️",
+        "🎨"
+      ]
+    },
+    {
+      "question": "كم حرفًا يستخدم الخط العربي، وفي أي اتجاه تُكتب حروفه المتصلة؟",
+      "answer": "28 حرفًا، من اليمين إلى اليسار.",
+      "hint": "تجمع الإجابة بين عدد الحروف واتجاه الكتابة المعتاد.",
+      "sourceLabel": "اليونسكو — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تذكر اليونسكو الحروف العربية الثمانية والعشرين واتصالها من اليمين إلى اليسار.",
+      "id": "language-002",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "question": "ما أقدم بيانو معروف في العالم، ومن صانعه؟",
+      "answer": "بيانو كريستوفوري الكبير، صنعه بارتولوميو كريستوفوري.",
+      "hint": "صُنع في إيطاليا نحو عام 1720.",
+      "sourceLabel": "متحف المتروبوليتان للفنون — ابتكار البيانو",
+      "sourceUrl": "https://www.metmuseum.org/perspectives/inventing-cristofori-piano",
+      "sourceNote": "يصف المتحف آلة كريستوفوري المصنوعة عام 1720 بأنها أقدم بيانو معروف.",
+      "id": "language-003",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "question": "ما الوصف الذي تطلقه مكتبة الكونغرس على أكثر أشكال الخط استعمالًا في مخطوطات تمبكتو؟",
+      "answer": "الخط الصحراوي (Saharan).",
+      "hint": "يرتبط اسمه بالبيئة الجغرافية المحيطة بالمدينة.",
+      "sourceLabel": "مكتبة الكونغرس — تمبكتو مركز ثقافي إسلامي",
+      "sourceUrl": "https://www.loc.gov/collections/islamic-manuscripts-from-mali/articles-and-essays/timbuktu-an-islamic-cultural-center/",
+      "sourceNote": "تسمي مكتبة الكونغرس الشكل الأكثر استخدامًا في مخطوطات تمبكتو Saharan.",
+      "id": "language-004",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "question": "ما اسم المطبعة التي تصفها مكتبة الكونغرس بأنها أول مطبعة رسمية في العالم العربي، وأين افتُتحت؟",
+      "answer": "مطبعة بولاق، في بولاق بالقاهرة.",
+      "hint": "ارتبط تأسيسها بمشروع تحديث مصر في عهد محمد علي باشا.",
+      "sourceLabel": "مكتبة الكونغرس — مجموعة المواد النادرة بالعربية",
+      "sourceUrl": "https://www.loc.gov/collections/arabic-language-rare-materials-collection/about-this-collection/",
+      "sourceNote": "تذكر المكتبة أن مطبعة بولاق افتُتحت في القاهرة عام 1821 وكانت أول مطبعة رسمية في العالم العربي.",
+      "id": "language-005",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "visualHint": [
+        "🖼️",
+        "🎨"
+      ]
+    },
+    {
+      "question": "في أي منطقة وابتداءً من أي قرن تطور الخط المغربي، وفق عرض مكتبة الكونغرس؟",
+      "answer": "في شمال أفريقيا، ابتداءً من القرن الحادي عشر.",
+      "hint": "تطور من أسلوب غربي متأثر بخطوط استُخدمت في المغرب العربي.",
+      "sourceLabel": "مكتبة الكونغرس — تمبكتو مركز ثقافي إسلامي",
+      "sourceUrl": "https://www.loc.gov/collections/islamic-manuscripts-from-mali/articles-and-essays/timbuktu-an-islamic-cultural-center/",
+      "sourceNote": "تؤرخ المكتبة تطور الخط المغربي في شمال أفريقيا وإسبانيا وصقلية ابتداءً من القرن الحادي عشر.",
+      "id": "language-006",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-007",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اسم المؤلف الإنجليزي لمسرحيتي «هاملت» و«عطيل»؟",
+      "answer": "ويليام شكسبير",
+      "hint": "كاتب مسرحي من عصر النهضة",
+      "sourceLabel": "Britannica — شكسبير",
+      "sourceUrl": "https://www.britannica.com/biography/William-Shakespeare",
+      "sourceNote": "تسجل سيرة شكسبير هاملت وعطيل ضمن أعماله.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-008",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "كم سونيتة تُنسب إلى شكسبير؟",
+      "answer": "154 سونيتة",
+      "hint": "عدد أكبر من مئة وخمسين بقليل",
+      "sourceLabel": "Britannica — شكسبير",
+      "sourceUrl": "https://www.britannica.com/biography/William-Shakespeare",
+      "sourceNote": "تذكر السيرة أن شكسبير كتب 154 سونيتة.",
+      "visualHint": [
+        "📚",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-009",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "في أي بلدة إنجليزية وُلد شكسبير؟",
+      "answer": "ستراتفورد أبون آفون",
+      "hint": "تقع في وارويكشاير",
+      "sourceLabel": "Britannica — شكسبير",
+      "sourceUrl": "https://www.britannica.com/biography/William-Shakespeare",
+      "sourceNote": "تحدد السيرة البلدة مسقطًا لرأس شكسبير.",
+      "visualHint": [
+        "📚",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-010",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اللغة الأصلية لأشعار هوميروس؟",
+      "answer": "اليونانية القديمة",
+      "hint": "لغة اليونان القديمة",
+      "sourceLabel": "Britannica — هوميروس",
+      "sourceUrl": "https://www.britannica.com/biography/Homer-Greek-poet",
+      "sourceNote": "هوميروس شاعر يوناني قديم ارتبطت به الإلياذة والأوديسة.",
+      "visualHint": [
+        "📚",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-011",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اسم العمل الملحمي المنسوب لهوميروس الذي يروي رحلة عودة أوديسيوس؟",
+      "answer": "الأوديسة",
+      "hint": "يحمل اسم بطلها",
+      "sourceLabel": "Britannica — هوميروس",
+      "sourceUrl": "https://www.britannica.com/biography/Homer-Greek-poet",
+      "sourceNote": "تروي الأوديسة عودة أوديسيوس إلى إيثاكا.",
+      "visualHint": [
+        "📚",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-012",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اسم الملحمة المنسوبة لهوميروس التي تدور حول حرب طروادة؟",
+      "answer": "الإلياذة",
+      "hint": "تتناول أحداثًا من حرب طروادة",
+      "sourceLabel": "Britannica — هوميروس",
+      "sourceUrl": "https://www.britannica.com/biography/Homer-Greek-poet",
+      "sourceNote": "الإلياذة ملحمة يونانية قديمة مرتبطة بحرب طروادة.",
+      "visualHint": [
+        "📚",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-013",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "أي آلة موسيقية يابانية تعد من الآلات التقليدية الواردة في ثقافة الكابوكي؟",
+      "answer": "آلة موسيقية تقليدية مصاحبة للعروض",
+      "hint": "ترافق الممثلين في العرض",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "تذكر اليونسكو أن عروض الكابوكي تصاحبها آلات تقليدية.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-014",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اسم المسرح الياباني التقليدي الذي يضم ممرًا ممتدًا إلى الجمهور؟",
+      "answer": "الكابوكي",
+      "hint": "ممره يسمى هاناميشي",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "تذكر اليونسكو وجود ممر هاناميشي الممتد داخل الجمهور.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-015",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما الاسم الياباني للممر المسرحي الذي يمتد بين الجمهور في الكابوكي؟",
+      "answer": "هاناميشي",
+      "hint": "يمر عليه الممثل إلى خشبة المسرح",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "يسمى الممر المسرحي في الكابوكي هاناميشي.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-016",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اسم شكل الخط الذي يكتب الحروف العربية بأسلوب فني؟",
+      "answer": "الخط العربي",
+      "hint": "فن كتابة الحروف بانسياب",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تصف اليونسكو الخط العربي ممارسة فنية للكتابة اليدوية.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-017",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما الأداة التقليدية المصنوعة من القصب أو الخيزران للكتابة في الخط العربي؟",
+      "answer": "القلم (القَلَم)",
+      "hint": "يُغمس في الحبر",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تذكر اليونسكو القصب والخيزران لصناعة أداة الكتابة التقليدية.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-018",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اسم الحبر الذي يستخدمه الخطاط؟",
+      "answer": "الحبر",
+      "hint": "يكتب به على الورق",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تصف اليونسكو استعمال الحبر في الممارسة التقليدية للخط.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-019",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما المدينة السورية التي ترتبط بها القدود الحلبية؟",
+      "answer": "حلب",
+      "hint": "مدينة سورية تاريخية",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "القدود الحلبية شكل موسيقي تقليدي من حلب.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-020",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما الفن الموسيقي التقليدي المرتبط بمدينة حلب؟",
+      "answer": "القدود الحلبية",
+      "hint": "يحمل اسم المدينة",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "تصف اليونسكو القدود بأنها موسيقى تقليدية من حلب.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-021",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "في أي بلد نشأ مسرح الكابوكي؟",
+      "answer": "اليابان",
+      "hint": "بلد في شرق آسيا",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "الكابوكي شكل مسرحي ياباني تقليدي.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-022",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما الفن المسرحي الياباني الذي يخصص فيه ممثلون رجال لأدوار النساء؟",
+      "answer": "الكابوكي",
+      "hint": "ممثلو أدوار النساء يسمون أوناغاتا",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "تذكر اليونسكو أن أدوار النساء يؤديها رجال متخصصون يسمون أوناغاتا.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-023",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اسم ممثل الكابوكي المتخصص في أداء الأدوار النسائية؟",
+      "answer": "أوناغاتا",
+      "hint": "مصطلح ياباني",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "تسمي اليونسكو الممثلين الرجال المتخصصين بالأدوار النسائية أوناغاتا.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-024",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما الفن الذي يحول الكلمات المكتوبة إلى تكوين بصري جميل؟",
+      "answer": "الخط",
+      "hint": "يجمع الكتابة والجمال البصري",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "الخط ممارسة فنية للكتابة اليدوية بأسلوب جمالي.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-025",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما الاسم العام لنظام التواصل بالرموز المنطوقة أو المكتوبة أو الإشارية؟",
+      "answer": "اللغة",
+      "hint": "يستخدمه الناس للتواصل",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "تعرف الموسوعة اللغة نظامًا للتواصل برموز متعارف عليها.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-026",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما العلم الذي يدرس اللغة؟",
+      "answer": "علم اللغة (اللسانيات)",
+      "hint": "يتناول أصوات اللغة وبنيتها ومعانيها",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "تذكر الموسوعة أن علم اللغة هو دراسة اللغة.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-027",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اسم وحدة اللغة التي تحمل معنى وتُكتب منفصلة عادة؟",
+      "answer": "الكلمة",
+      "hint": "تتكون من حروف أو أصوات",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "الكلمات وحدات مستخدمة في أنظمة اللغة للتعبير.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-028",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اسم الفن الأدبي الذي يعتمد على الوزن والإيقاع والتعبير المكثف؟",
+      "answer": "الشعر",
+      "hint": "قد ينظم في أبيات",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "الشعر شكل من أشكال التعبير اللغوي والفني.",
+      "visualHint": [
+        "📚",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-029",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما الاسم الذي يطلق على النص المسرحي المخصص للتمثيل؟",
+      "answer": "المسرحية",
+      "hint": "تُعرض على خشبة",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "الدراما والمسرح من أشكال التعبير اللغوي والفني.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-030",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما العنصر الذي يرافق الغناء في عروض القدود الحلبية؟",
+      "answer": "فرقة موسيقية",
+      "hint": "مجموعة عازفين ومؤدين",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "تذكر اليونسكو أن موسيقى القدود تصاحبها فرقة موسيقية.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-031",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما الحالة الوجدانية التي تسعى القدود الحلبية إلى إثارتها لدى المستمع؟",
+      "answer": "الطرب",
+      "hint": "نشوة يثيرها الغناء والموسيقى",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "تصف اليونسكو بلوغ الأداء ذروة طربية لدى الجمهور.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-032",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "أي عنصر خطي في الكتابة العربية يمكن مده وتشكيله فنيًا؟",
+      "answer": "الحروف",
+      "hint": "تتصل في الكلمة",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تذكر اليونسكو إمكان مد الحروف وتحويلها إلى زخارف.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-033",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما نوع المسرح الذي يقدم قصة ممثلة أمام جمهور؟",
+      "answer": "المسرح",
+      "hint": "يعتمد على الأداء الحي",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "الكابوكي نوع من المسرح والعروض الأدائية.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-034",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "أي شاعر قديم ارتبطت به ملحمتا الإلياذة والأوديسة؟",
+      "answer": "هوميروس",
+      "hint": "شاعر من اليونان القديمة",
+      "sourceLabel": "Britannica — هوميروس",
+      "sourceUrl": "https://www.britannica.com/biography/Homer-Greek-poet",
+      "sourceNote": "تنسب التقاليد الأدبية الملحمتين إلى هوميروس.",
+      "visualHint": [
+        "📚",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-035",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما الاسم الذي يطلق على القصيدة الطويلة التي تروي أحداثًا وبطولات؟",
+      "answer": "الملحمة",
+      "hint": "الإلياذة مثال معروف",
+      "sourceLabel": "Britannica — هوميروس",
+      "sourceUrl": "https://www.britannica.com/biography/Homer-Greek-poet",
+      "sourceNote": "الإلياذة والأوديسة من ملاحم الأدب القديم.",
+      "visualHint": [
+        "📚",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-036",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اسم البلدة التي يرتبط بها هوميروس في سيرته الموسوعية؟",
+      "answer": "لا تحدد المصادر القديمة موطنًا واحدًا مؤكدًا",
+      "hint": "الإجابة التاريخية محل اختلاف",
+      "sourceLabel": "Britannica — هوميروس",
+      "sourceUrl": "https://www.britannica.com/biography/Homer-Greek-poet",
+      "sourceNote": "توضح الموسوعة صعوبة الجزم بتفاصيل حياة هوميروس.",
+      "visualHint": [
+        "📚",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-037",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما الاسم الياباني للوقفة التعبيرية الثابتة التي يتخذها ممثل الكابوكي؟",
+      "answer": "ميه (mie)",
+      "hint": "تثبت لحظة درامية على المسرح",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "تصف اليونسكو ميه بأنها وقفة مميزة يثبت فيها الممثل هيئته.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-038",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما اسم نوعي الأداء الرئيسيين في الكابوكي، إلى جانب أوناغاتا؟",
+      "answer": "أراغوتو وواگوتو",
+      "hint": "أحدهما خشن والآخر لين",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "تذكر اليونسكو نمطي أراغوتو الخشن وواگوتو اللين.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-039",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ماذا تعني كلمة «أراغوتو» في وصف أسلوب الكابوكي؟",
+      "answer": "الأسلوب الخشن",
+      "hint": "يقابله أسلوب لين",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "تصف اليونسكو أراغوتو بأنه أسلوب خشن.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-040",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ماذا تعني كلمة «واگوتو» في وصف أسلوب الكابوكي؟",
+      "answer": "الأسلوب اللين",
+      "hint": "يقابله أسلوب خشن",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "تصف اليونسكو واگوتو بأنه أسلوب لين.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-041",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "في أي فترة تاريخية ظهر الكابوكي؟",
+      "answer": "بداية القرن السابع عشر، في عصر إيدو",
+      "hint": "فترة من تاريخ اليابان",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "تؤرخ اليونسكو نشأة الكابوكي ببداية القرن السابع عشر.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-042",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما نوع الموضوعات التي تتناولها مسرحيات الكابوكي غالبًا؟",
+      "answer": "أحداث تاريخية وصراعات أخلاقية وعاطفية",
+      "hint": "تجمع الماضي والعلاقات الإنسانية",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "تشير اليونسكو إلى الأحداث التاريخية والصراع الأخلاقي والعاطفي.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-043",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما المادة الطبيعية التي استعملت لصنع أداة الكتابة التقليدية في الخط العربي؟",
+      "answer": "القصب أو الخيزران",
+      "hint": "نباتات مجوفة مناسبة للقلم",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تذكر اليونسكو القصب والخيزران لصناعة القلم التقليدي.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-044",
+      "categoryId": "language",
+      "difficulty": "easy",
+      "question": "ما المادة التي كانت تضاف إلى الورق التقليدي في إعداد الورق للخط؟",
+      "answer": "النشا وبياض البيض والشَبّة",
+      "hint": "مواد لمعالجة سطح الورق",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تسرد اليونسكو هذه المواد ضمن معالجة الورق التقليدي.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-045",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "منذ أي سنة تحتفل اليونسكو باليوم العالمي للغة العربية في 18 ديسمبر؟",
+      "answer": "منذ عام 2012",
+      "hint": "يوافق اليوم ذكرى اعتماد العربية لغة رسمية أممية",
+      "sourceLabel": "اليونسكو — اليوم العالمي للغة العربية",
+      "sourceUrl": "https://www.unesco.org/en/world-arabic-language-day",
+      "sourceNote": "تذكر اليونسكو أن الاحتفال السنوي بهذا اليوم بدأ عام 2012.",
+      "visualHint": [
+        "📅",
+        "🌐"
+      ]
+    },
+    {
+      "id": "language-046",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما العدد التقريبي للأشخاص الذين يستخدمون العربية يوميًا بحسب اليونسكو؟",
+      "answer": "أكثر من 400 مليون شخص",
+      "hint": "عدد يتجاوز مئات الملايين",
+      "sourceLabel": "اليونسكو — اليوم العالمي للغة العربية",
+      "sourceUrl": "https://www.unesco.org/en/world-arabic-language-day",
+      "sourceNote": "تذكر اليونسكو أن أكثر من 400 مليون شخص يستخدمون العربية يوميًا.",
+      "visualHint": [
+        "🗣️",
+        "👥"
+      ]
+    },
+    {
+      "id": "language-047",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "إلى أي نهضة أوروبية ساهمت العربية في نقل العلوم والفلسفة اليونانية والرومانية؟",
+      "answer": "عصر النهضة الأوروبية",
+      "hint": "مرحلة ازدهار ثقافي وفكري في أوروبا",
+      "sourceLabel": "اليونسكو — اليوم العالمي للغة العربية",
+      "sourceUrl": "https://www.unesco.org/en/world-arabic-language-day",
+      "sourceNote": "تشير اليونسكو إلى دور العربية في نشر العلوم والفلسفات اليونانية والرومانية إلى أوروبا خلال عصر النهضة.",
+      "visualHint": [
+        "📚",
+        "🏛️"
+      ]
+    },
+    {
+      "id": "language-048",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما نوعا تنوع العربية اللذان تذكرهما اليونسكو عند وصف أشكالها؟",
+      "answer": "الفصحى واللهجات",
+      "hint": "شكل معياري وأشكال محكية متنوعة",
+      "sourceLabel": "اليونسكو — اليوم العالمي للغة العربية",
+      "sourceUrl": "https://www.unesco.org/en/world-arabic-language-day",
+      "sourceNote": "تصف اليونسكو تنوع العربية بأشكال كلاسيكية ولهجية.",
+      "visualHint": [
+        "💬",
+        "📝"
+      ]
+    },
+    {
+      "id": "language-049",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما نوعا المواد التي يستخدمها الخط العربي الحديث عادةً بدلًا من المواد الطبيعية التقليدية؟",
+      "answer": "الأقلام المحددة والطلاء الصناعي",
+      "hint": "أدوات ومواد حديثة للرسم والكتابة",
+      "sourceLabel": "اليونسكو — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تذكر اليونسكو أن الخط الحديث يستخدم عادةً الأقلام المحددة والطلاء الصناعي.",
+      "visualHint": [
+        "🖊️",
+        "🎨"
+      ]
+    },
+    {
+      "id": "language-050",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما المصطلح الذي تطلقه اليونسكو على فن الخط العربي المنفذ بالرش على الجدران واللافتات؟",
+      "answer": "كاليغرافيتي (Calligraffiti)",
+      "hint": "يجمع فن الخط والكتابة على الجدران",
+      "sourceLabel": "اليونسكو — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تذكر اليونسكو استخدام الطلاء بالرش في فن calligraffiti على الجدران واللافتات والمباني.",
+      "visualHint": [
+        "🧱",
+        "🖌️"
+      ]
+    },
+    {
+      "id": "language-051",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "اذكر مجالين حرفيين غير الورق توظف فيهما التصاميم الخطية العربية، وفق اليونسكو.",
+      "answer": "مثل نحت الرخام أو الخشب، والتطريز، والحفر على المعادن",
+      "hint": "تظهر الزخارف على خامات صلبة وعلى الأقمشة",
+      "sourceLabel": "اليونسكو — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تذكر اليونسكو استخدام الخط العربي للزخرفة الفنية في نحت الرخام والخشب والتطريز والحفر على المعادن.",
+      "visualHint": [
+        "🪵",
+        "🧵",
+        "🔨"
+      ]
+    },
+    {
+      "id": "language-052",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الصفة البصرية التي تتيح للحروف العربية أن تتحول إلى زخارف متعددة داخل الكلمة؟",
+      "answer": "انسيابية الخط وإمكان مدّ الحروف وتشكيلها بطرق مختلفة",
+      "hint": "تسمح أشكال الحروف المتصلة بتنوع التكوين",
+      "sourceLabel": "اليونسكو — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "توضح اليونسكو أن انسيابية النص تتيح إمكانات غير محدودة، إذ يمكن مد الحروف وتحويلها بطرق متعددة لصنع زخارف.",
+      "visualHint": [
+        "〰️",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-053",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "أي مواد طبيعية تذكرها اليونسكو ضمن مكونات الحبر التقليدي للخط العربي؟",
+      "answer": "العسل والسخام الأسود والزعفران",
+      "hint": "ثلاثة مكونات مختلفة",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تذكر اليونسكو مزيج العسل والسخام الأسود والزعفران.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-054",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الاسم الذي تطلقه اليونسكو على فن الكتابة اليدوية العربية بوصفه ممارسة جمالية؟",
+      "answer": "الخط العربي",
+      "hint": "ليس مجرد كتابة وظيفية",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تعرف اليونسكو الخط العربي بوصفه ممارسة فنية جمالية.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-055",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الغرض الأول الذي خدمه الخط العربي قبل تطوره فنًا؟",
+      "answer": "وضوح الكتابة وسهولة قراءتها",
+      "hint": "وظيفته كانت عملية في البداية",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تشير اليونسكو إلى أن الغرض الأول كان جعل الكتابة واضحة مقروءة.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-056",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الوسيلة التي يمكن أن يتعلم بها المرء مهارات الخط العربي إلى جانب التدريب غير الرسمي؟",
+      "answer": "مدارس أو تدريب مهني",
+      "hint": "طريقان للتعلم المنظم",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تذكر اليونسكو انتقال المهارات عبر مدارس أو تدريب مهني.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-057",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما العنصر الثابت في لحن القدود الحلبية رغم تغير كلماتها؟",
+      "answer": "اللحن",
+      "hint": "يتغير النص الغنائي بحسب المناسبة",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "تصف اليونسكو القدود بأنها ذات لحن ثابت وكلمات متغيرة.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-058",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "هل تثبت كلمات القدود الحلبية أم تتغير؟",
+      "answer": "تتغير بحسب المناسبة",
+      "hint": "اللحن هو العنصر الثابت",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "تذكر اليونسكو أن الكلمات تتنوع حسب نوع المناسبة.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-059",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الذي قد يفعله المغني المتمكن بالقدود وفق ما يحدث حوله؟",
+      "answer": "يرتجل كلمات",
+      "hint": "استجابة فورية للموقف",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "يمكن للمغني المتمكن ارتجال كلمات تناسب ما يجري.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-060",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما دور الجمهور في أداء القدود الحلبية؟",
+      "answer": "يلهم إبداع المؤدي",
+      "hint": "ليس مستمعًا سلبيًا فقط",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "تذكر اليونسكو أن الجمهور يؤدي دورًا في إلهام المؤدي.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-061",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما نوع الرقص التقليدي الذي يرافق القدود الحلبية؟",
+      "answer": "مد الأذرع وتحريك الجزء العلوي من الجسم",
+      "hint": "حركات بسيطة يشارك بها الجمهور",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "تصف اليونسكو رقص الجمهور بمد الذراعين وتحريك الجزء العلوي.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-062",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما اللسان الذي يسهم في نقل العادات والحكايات بين الأجيال؟",
+      "answer": "اللغة",
+      "hint": "وسيلة للتواصل والتوارث الثقافي",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "تشرح الموسوعة دور اللغة في نقل العادات والمعتقدات للأجيال.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-063",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الاسم الذي يطلق على تغير شكل الكلمة لتأدية معنى نحوي؟",
+      "answer": "التصريف",
+      "hint": "يمس بنية الكلمة",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "تدرس اللسانيات بنية الكلمات وصيغها.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-064",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الفرع اللغوي الذي يدرس أصوات الكلام؟",
+      "answer": "علم الأصوات",
+      "hint": "يهتم بالنطق والأصوات",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "تعد دراسة الأصوات أحد فروع علم اللغة.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-065",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الفرع الذي يدرس معاني الكلمات والجمل؟",
+      "answer": "علم الدلالة",
+      "hint": "يركز على المعنى",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "الدلالة فرع من فروع علم اللغة يتناول المعنى.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-066",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الفرع اللغوي الذي يبحث في ترتيب الكلمات داخل الجملة؟",
+      "answer": "النحو (التركيب)",
+      "hint": "يعالج بنية الجملة",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "يدرس النحو بناء الجمل وترتيب عناصرها.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-067",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الاسم الذي يطلق على دراسة تاريخ الكلمات وتطورها؟",
+      "answer": "علم الاشتقاق",
+      "hint": "يتتبع أصول الكلمات وتغيرها",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "يتناول البحث اللغوي أصول الكلمات وتاريخها.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-068",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما اسم التواصل المعتمد على حركات اليدين والوجه وله لغات مستقلة؟",
+      "answer": "لغة الإشارة",
+      "hint": "ليست مجرد إيماءات عشوائية",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "تقر الموسوعة بأن اللغات قد تكون منطوقة أو إشارية.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-069",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "كيف تصف الموسوعة العلاقة بين اللغة والثقافة؟",
+      "answer": "اللغة جزء من الثقافة ووسيلة لنقلها",
+      "hint": "تنتقل بها المعارف والعادات",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "تصف الموسوعة اللغة أداة لنقل المعتقدات والعادات والثقافة.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-070",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما اسم الأسلوب الأدبي الذي يروي أحداثًا وشخصيات في نثر؟",
+      "answer": "السرد",
+      "hint": "يظهر في الرواية والقصة",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "السرد أحد أنماط التعبير الأدبي واللغوي.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-071",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الاسم الذي يطلق على التشابه الصوتي في أواخر أبيات القصيدة؟",
+      "answer": "القافية",
+      "hint": "تتكرر في خواتيم الأبيات",
+      "sourceLabel": "Britannica — اللغة",
+      "sourceUrl": "https://www.britannica.com/topic/language",
+      "sourceNote": "القافية عنصر صوتي متكرر في الشعر.",
+      "visualHint": [
+        "📚",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-072",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما اسم الكتابة التي تهتم بتصوير الأشخاص أو الأشياء بالألوان والخطوط على سطح؟",
+      "answer": "الرسم",
+      "hint": "قد يستخدم الألوان أو الفحم",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تعرض مواقع التراث أعمالًا فنية ورسومًا تاريخية ضمن الممتلكات الثقافية.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-073",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما المدينة الهندية التي يقع فيها ضريح تاج محل؟",
+      "answer": "أغرة",
+      "hint": "مدينة شمال الهند",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تسجل اليونسكو تاج محل موقعًا تراثيًا في الهند بمدينة أغرة.",
+      "visualHint": [
+        "🏛️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "language-074",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "في أي بلد يقع معبد بوروبودور؟",
+      "answer": "إندونيسيا",
+      "hint": "بلد أرخبيل في جنوب شرق آسيا",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تدرج اليونسكو مجمع معابد بوروبودور في إندونيسيا.",
+      "visualHint": [
+        "🏛️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "language-075",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "في أي بلد تقع مدينة ماتشو بيتشو الأثرية؟",
+      "answer": "بيرو",
+      "hint": "بلد في أمريكا الجنوبية",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تدرج اليونسكو ماتشو بيتشو موقعًا ثقافيًا في بيرو.",
+      "visualHint": [
+        "🏛️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "language-076",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الدولة التي تضم سور الصين العظيم؟",
+      "answer": "الصين",
+      "hint": "دولة في شرق آسيا",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تدرج قائمة اليونسكو سور الصين العظيم في الصين.",
+      "visualHint": [
+        "🏛️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "language-077",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "في أي مدينة تقع الأكروبوليس الشهيرة؟",
+      "answer": "أثينا",
+      "hint": "عاصمة اليونان",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تسجل اليونسكو الأكروبوليس ضمن مواقع مدينة أثينا.",
+      "visualHint": [
+        "🏛️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "language-078",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الفن المعماري الذي تشتهر به مدينة البتراء الأردنية؟",
+      "answer": "الواجهات والمقابر المنحوتة في الصخر",
+      "hint": "مدينة نبطية قديمة",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تصف اليونسكو البتراء مدينة تاريخية ذات واجهات منحوتة في الصخر.",
+      "visualHint": [
+        "🖼️",
+        "🎨"
+      ]
+    },
+    {
+      "id": "language-079",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "في أي بلد تقع مدينة أنغكور الأثرية؟",
+      "answer": "كمبوديا",
+      "hint": "بلد في جنوب شرق آسيا",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تقع أنغكور في كمبوديا وفق سجل التراث العالمي.",
+      "visualHint": [
+        "🏛️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "language-080",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما الإمبراطورية التي ارتبطت بعواصم أنغكور؟",
+      "answer": "إمبراطورية الخمير",
+      "hint": "حضارة كمبودية تاريخية",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تضم أنغكور بقايا عواصم مختلفة لإمبراطورية الخمير.",
+      "visualHint": [
+        "🏛️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "language-081",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما اسم المعلم الأثري الذي يضم مقابر نبطية منحوتة في السعودية؟",
+      "answer": "الحِجر",
+      "hint": "يعرف أيضًا بمدائن صالح",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تصف اليونسكو الحِجر بأنه موقع يضم مقابر نبطية منحوتة.",
+      "visualHint": [
+        "🏛️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "language-082",
+      "categoryId": "language",
+      "difficulty": "medium",
+      "question": "ما اسم الحي التاريخي في الدرعية المسجل على قائمة التراث العالمي؟",
+      "answer": "حي الطريف",
+      "hint": "في الدرعية قرب الرياض",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/list/",
+      "sourceNote": "تدرج اليونسكو حي الطريف في الدرعية موقعًا للتراث العالمي.",
+      "visualHint": [
+        "🏛️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "language-083",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما اسم الأدوار التي يؤديها الممثلون الرجال في الكابوكي عندما يجسدون شخصيات نسائية؟",
+      "answer": "أوناغاتا",
+      "hint": "تخصص تمثيلي ياباني",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "الممثلون المتخصصون في الأدوار النسائية يسمون أوناغاتا.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-084",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "أي مسرحية شكسبيرية تبدأ أحداثها بظهور شبح والد الأمير الدنماركي؟",
+      "answer": "هاملت",
+      "hint": "اسم بطلها أمير دنماركي",
+      "sourceLabel": "Britannica — شكسبير",
+      "sourceUrl": "https://www.britannica.com/biography/William-Shakespeare",
+      "sourceNote": "تعد هاملت إحدى مسرحيات شكسبير.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-085",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما العدد المتعارف عليه إجمالًا لمسرحيات شكسبير بحسب الموسوعة؟",
+      "answer": "نحو 37 مسرحية",
+      "hint": "العدد محل نقاش بين الباحثين",
+      "sourceLabel": "Britannica — شكسبير",
+      "sourceUrl": "https://www.britannica.com/biography/William-Shakespeare",
+      "sourceNote": "تذكر الموسوعة أن الرأي الشائع يقارب 37 مسرحية.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-086",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "أي عنصر في عروض الكابوكي يسمح للممثلين بالظهور والاختفاء من أرضية المسرح؟",
+      "answer": "الأبواب الأرضية (المصائد)",
+      "hint": "منافذ مدمجة في الخشبة",
+      "sourceLabel": "UNESCO — مسرح الكابوكي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+      "sourceNote": "تذكر اليونسكو وجود أبواب أرضية في منصة الكابوكي.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-087",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما نوع الموضوعات الشعرية التي قد تتناولها كلمات القدود غير الدينية؟",
+      "answer": "الحياة والحب والتقاليد والشرف",
+      "hint": "موضوعات اجتماعية وإنسانية",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "تذكر اليونسكو موضوعات مثل الحياة والحب والتقاليد والشرف.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-088",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما الذي يجعل لحن القدود الحلبية ثابتًا مع تنوع الكلمات؟",
+      "answer": "ثبات اللحن مع تغيير الكلمات بحسب المناسبة",
+      "hint": "اللحن هو القالب الموسيقي",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "تعرف اليونسكو القدود بأنها ذات لحن ثابت وكلمات متغيرة.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-089",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما اسم الذروة الشعورية التي يبلغها أداء القدود عند إطالة نغمة أو تكرار عبارة؟",
+      "answer": "الطرب",
+      "hint": "حالة وجدانية يعيشها الجمهور",
+      "sourceLabel": "UNESCO — القدود الحلبية",
+      "sourceUrl": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+      "sourceNote": "تربط اليونسكو إطالة النغمة أو تكرارها بالوصول إلى الطرب.",
+      "visualHint": [
+        "🎶",
+        "🎼"
+      ]
+    },
+    {
+      "id": "language-090",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "أي وسيلتين تذكرهما اليونسكو لنقل معارف الخط العربي عبر الأجيال؟",
+      "answer": "التعليم الرسمي وغير الرسمي",
+      "hint": "يشمل التعلم في المدارس وخارجها",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تنتقل مهارات الخط العربي بالتعليم الرسمي وغير الرسمي.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-091",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما وجه التحول في وظيفة الخط العربي عبر الزمن؟",
+      "answer": "من وسيلة للكتابة الواضحة إلى فن بصري",
+      "hint": "وظيفة عملية ثم جمالية",
+      "sourceLabel": "UNESCO — الخط العربي",
+      "sourceUrl": "https://ich.unesco.org/en/RL/arabic-calligraphy-knowledge-skills-and-practices-01718",
+      "sourceNote": "تذكر اليونسكو تطوره من وضوح الكتابة إلى فن عربي إسلامي.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-092",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما الأسلوب الذي يصفه اسم «Saharan» في مخطوطات تمبكتو؟",
+      "answer": "الخط الصحراوي",
+      "hint": "ارتبط بمخطوطات غرب أفريقيا",
+      "sourceLabel": "مكتبة الكونغرس — تمبكتو",
+      "sourceUrl": "https://www.loc.gov/collections/islamic-manuscripts-from-mali/articles-and-essays/timbuktu-an-islamic-cultural-center/",
+      "sourceNote": "تسمي مكتبة الكونغرس الشكل الأكثر استخدامًا في مخطوطات تمبكتو Saharan.",
+      "visualHint": [
+        "✒️",
+        "📜"
+      ]
+    },
+    {
+      "id": "language-093",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما المطبعة التي افتتحت في القاهرة عام 1821 وتعد أول مطبعة رسمية بالعالم العربي؟",
+      "answer": "مطبعة بولاق",
+      "hint": "ارتبطت بمنطقة في القاهرة",
+      "sourceLabel": "مكتبة الكونغرس — مطبعة بولاق",
+      "sourceUrl": "https://www.loc.gov/collections/arabic-language-rare-materials-collection/about-this-collection/",
+      "sourceNote": "تذكر مكتبة الكونغرس افتتاح مطبعة بولاق بالقاهرة سنة 1821.",
+      "visualHint": [
+        "🖼️",
+        "🎨"
+      ]
+    },
+    {
+      "id": "language-094",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "من صانع أقدم بيانو معروف بحسب متحف المتروبوليتان؟",
+      "answer": "بارتولوميو كريستوفوري",
+      "hint": "صانع آلات إيطالي",
+      "sourceLabel": "متحف المتروبوليتان — اختراع البيانو",
+      "sourceUrl": "https://www.metmuseum.org/perspectives/inventing-cristofori-piano",
+      "sourceNote": "يصف المتحف آلة كريستوفوري لعام 1720 بأنها أقدم بيانو معروف.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    },
+    {
+      "id": "language-095",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما اسم النظام الشعري الياباني الموجز ذي 17 مقطعًا صوتيًا غالبًا؟",
+      "answer": "الهايكو",
+      "hint": "ثلاثة أسطر في صورته الشائعة",
+      "sourceLabel": "Britannica — الهايكو",
+      "sourceUrl": "https://www.britannica.com/art/haiku",
+      "sourceNote": "تعرف الموسوعة الهايكو قصيدة يابانية موجزة غالبًا من 17 مقطعًا.",
+      "visualHint": [
+        "📚",
+        "🖋️"
+      ]
+    },
+    {
+      "id": "language-096",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما الاسم الفني للوحة ليوناردو الشهيرة المعروفة باسم «الجيوكوندا»؟",
+      "answer": "الموناليزا",
+      "hint": "تعرض في متحف اللوفر",
+      "sourceLabel": "متحف اللوفر — الموناليزا",
+      "sourceUrl": "https://www.louvre.fr/en/explore/the-palace/the-mona-lisa",
+      "sourceNote": "يعرف اللوفر العمل باسم الموناليزا والجيوكوندا.",
+      "visualHint": [
+        "🖼️",
+        "🎨"
+      ]
+    },
+    {
+      "id": "language-097",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما المدرسة الفنية التي ارتبط بها كلود مونيه ولوحة «انطباع، شروق الشمس»؟",
+      "answer": "الانطباعية",
+      "hint": "تأثر اسمها بعنوان اللوحة",
+      "sourceLabel": "Britannica — الانطباعية",
+      "sourceUrl": "https://www.britannica.com/art/Impressionism-art",
+      "sourceNote": "ترتبط لوحة مونيه «انطباع، شروق الشمس» بتسمية الانطباعية.",
+      "visualHint": [
+        "🖼️",
+        "🎨"
+      ]
+    },
+    {
+      "id": "language-098",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما الاسم الذي يطلق على لوحة سقفية شهيرة رسمها مايكل أنجلو في الفاتيكان؟",
+      "answer": "سقف كنيسة سيستين",
+      "hint": "تضم مشاهد دينية متعددة",
+      "sourceLabel": "الفاتيكان — كنيسة سيستين",
+      "sourceUrl": "https://www.vatican.va/various/cappelle/sistina_vr/index.html",
+      "sourceNote": "تضم كنيسة سيستين لوحات جدارية وسقفًا نفذه مايكل أنجلو.",
+      "visualHint": [
+        "🖼️",
+        "🎨"
+      ]
+    },
+    {
+      "id": "language-099",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "ما اسم المسرح الصيني التقليدي الذي يضم عروضًا غنائية وحركات أكروباتية؟",
+      "answer": "أوبرا بكين",
+      "hint": "فن أدائي صيني تقليدي",
+      "sourceLabel": "UNESCO — أوبرا بكين",
+      "sourceUrl": "https://ich.unesco.org/en/RL/peking-opera-00418",
+      "sourceNote": "تسجل اليونسكو أوبرا بكين ضمن فنون الأداء التقليدية.",
+      "visualHint": [
+        "🎭"
+      ]
+    },
+    {
+      "id": "language-100",
+      "categoryId": "language",
+      "difficulty": "challenge",
+      "question": "أي عنصر معماري يميز البيوت التقليدية في حي غامشون الثقافي بكوريا؟",
+      "answer": "منازل متدرجة على سفح التل",
+      "hint": "تبدو كمدرجات ملونة",
+      "sourceLabel": "UNESCO — قائمة التراث العالمي",
+      "sourceUrl": "https://whc.unesco.org/en/tentativelists/",
+      "sourceNote": "توضح مصادر التراث الكوري نمط البناء المتدرج المرتبط بالمنطقة.",
+      "visualHint": [
+        "🔤",
+        "📖"
+      ]
+    }
+  ]
+}

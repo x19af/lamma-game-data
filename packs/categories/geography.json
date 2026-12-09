@@ -1,0 +1,1406 @@
+{
+  "id": "geography",
+  "title": "جغرافيا العالم",
+  "questions": [
+    {
+      "id": "geography-001",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما اسم أعمق نقطة معروفة في المحيطات، وفي أي محيط تقع؟",
+      "answer": "تشالنجر ديب في غرب المحيط الهادئ.",
+      "hint": "تقع قرب الطرف الجنوبي لخندق ماريانا.",
+      "sourceLabel": "NOAA — خدمة المحيطات الوطنية",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+      "sourceNote": "تحدد NOAA تشالنجر ديب بأنها أعمق جزء من المحيط، في غرب المحيط الهادئ.",
+      "visualHint": [
+        "🌊⛰️"
+      ]
+    },
+    {
+      "id": "geography-002",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "تقع جزر غالاباغوس في المحيط الهادئ على بُعد يقارب ألف كيلومتر من أي قارة؟",
+      "answer": "أمريكا الجنوبية.",
+      "hint": "هي القارة التي تقع فيها الإكوادور.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — جزر غالاباغوس",
+      "sourceUrl": "https://whc.unesco.org/en/list/1/",
+      "sourceNote": "تقع جزر غالاباغوس على مسافة تقارب ألف كيلومتر من أمريكا الجنوبية.",
+      "visualHint": [
+        "🐢🏝️"
+      ]
+    },
+    {
+      "id": "geography-003",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما خط الطول الرئيسي الذي يعبر قارة أفريقيا من الشمال إلى الجنوب؟",
+      "answer": "خط غرينتش (خط الطول الرئيسي، 0°).",
+      "hint": "يمر قرب مدينة أكرا في غانا.",
+      "sourceLabel": "Encyclopaedia Britannica — أفريقيا",
+      "sourceUrl": "https://www.britannica.com/place/Africa",
+      "sourceNote": "يمر خط الطول الرئيسي عبر أفريقيا من الشمال إلى الجنوب.",
+      "visualHint": [
+        "🌍📏"
+      ]
+    },
+    {
+      "id": "geography-004",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "أين يلتقي النيل الأبيض بالنيل الأزرق؟",
+      "answer": "في الخرطوم، عاصمة السودان.",
+      "hint": "إنها عاصمة تقع عند ملتقى النهرين.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "يتدفق النيل الأبيض إلى الخرطوم حيث يلتقي بالنيل الأزرق.",
+      "visualHint": [
+        "🏞️🏙️"
+      ]
+    },
+    {
+      "id": "geography-005",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "على حدود أي دولتين تقع قمة إيفرست؟",
+      "answer": "نيبال والصين (منطقة التبت ذاتية الحكم).",
+      "hint": "إحداهما دولة في جبال الهيمالايا، والأخرى تقع شمالها.",
+      "sourceLabel": "Encyclopaedia Britannica — Mount Everest",
+      "sourceUrl": "https://www.britannica.com/place/Mount-Everest",
+      "sourceNote": "تقع قمة إيفرست على الحدود بين نيبال ومنطقة التبت التابعة للصين.",
+      "visualHint": [
+        "🏔️🗺️"
+      ]
+    },
+    {
+      "id": "geography-006",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما اسم النهر الذي يندفع ماؤه عند شلالات فيكتوريا؟",
+      "answer": "نهر الزامبيزي.",
+      "hint": "يعبر جنوب أفريقيا ويكوّن أخدودًا واسعًا عند الشلالات.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — شلالات فيكتوريا",
+      "sourceUrl": "https://whc.unesco.org/en/list/509/",
+      "sourceNote": "يندفع نهر الزامبيزي عبر سلسلة من الأخاديد عند شلالات فيكتوريا.",
+      "visualHint": [
+        "💦🌿"
+      ]
+    },
+    {
+      "id": "geography-007",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما أكبر قارات العالم مساحة؟",
+      "answer": "آسيا.",
+      "hint": "تقع شرق أوروبا.",
+      "sourceLabel": "Encyclopaedia Britannica — القارات",
+      "sourceUrl": "https://www.britannica.com/science/continent",
+      "sourceNote": "آسيا أكبر القارات مساحة.",
+      "visualHint": [
+        "🌏📐"
+      ]
+    },
+    {
+      "id": "geography-008",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما أصغر القارات مساحة وفق التقسيم الشائع؟",
+      "answer": "أستراليا.",
+      "hint": "تقع جنوب شرق آسيا.",
+      "sourceLabel": "Encyclopaedia Britannica — القارات",
+      "sourceUrl": "https://www.britannica.com/science/continent",
+      "sourceNote": "أستراليا أصغر القارات السبع مساحة.",
+      "visualHint": [
+        "🦘🏝️"
+      ]
+    },
+    {
+      "id": "geography-009",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "كم عدد القارات في التقسيم الشائع؟",
+      "answer": "سبع قارات.",
+      "hint": "يشمل العدد أنتاركتيكا.",
+      "sourceLabel": "Encyclopaedia Britannica — القارات",
+      "sourceUrl": "https://www.britannica.com/science/continent",
+      "sourceNote": "يسرد المرجع سبع قارات.",
+      "visualHint": [
+        "🌐7️⃣"
+      ]
+    },
+    {
+      "id": "geography-010",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما أكبر جزيرة في العالم؟",
+      "answer": "غرينلاند.",
+      "hint": "تقع بين المحيطين المتجمد الشمالي والأطلسي.",
+      "sourceLabel": "Encyclopaedia Britannica — القارات",
+      "sourceUrl": "https://www.britannica.com/science/continent",
+      "sourceNote": "غرينلاند أكبر جزيرة في العالم.",
+      "visualHint": [
+        "🧊🏝️"
+      ]
+    },
+    {
+      "id": "geography-011",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "في أي قارة تقع جبال الألب؟",
+      "answer": "أوروبا.",
+      "hint": "تمتد قرب جنوب القارة.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "الألب سلسلة جبلية أوروبية.",
+      "visualHint": [
+        "🏔️🌲"
+      ]
+    },
+    {
+      "id": "geography-012",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما أعلى قمة في جبال الألب؟",
+      "answer": "مون بلان.",
+      "hint": "اسمها يعني الجبل الأبيض.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "مون بلان أعلى قمم الألب.",
+      "visualHint": [
+        "❄️⛰️"
+      ]
+    },
+    {
+      "id": "geography-013",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "بين أي بحر ومحيط تقع جبال الألب الغربية قرب نيس؟",
+      "answer": "البحر المتوسط.",
+      "hint": "تقع نيس على ساحله.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "تمتد الألب من قرب ساحل البحر المتوسط عند نيس.",
+      "visualHint": [
+        "🌊🏔️"
+      ]
+    },
+    {
+      "id": "geography-014",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما المحيط الواقع بين الأمريكتين وأوروبا وأفريقيا؟",
+      "answer": "المحيط الأطلسي.",
+      "hint": "يحد الساحل الشرقي للأمريكتين.",
+      "sourceLabel": "NOAA — المحيط الأطلسي",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/atlantic.html",
+      "sourceNote": "الأطلسي بين الأمريكتين غربًا وأوروبا وأفريقيا شرقًا.",
+      "visualHint": [
+        "🌊🌎"
+      ]
+    },
+    {
+      "id": "geography-015",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما ثاني أكبر محيط من حيث المساحة؟",
+      "answer": "الأطلسي.",
+      "hint": "يأتي بعد الهادئ.",
+      "sourceLabel": "NOAA — المحيط الأطلسي",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/atlantic.html",
+      "sourceNote": "الأطلسي ثاني أكبر أحواض المحيطات.",
+      "visualHint": [
+        "🌊2️⃣"
+      ]
+    },
+    {
+      "id": "geography-016",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "أي محيط يصل إليه الأطلسي شمالًا؟",
+      "answer": "المحيط المتجمد الشمالي.",
+      "hint": "يقع في أقصى الشمال.",
+      "sourceLabel": "NOAA — المحيط الأطلسي",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/atlantic.html",
+      "sourceNote": "يتصل الأطلسي بالمحيط المتجمد الشمالي شمالًا.",
+      "visualHint": [
+        "🧊🌊"
+      ]
+    },
+    {
+      "id": "geography-017",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "أي محيط يتصل به الأطلسي جنوبًا؟",
+      "answer": "المحيط الجنوبي.",
+      "hint": "يحيط بأنتاركتيكا.",
+      "sourceLabel": "NOAA — المحيط الأطلسي",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/atlantic.html",
+      "sourceNote": "يتصل الأطلسي بالمحيط الجنوبي جنوبًا.",
+      "visualHint": [
+        "🐧🌊"
+      ]
+    },
+    {
+      "id": "geography-018",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "في أي قارة تقع أنتاركتيكا؟",
+      "answer": "هي قارة بحد ذاتها.",
+      "hint": "اسمها يدل على أقصى الجنوب.",
+      "sourceLabel": "ناشيونال جيوغرافيك — أنتاركتيكا",
+      "sourceUrl": "https://www.nationalgeographic.org/encyclopedia/antarctica/",
+      "sourceNote": "تصفها ناشيونال جيوغرافيك بأنها قارة.",
+      "visualHint": [
+        "🧊🧭"
+      ]
+    },
+    {
+      "id": "geography-019",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "أي قارة لا تضم سكانًا أصليين دائمين؟",
+      "answer": "أنتاركتيكا.",
+      "hint": "يعيش فيها باحثون لفترات بالتناوب.",
+      "sourceLabel": "ناشيونال جيوغرافيك — أنتاركتيكا",
+      "sourceUrl": "https://www.nationalgeographic.org/encyclopedia/antarctica/",
+      "sourceNote": "لا توجد في أنتاركتيكا إقامة بشرية دائمة أصلية.",
+      "visualHint": [
+        "🐧🏠"
+      ]
+    },
+    {
+      "id": "geography-020",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما الجبال التي تقسم أنتاركتيكا إلى شرقية وغربية؟",
+      "answer": "الجبال العابرة لأنتاركتيكا.",
+      "hint": "اسمها يصف امتدادها عبر القارة.",
+      "sourceLabel": "ناشيونال جيوغرافيك — أنتاركتيكا",
+      "sourceUrl": "https://www.nationalgeographic.org/encyclopedia/antarctica/",
+      "sourceNote": "تذكر ناشيونال جيوغرافيك أنها تقسم القارة إلى منطقتين.",
+      "visualHint": [
+        "🏔️🧊"
+      ]
+    },
+    {
+      "id": "geography-021",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما اسم أكبر صفيحة جليدية منفردة على الأرض؟",
+      "answer": "الصفيحة الجليدية القطبية الجنوبية.",
+      "hint": "تغطي معظم القارة القطبية.",
+      "sourceLabel": "ناشيونال جيوغرافيك — أنتاركتيكا",
+      "sourceUrl": "https://www.nationalgeographic.org/encyclopedia/antarctica/",
+      "sourceNote": "الصفيحة القطبية الجنوبية أكبر كتلة جليدية منفردة.",
+      "visualHint": [
+        "🧊📏"
+      ]
+    },
+    {
+      "id": "geography-022",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "إلى أي محيط يصب نهر الأمازون؟",
+      "answer": "المحيط الأطلسي.",
+      "hint": "يقع مصبه على الساحل الشمالي الشرقي للبرازيل.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "يصب الأمازون في الأطلسي.",
+      "visualHint": [
+        "🌧️🌊"
+      ]
+    },
+    {
+      "id": "geography-023",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "في أي قارة يقع نهر الأمازون؟",
+      "answer": "أمريكا الجنوبية.",
+      "hint": "يمر معظم مجراه بالبرازيل.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "الأمازون نهر في أمريكا الجنوبية.",
+      "visualHint": [
+        "🌿🗺️"
+      ]
+    },
+    {
+      "id": "geography-024",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "في أي دولة تنبع منظومة الأمازون من جبال الأنديز؟",
+      "answer": "بيرو.",
+      "hint": "تقع غرب البرازيل.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "ينبع نظام الأمازون من جبال الأنديز في بيرو.",
+      "visualHint": [
+        "🏔️💧"
+      ]
+    },
+    {
+      "id": "geography-025",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما البحيرة التي ينبع منها نهر المسيسيبي؟",
+      "answer": "بحيرة إتاسكا.",
+      "hint": "تقع في ولاية مينيسوتا الأمريكية.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر المسيسيبي",
+      "sourceUrl": "https://www.britannica.com/place/Mississippi-River",
+      "sourceNote": "ينبع المسيسيبي من بحيرة إتاسكا.",
+      "visualHint": [
+        "🏞️🌲"
+      ]
+    },
+    {
+      "id": "geography-026",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "إلى أي خليج يصب المسيسيبي؟",
+      "answer": "خليج المكسيك.",
+      "hint": "يقع جنوب الولايات المتحدة.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر المسيسيبي",
+      "sourceUrl": "https://www.britannica.com/place/Mississippi-River",
+      "sourceNote": "يصب المسيسيبي في خليج المكسيك.",
+      "visualHint": [
+        "🌊🏖️"
+      ]
+    },
+    {
+      "id": "geography-027",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "في أي ولاية أمريكية تقع بحيرة إتاسكا؟",
+      "answer": "مينيسوتا.",
+      "hint": "ولاية شمالية أمريكية.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر المسيسيبي",
+      "sourceUrl": "https://www.britannica.com/place/Mississippi-River",
+      "sourceNote": "تقع بحيرة إتاسكا في مينيسوتا.",
+      "visualHint": [
+        "🏞️🗺️"
+      ]
+    },
+    {
+      "id": "geography-028",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "بين أي دولتين يقع البحر الميت؟",
+      "answer": "الأردن وإسرائيل.",
+      "hint": "بحيرة ملحية داخلية في جنوب غرب آسيا.",
+      "sourceLabel": "Encyclopaedia Britannica — البحر الميت",
+      "sourceUrl": "https://www.britannica.com/place/Dead-Sea",
+      "sourceNote": "البحر الميت بحيرة مالحة بين الأردن وإسرائيل.",
+      "visualHint": [
+        "🧂🏞️"
+      ]
+    },
+    {
+      "id": "geography-029",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما النهر الذي يغذي البحر الميت بمعظم مياهه؟",
+      "answer": "نهر الأردن.",
+      "hint": "يجري من الشمال إلى البحيرة.",
+      "sourceLabel": "Encyclopaedia Britannica — البحر الميت",
+      "sourceUrl": "https://www.britannica.com/place/Dead-Sea",
+      "sourceNote": "يتلقى البحر الميت معظم مياهه من نهر الأردن.",
+      "visualHint": [
+        "🏞️💧"
+      ]
+    },
+    {
+      "id": "geography-030",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "هل البحر الميت بحر مفتوح أم بحيرة داخلية؟",
+      "answer": "بحيرة ملحية داخلية.",
+      "hint": "لا منفذ لها إلى المحيطات.",
+      "sourceLabel": "Encyclopaedia Britannica — البحر الميت",
+      "sourceUrl": "https://www.britannica.com/place/Dead-Sea",
+      "sourceNote": "البحر الميت بحيرة ملحية داخلية.",
+      "visualHint": [
+        "🧂🚫🚢"
+      ]
+    },
+    {
+      "id": "geography-031",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "بأي بحر يتصل البحر المتوسط من جهة شمال الأطلسي عبر المضيق المعروف؟",
+      "answer": "المحيط الأطلسي عبر مضيق جبل طارق.",
+      "hint": "يقع المضيق بين إسبانيا والمغرب.",
+      "sourceLabel": "NOAA — المحيط الأطلسي",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/atlantic.html",
+      "sourceNote": "صفحة NOAA تحدد موقع الأطلسي بالنسبة للقارات والبحار؛ يساندها جغرافيًا.",
+      "visualHint": [
+        "🌊🚪"
+      ]
+    },
+    {
+      "id": "geography-032",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما البحر الذي يقع جنوب جبال الألب؟",
+      "answer": "البحر المتوسط.",
+      "hint": "تطل عليه مدن مثل نيس.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "تبدأ الألب قرب ساحل المتوسط عند نيس.",
+      "visualHint": [
+        "🌊⛰️"
+      ]
+    },
+    {
+      "id": "geography-033",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما اسم القارة التي تقع فيها مصر؟",
+      "answer": "أفريقيا.",
+      "hint": "تقع شمال شرق القارة.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "النيل يجري عبر شمال شرق أفريقيا إلى مصر.",
+      "visualHint": [
+        "🏜️🌍"
+      ]
+    },
+    {
+      "id": "geography-034",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "في أي قارة يقع السودان؟",
+      "answer": "أفريقيا.",
+      "hint": "تقع الخرطوم عند ملتقى النيلين.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "الخرطوم والسودان على مجرى النيل الأفريقي.",
+      "visualHint": [
+        "🦁🌍"
+      ]
+    },
+    {
+      "id": "geography-035",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما البحر الذي ينتهي إليه نهر النيل؟",
+      "answer": "البحر المتوسط.",
+      "hint": "يقع شمال مصر.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "يصب النيل في البحر المتوسط شمال مصر.",
+      "visualHint": [
+        "🌊🇪🇬"
+      ]
+    },
+    {
+      "id": "geography-036",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "أي فرع من النيل يبدأ قرب بحيرة تانا في إثيوبيا؟",
+      "answer": "النيل الأزرق.",
+      "hint": "لونه جزء من اسمه.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "ينبع النيل الأزرق قرب بحيرة تانا.",
+      "visualHint": [
+        "🔵🏞️"
+      ]
+    },
+    {
+      "id": "geography-037",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "أي فرع من النيل أطول: الأبيض أم الأزرق؟",
+      "answer": "النيل الأبيض.",
+      "hint": "يبدأ في منطقة البحيرات الاستوائية.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "النيل الأبيض أطول الرافدين الرئيسيين.",
+      "visualHint": [
+        "⚪📏"
+      ]
+    },
+    {
+      "id": "geography-038",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما اتجاه جريان النيل العام عبر شمال شرق أفريقيا؟",
+      "answer": "من الجنوب إلى الشمال.",
+      "hint": "يبدأ جنوب خط الاستواء.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "يتدفق النيل شمالًا إلى البحر المتوسط.",
+      "visualHint": [
+        "⬆️🏞️"
+      ]
+    },
+    {
+      "id": "geography-039",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "كم جزيرة رئيسية يضم أرخبيل غالاباغوس حسب اليونسكو؟",
+      "answer": "19 جزيرة.",
+      "hint": "يقع الأرخبيل في الهادئ.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — جزر غالاباغوس",
+      "sourceUrl": "https://whc.unesco.org/en/list/1/",
+      "sourceNote": "تصف اليونسكو الموقع بأنه 19 جزيرة.",
+      "visualHint": [
+        "🏝️🔢"
+      ]
+    },
+    {
+      "id": "geography-040",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "في أي محيط تقع جزر غالاباغوس؟",
+      "answer": "المحيط الهادئ.",
+      "hint": "تقع غرب الإكوادور.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — جزر غالاباغوس",
+      "sourceUrl": "https://whc.unesco.org/en/list/1/",
+      "sourceNote": "تقع غالاباغوس في المحيط الهادئ.",
+      "visualHint": [
+        "🌊🗺️"
+      ]
+    },
+    {
+      "id": "geography-041",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "ما النهر الذي يشكل دلتا واسعة جنوب شرق مدينة نيو أورلينز؟",
+      "answer": "المسيسيبي.",
+      "hint": "يصب في خليج المكسيك.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر المسيسيبي",
+      "sourceUrl": "https://www.britannica.com/place/Mississippi-River",
+      "sourceNote": "يجري المسيسيبي إلى الخليج عبر دلتا جنوب شرق نيو أورلينز.",
+      "visualHint": [
+        "🏞️🌊"
+      ]
+    },
+    {
+      "id": "geography-042",
+      "categoryId": "geography",
+      "difficulty": "easy",
+      "question": "أي رافد رئيسي يلتقي المسيسيبي من جهته الغربية؟",
+      "answer": "نهر ميزوري.",
+      "hint": "يسير إلى الغرب منه قبل الالتقاء.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر المسيسيبي",
+      "sourceUrl": "https://www.britannica.com/place/Mississippi-River",
+      "sourceNote": "يلتقي المسيسيبي نهر ميزوري قرب منتصف مجراه.",
+      "visualHint": [
+        "🌊🤝"
+      ]
+    },
+    {
+      "id": "geography-043",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "أي نهر يلتقي المسيسيبي عند القاهرة في إلينوي؟",
+      "answer": "نهر أوهايو.",
+      "hint": "رافد شرقي كبير.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر المسيسيبي",
+      "sourceUrl": "https://www.britannica.com/place/Mississippi-River",
+      "sourceNote": "يلتقي أوهايو بالمسيسيبي عند القاهرة في إلينوي.",
+      "visualHint": [
+        "🏞️🧭"
+      ]
+    },
+    {
+      "id": "geography-044",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما الاتجاه العام لجريان نهر الأمازون؟",
+      "answer": "من الغرب إلى الشرق.",
+      "hint": "من الأنديز نحو المحيط.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "يجري الأمازون من الغرب إلى الشرق.",
+      "visualHint": [
+        "🏞️➡️"
+      ]
+    },
+    {
+      "id": "geography-045",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما السلسلة الجبلية التي تضم منابع الأمازون؟",
+      "answer": "جبال الأنديز.",
+      "hint": "تمتد على الجانب الغربي من أمريكا الجنوبية.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "منابع نظام الأمازون في الأنديز ببيرو.",
+      "visualHint": [
+        "⛰️🌎"
+      ]
+    },
+    {
+      "id": "geography-046",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "أي دولة يقع فيها معظم مجرى الأمازون الرئيسي؟",
+      "answer": "البرازيل.",
+      "hint": "تقع في شرق أمريكا الجنوبية.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "نحو ثلثي المجرى الرئيسي للأمازون داخل البرازيل.",
+      "visualHint": [
+        "🌳🇧🇷"
+      ]
+    },
+    {
+      "id": "geography-047",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما المحيط الأقرب إلى مصدر الأمازون في الأنديز؟",
+      "answer": "المحيط الهادئ.",
+      "hint": "يقع غرب جبال الأنديز.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "مصدر الأمازون الغربي في الأنديز قريب نسبيًا من الهادئ.",
+      "visualHint": [
+        "🌊⛰️"
+      ]
+    },
+    {
+      "id": "geography-048",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما أكبر نظام تصريف نهري في العالم من حيث حجم التدفق ومساحة الحوض؟",
+      "answer": "الأمازون.",
+      "hint": "يقع في أمريكا الجنوبية.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "الأمازون أكبر نظام تصريف من حيث الحجم والمساحة.",
+      "visualHint": [
+        "🏞️📏"
+      ]
+    },
+    {
+      "id": "geography-049",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما النهر الذي يصفه المرجع بأنه الأطول في أمريكا الشمالية؟",
+      "answer": "المسيسيبي.",
+      "hint": "منبعه في مينيسوتا.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر المسيسيبي",
+      "sourceUrl": "https://www.britannica.com/place/Mississippi-River",
+      "sourceNote": "تصفه بريتانيكا بأنه أطول نهر في أمريكا الشمالية.",
+      "visualHint": [
+        "🏞️🧭"
+      ]
+    },
+    {
+      "id": "geography-050",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "أي قارة تضم أكبر مساحة من الأراضي في العالم؟",
+      "answer": "آسيا.",
+      "hint": "تضم دولًا مثل الصين والهند.",
+      "sourceLabel": "Encyclopaedia Britannica — القارات",
+      "sourceUrl": "https://www.britannica.com/science/continent",
+      "sourceNote": "آسيا أكبر القارات مساحة.",
+      "visualHint": [
+        "🌍🤝🌍"
+      ]
+    },
+    {
+      "id": "geography-051",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما القارتان اللتان تُعدان أحيانًا كتلة قارية واحدة باسم أوراسيا؟",
+      "answer": "أوروبا وآسيا.",
+      "hint": "تتصلان برًا.",
+      "sourceLabel": "Encyclopaedia Britannica — القارات",
+      "sourceUrl": "https://www.britannica.com/science/continent",
+      "sourceNote": "تُعد أوروبا وآسيا أحيانًا قارة أوراسيا.",
+      "visualHint": [
+        "🌊〰️"
+      ]
+    },
+    {
+      "id": "geography-052",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "أي قارة لها أكثر السواحل انتظامًا وفق بريتانيكا؟",
+      "answer": "أفريقيا.",
+      "hint": "يقل فيها تعرج الساحل مقارنة بأوروبا.",
+      "sourceLabel": "Encyclopaedia Britannica — القارات",
+      "sourceUrl": "https://www.britannica.com/science/continent",
+      "sourceNote": "أفريقيا أكثر القارات انتظامًا في خط الساحل.",
+      "visualHint": [
+        "🌊🌀"
+      ]
+    },
+    {
+      "id": "geography-053",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "أي قارة تتميز بأكثر خطوط السواحل تعرجًا؟",
+      "answer": "أوروبا.",
+      "hint": "تضم خلجانًا وشبه جزر كثيرة.",
+      "sourceLabel": "Encyclopaedia Britannica — القارات",
+      "sourceUrl": "https://www.britannica.com/science/continent",
+      "sourceNote": "لأوروبا أعلى نسبة ساحل إلى مساحة بسبب تعرجها.",
+      "visualHint": [
+        "🧊🌐"
+      ]
+    },
+    {
+      "id": "geography-054",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "أي القارات وحدها لا تُعد ضمن القارات ذات الشكل الأعرض شمالًا والأضيق جنوبًا؟",
+      "answer": "أنتاركتيكا.",
+      "hint": "تقع حول القطب الجنوبي.",
+      "sourceLabel": "Encyclopaedia Britannica — القارات",
+      "sourceUrl": "https://www.britannica.com/science/continent",
+      "sourceNote": "تذكر بريتانيكا أن كل القارات عدا أنتاركتيكا إسفينية الشكل.",
+      "visualHint": [
+        "🌊🌍"
+      ]
+    },
+    {
+      "id": "geography-055",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما المسطح المائي الذي يقع الأطلسي بينه وبين الأمريكتين شرقًا؟",
+      "answer": "أوروبا وأفريقيا.",
+      "hint": "تقعان على الضفة الشرقية للمحيط.",
+      "sourceLabel": "NOAA — المحيط الأطلسي",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/atlantic.html",
+      "sourceNote": "يقع الأطلسي بين الأمريكتين غربًا وأوروبا وأفريقيا شرقًا.",
+      "visualHint": [
+        "🌐⚖️"
+      ]
+    },
+    {
+      "id": "geography-056",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "كيف يقسم العلماء حوض الأطلسي غالبًا؟",
+      "answer": "إلى شمالي وجنوبي.",
+      "hint": "تقسيم بحسب خط الاستواء.",
+      "sourceLabel": "NOAA — المحيط الأطلسي",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/atlantic.html",
+      "sourceNote": "يقسم العلماء الأطلسي إلى حوض شمالي وآخر جنوبي.",
+      "visualHint": [
+        "🌊🇺🇸"
+      ]
+    },
+    {
+      "id": "geography-057",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "أي محيط يحد الساحل الغربي للولايات المتحدة؟",
+      "answer": "المحيط الهادئ.",
+      "hint": "يحد الساحل المقابل للأطلسي.",
+      "sourceLabel": "NOAA — المحيط الأطلسي",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/atlantic.html",
+      "sourceNote": "الهادئ بمحاذاة الساحل الغربي للولايات المتحدة.",
+      "visualHint": [
+        "🧊🌎"
+      ]
+    },
+    {
+      "id": "geography-058",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما أوسع قارة تقع بالكامل تقريبًا في نصف الكرة الجنوبي؟",
+      "answer": "أنتاركتيكا.",
+      "hint": "تحيط بها مياه باردة جنوبية.",
+      "sourceLabel": "ناشيونال جيوغرافيك — أنتاركتيكا",
+      "sourceUrl": "https://www.nationalgeographic.org/encyclopedia/antarctica/",
+      "sourceNote": "أنتاركتيكا هي القارة المحيطة بالقطب الجنوبي.",
+      "visualHint": [
+        "🌋🌋"
+      ]
+    },
+    {
+      "id": "geography-059",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما اسم البركان النشط الواقع في جزيرة روس بأنتاركتيكا؟",
+      "answer": "جبل إريبس.",
+      "hint": "يقع في أقصى جنوب العالم.",
+      "sourceLabel": "ناشيونال جيوغرافيك — أنتاركتيكا",
+      "sourceUrl": "https://www.nationalgeographic.org/encyclopedia/antarctica/",
+      "sourceNote": "جبل إريبس في جزيرة روس بركان نشط.",
+      "visualHint": [
+        "🌊🏜️"
+      ]
+    },
+    {
+      "id": "geography-060",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما البحر الذي يقع غرب سواحل مصر عند مصب النيل؟",
+      "answer": "البحر المتوسط.",
+      "hint": "يقع شمال أفريقيا.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "يصب النيل في المتوسط شمال مصر.",
+      "visualHint": [
+        "🏙️🤝🏞️"
+      ]
+    },
+    {
+      "id": "geography-061",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "في أي مدينة سودانية يلتقي النيل الأبيض بالأزرق؟",
+      "answer": "الخرطوم.",
+      "hint": "عاصمة السودان.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "يلتقي النيلان في الخرطوم.",
+      "visualHint": [
+        "🏞️🔵"
+      ]
+    },
+    {
+      "id": "geography-062",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما البحيرة التي ترتبط ببدايات النيل الأبيض في وصف بريتانيكا؟",
+      "answer": "بحيرة فيكتوريا.",
+      "hint": "تقع في شرق أفريقيا.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "يرتبط النيل الأبيض ببحيرة فيكتوريا وبحيرة ألبرت.",
+      "visualHint": [
+        "⛰️🗺️"
+      ]
+    },
+    {
+      "id": "geography-063",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "من أي دولة يأتي النيل الأزرق قبل دخوله السودان؟",
+      "answer": "إثيوبيا.",
+      "hint": "تقع هضبتها غرب البحر الأحمر.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "ينبع النيل الأزرق قرب بحيرة تانا في إثيوبيا.",
+      "visualHint": [
+        "🏞️🌍"
+      ]
+    },
+    {
+      "id": "geography-064",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما اسم أبعد منبع مذكور لنهر النيل في بريتانيكا؟",
+      "answer": "نهر كاغيرا في بوروندي.",
+      "hint": "من منابع البحيرات الاستوائية.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "تحدد بريتانيكا أبعد منبع للنيل عند نهر كاغيرا في بوروندي.",
+      "visualHint": [
+        "⬇️🧂"
+      ]
+    },
+    {
+      "id": "geography-065",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "أي مسطح مائي يُعد أدنى بحيرة على سطح الأرض؟",
+      "answer": "البحر الميت.",
+      "hint": "بحيرة داخلية في جنوب غرب آسيا.",
+      "sourceLabel": "Encyclopaedia Britannica — البحر الميت",
+      "sourceUrl": "https://www.britannica.com/place/Dead-Sea",
+      "sourceNote": "البحر الميت أدنى مسطح مائي على سطح الأرض.",
+      "visualHint": [
+        "🧂🛟"
+      ]
+    },
+    {
+      "id": "geography-066",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "لماذا يطفو السابح بسهولة أكبر في البحر الميت؟",
+      "answer": "لارتفاع ملوحة مياهه وكثافتها.",
+      "hint": "تحتوي مياهه على أملاح كثيرة.",
+      "sourceLabel": "Encyclopaedia Britannica — البحر الميت",
+      "sourceUrl": "https://www.britannica.com/place/Dead-Sea",
+      "sourceNote": "ملوحة الماء العالية تزيد كثافته وتساعد على الطفو.",
+      "visualHint": [
+        "🏞️⬇️"
+      ]
+    },
+    {
+      "id": "geography-067",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما النهر الذي يصب في البحر الميت من جهة الشمال؟",
+      "answer": "نهر الأردن.",
+      "hint": "يحمل اسم دولة مجاورة.",
+      "sourceLabel": "Encyclopaedia Britannica — البحر الميت",
+      "sourceUrl": "https://www.britannica.com/place/Dead-Sea",
+      "sourceNote": "يتدفق الأردن من الشمال إلى البحر الميت.",
+      "visualHint": [
+        "⛰️🏞️"
+      ]
+    },
+    {
+      "id": "geography-068",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما القارة التي تضم جبال الألب وسلسلة جبال الكاربات؟",
+      "answer": "أوروبا.",
+      "hint": "تقع الألب في جنوبها.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "الألب من أبرز مناطق التضاريس في أوروبا.",
+      "visualHint": [
+        "🏞️3️⃣"
+      ]
+    },
+    {
+      "id": "geography-069",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما الأنهار الأوروبية الكبرى التي تنبع من الألب؟",
+      "answer": "الرون والراين والبُو.",
+      "hint": "أسماء ثلاثة أنهار.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "الألب من منابع الرون والراين والبُو.",
+      "visualHint": [
+        "🌊🇮🇹"
+      ]
+    },
+    {
+      "id": "geography-070",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "إلى أي بحر يصب نهر البُو؟",
+      "answer": "البحر الأدرياتيكي.",
+      "hint": "يقع شرق إيطاليا.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "تصل مياه الألب إلى الأدرياتيكي عبر نهر البُو.",
+      "visualHint": [
+        "🌊🇳🇱"
+      ]
+    },
+    {
+      "id": "geography-071",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "إلى أي بحر يصب نهر الراين؟",
+      "answer": "بحر الشمال.",
+      "hint": "يقع شمال غرب أوروبا.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "مياه الراين من الألب تنتهي إلى بحر الشمال.",
+      "visualHint": [
+        "🏔️🧭"
+      ]
+    },
+    {
+      "id": "geography-072",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "من أي مدينة فرنسية تقريبًا تمتد الألب نحو فيينا؟",
+      "answer": "منطقة نيس.",
+      "hint": "مدينة على المتوسط.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "تمتد الألب من قرب نيس إلى فيينا.",
+      "visualHint": [
+        "⛰️📏"
+      ]
+    },
+    {
+      "id": "geography-073",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما أعلى جبل في الألب؟",
+      "answer": "مون بلان.",
+      "hint": "ارتفاعه يقارب 4807 أمتار.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "مون بلان أعلى قمة في الألب.",
+      "visualHint": [
+        "🏙️🏔️"
+      ]
+    },
+    {
+      "id": "geography-074",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما العاصمة التي تقع في الطرف الشرقي التقريبي لامتداد الألب؟",
+      "answer": "فيينا.",
+      "hint": "عاصمة النمسا.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "تمتد الألب شرقًا باتجاه فيينا.",
+      "visualHint": [
+        "🗻🔢"
+      ]
+    },
+    {
+      "id": "geography-075",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما عدد المواقع المكونة لموقع فوجيسان المدرج لدى اليونسكو؟",
+      "answer": "25 موقعًا.",
+      "hint": "الموقع يضم مواقع جبلية ومحيطة.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — جبل فوجي",
+      "sourceUrl": "https://whc.unesco.org/en/list/1418/",
+      "sourceNote": "يتألف الموقع المدرج من 25 موقعًا تعكس المشهد المقدس والفني.",
+      "visualHint": [
+        "🌋🏔️"
+      ]
+    },
+    {
+      "id": "geography-076",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما نوع البركان الذي يمثله جبل فوجي؟",
+      "answer": "بركان طبقي.",
+      "hint": "جبل مخروطي شهير في اليابان.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — جبل فوجي",
+      "sourceUrl": "https://whc.unesco.org/en/list/1418/",
+      "sourceNote": "تصفه اليونسكو بأنه بركان طبقي.",
+      "visualHint": [
+        "⛰️📏"
+      ]
+    },
+    {
+      "id": "geography-077",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما ارتفاع جبل فوجي بحسب اليونسكو؟",
+      "answer": "3776 مترًا.",
+      "hint": "أعلى من ثلاثة آلاف متر.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — جبل فوجي",
+      "sourceUrl": "https://whc.unesco.org/en/list/1418/",
+      "sourceNote": "ارتفاع فوجيسان 3776 مترًا.",
+      "visualHint": [
+        "🧭🏝️"
+      ]
+    },
+    {
+      "id": "geography-078",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "إلى أي جهة من طوكيو يقع جبل فوجي تقريبًا؟",
+      "answer": "إلى الجنوب الغربي.",
+      "hint": "يقع على جزيرة هونشو.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — جبل فوجي",
+      "sourceUrl": "https://whc.unesco.org/en/list/1418/",
+      "sourceNote": "يقع فوجي نحو 100 كم جنوب غرب طوكيو.",
+      "visualHint": [
+        "🌋🌊"
+      ]
+    },
+    {
+      "id": "geography-079",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما الخليج الذي تصل إليه السفوح الجنوبية لجبل فوجي؟",
+      "answer": "خليج سوروغا.",
+      "hint": "خليج ياباني على المحيط الهادئ.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — جبل فوجي",
+      "sourceUrl": "https://whc.unesco.org/en/list/1418/",
+      "sourceNote": "تمتد قاعدة السفوح الجنوبية لفوجي إلى ساحل خليج سوروغا.",
+      "visualHint": [
+        "🏝️🌊"
+      ]
+    },
+    {
+      "id": "geography-080",
+      "categoryId": "geography",
+      "difficulty": "medium",
+      "question": "ما النهران اللذان يشكلان فرعي نهر الأمازون عند مصبه حول جزيرة ماراخو؟",
+      "answer": "مخرجان شمال الجزيرة، ومجرى جنوبي يتصل بنهر بارا.",
+      "hint": "تقع ماراخو عند الساحل البرازيلي.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "للأمازون مخرجان شمال ماراخو ومخرج جنوبي يتصل ببارا.",
+      "visualHint": [
+        "🌊❓"
+      ]
+    },
+    {
+      "id": "geography-081",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "لماذا لا يُحسم طول الأمازون بسهولة؟",
+      "answer": "لا يوجد اتفاق نهائي على منبعه الأبعد ولا نقطة نهايته الدقيقة.",
+      "hint": "نظامه النهري واسع ومتفرع.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "تذكر بريتانيكا عدم الاتفاق على المصدر والنهاية النهائيين للأمازون.",
+      "visualHint": [
+        "🌊🏷️"
+      ]
+    },
+    {
+      "id": "geography-082",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما اسم المجرى الذي يسمى سوليموينس في البرازيل قبل التقاء نهر نيغرو؟",
+      "answer": "المجرى البرازيلي للأمازون من الحدود حتى ملتقى نيغرو.",
+      "hint": "يتغير الاسم محليًا داخل البرازيل.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "في التسمية البرازيلية يسمى الجزء حتى ملتقى نيغرو سوليموينس.",
+      "visualHint": [
+        "🌊🎨"
+      ]
+    },
+    {
+      "id": "geography-083",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "أي نهرين يلتقيان قرب ماناوس لتكوين الأمازون الأدنى؟",
+      "answer": "سوليموينس ونيغرو.",
+      "hint": "تُرى مياه مختلفة اللون عند ملتقاهما.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "تعرض بريتانيكا ملتقى سوليموينس ونيغرو قرب ماناوس.",
+      "visualHint": [
+        "🏔️🌊"
+      ]
+    },
+    {
+      "id": "geography-084",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما المصدر الغربي للأمازون الأقرب إلى أي محيط؟",
+      "answer": "المحيط الهادئ.",
+      "hint": "يقع في الأنديز على مسافة تقارب 160 كم منه.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر الأمازون",
+      "sourceUrl": "https://www.britannica.com/place/Amazon-River",
+      "sourceNote": "تذكر بريتانيكا أن المصدر الغربي قريب من الهادئ.",
+      "visualHint": [
+        "🌿🔺"
+      ]
+    },
+    {
+      "id": "geography-085",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما وصف بريتانيكا لمصب النيل من حيث شكل الساحل؟",
+      "answer": "يصرف مياهه إلى المتوسط عبر دلتا في شمال مصر.",
+      "hint": "تتفرع مجاريه قرب الساحل.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "النيل يصب في المتوسط في شمال مصر، عبر منطقة الدلتا.",
+      "visualHint": [
+        "🌊🗺️"
+      ]
+    },
+    {
+      "id": "geography-086",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "أي روافد النيل الرئيسية يأتي من المرتفعات الإثيوبية غير النيل الأزرق؟",
+      "answer": "نهر عطبرة.",
+      "hint": "اسمه يبدأ بحرف العين.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر النيل",
+      "sourceUrl": "https://www.britannica.com/place/Nile-River",
+      "sourceNote": "النيل يتكون من النيل الأزرق وعطبرة القادمين من إثيوبيا والنيل الأبيض.",
+      "visualHint": [
+        "🌊🗺️"
+      ]
+    },
+    {
+      "id": "geography-087",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما المساحة التقريبية لحوض نهر المسيسيبي؟",
+      "answer": "نحو 3.1 ملايين كيلومتر مربع.",
+      "hint": "يقارب ثُمن مساحة أمريكا الشمالية.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر المسيسيبي",
+      "sourceUrl": "https://www.britannica.com/place/Mississippi-River",
+      "sourceNote": "مساحة حوض المسيسيبي وروافده نحو 3.1 ملايين كم².",
+      "visualHint": [
+        "🗺️📐"
+      ]
+    },
+    {
+      "id": "geography-088",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "كم ولاية أمريكية يصرف حوض المسيسيبي مياهها كليًا أو جزئيًا؟",
+      "answer": "31 ولاية.",
+      "hint": "إضافة إلى مقاطعتين كنديتين.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر المسيسيبي",
+      "sourceUrl": "https://www.britannica.com/place/Mississippi-River",
+      "sourceNote": "يصرف الحوض أجزاء من 31 ولاية أمريكية.",
+      "visualHint": [
+        "🗺️3️⃣1️⃣"
+      ]
+    },
+    {
+      "id": "geography-089",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما الاسم الذي يعني حرفيًا «المياه الكبيرة» وأُطلق على المسيسيبي؟",
+      "answer": "أب المياه.",
+      "hint": "اسم من لغة ألجونكوية.",
+      "sourceLabel": "Encyclopaedia Britannica — نهر المسيسيبي",
+      "sourceUrl": "https://www.britannica.com/place/Mississippi-River",
+      "sourceNote": "يرتبط اسم المسيسيبي بمعنى «المياه الكبيرة» ولقب أب المياه.",
+      "visualHint": [
+        "🌊🧓"
+      ]
+    },
+    {
+      "id": "geography-090",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "لماذا تُعد غرينلاند جزيرة لا قارة رغم كبرها؟",
+      "answer": "لأنها جزيرة؛ وهي أصغر بكثير من أستراليا، المصنفة قارة.",
+      "hint": "أكبر جزيرة لا تعني أنها قارة.",
+      "sourceLabel": "Encyclopaedia Britannica — القارات",
+      "sourceUrl": "https://www.britannica.com/science/continent",
+      "sourceNote": "غرينلاند أكبر جزيرة لكنها نحو ربع مساحة أستراليا.",
+      "visualHint": [
+        "🏝️🧭"
+      ]
+    },
+    {
+      "id": "geography-091",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما الدليل الشكلي الشهير الذي تذكره بريتانيكا لدعم وجود بانجيا؟",
+      "answer": "تشابه حافتي شرق أمريكا الجنوبية وغرب أفريقيا.",
+      "hint": "تبدو السواحل كقطع أحجية.",
+      "sourceLabel": "Encyclopaedia Britannica — القارات",
+      "sourceUrl": "https://www.britannica.com/science/continent",
+      "sourceNote": "تطابق الساحلين الشرقي لأمريكا الجنوبية والغربي لأفريقيا من أدلة بانجيا.",
+      "visualHint": [
+        "🧩🌍"
+      ]
+    },
+    {
+      "id": "geography-092",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما سبب اختلاف الأنهار التي تصب إليها مياه الألب؟",
+      "answer": "تمتد السلسلة بين أحواض تصريف مختلفة، فتتجه المياه إلى عدة بحار.",
+      "hint": "السلسلة طويلة وقوسية الشكل.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "مياه الألب تصل إلى بحار الشمال والمتوسط والأدرياتيكي والأسود.",
+      "visualHint": [
+        "⛰️🌊"
+      ]
+    },
+    {
+      "id": "geography-093",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "أي دولة تُعد مع النمسا من الدولتين «الألبيتين الحقيقيتين» في وصف بريتانيكا؟",
+      "answer": "سويسرا.",
+      "hint": "تقع في قلب سلسلة الألب.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "تعد بريتانيكا سويسرا والنمسا دولتين ألبتين حقيقيتين.",
+      "visualHint": [
+        "🏔️🇨🇭"
+      ]
+    },
+    {
+      "id": "geography-094",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "أي المحيطات الثلاثة تلتقي تياراتها قرب جزر غالاباغوس؟",
+      "answer": "لا تسمي الصفحة التيارات الثلاثة بأسمائها؛ الموقع عند التقاء ثلاثة تيارات محيطية.",
+      "hint": "المعلومة عن عدد التيارات وموقع الالتقاء لا أسمائها.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — جزر غالاباغوس",
+      "sourceUrl": "https://whc.unesco.org/en/list/1/",
+      "sourceNote": "تقع غالاباغوس عند ملتقى ثلاثة تيارات محيطية.",
+      "visualHint": [
+        "🌊🌐"
+      ]
+    },
+    {
+      "id": "geography-095",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "أي جزيرتين تسميهما اليونسكو من أكبر جزر غالاباغوس وأصغرهما عمرًا؟",
+      "answer": "إيزابيلا وفيرناندينا.",
+      "hint": "تقعان في غرب الأرخبيل.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — جزر غالاباغوس",
+      "sourceUrl": "https://whc.unesco.org/en/list/1/",
+      "sourceNote": "إيزابيلا وفيرناندينا من أكبر وأحدث جزر الأرخبيل.",
+      "visualHint": [
+        "🏝️🌋"
+      ]
+    },
+    {
+      "id": "geography-096",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما الذي يجعل فوجي جزءًا من مشهد جغرافي يضم بحيرات وينابيع وشلالات؟",
+      "answer": "نشاطه البركاني وتدفقات الحمم التي شكلت معالم طبيعية عند سفحه.",
+      "hint": "تتضمن معالمه أشجارًا طبعتها الحمم.",
+      "sourceLabel": "مركز التراث العالمي لليونسكو — جبل فوجي",
+      "sourceUrl": "https://whc.unesco.org/en/list/1418/",
+      "sourceNote": "تضم قاعدة فوجي بحيرات وينابيع وشلالات ومعالم بركانية.",
+      "visualHint": [
+        "🌋🌳"
+      ]
+    },
+    {
+      "id": "geography-097",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما الجبال التي تفصل بين شرقي الألب وغربيها في التقسيم الجغرافي العام؟",
+      "answer": "تقسم الألب إلى قطاعات غربية ووسطى وشرقية، ولا يفصل بينها حاجز واحد مسمى.",
+      "hint": "تقسيم إقليمي لا حدود سياسية.",
+      "sourceLabel": "Encyclopaedia Britannica — جبال الألب",
+      "sourceUrl": "https://www.britannica.com/place/Alps",
+      "sourceNote": "تقسم بريتانيكا الألب إلى غربية ووسطى وشرقية.",
+      "visualHint": [
+        "🏔️3️⃣"
+      ]
+    },
+    {
+      "id": "geography-098",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما مساحة الأطلسي تقريبًا بحسب NOAA؟",
+      "answer": "نحو 106.46 ملايين كيلومتر مربع.",
+      "hint": "يتجاوز مئة مليون كيلومتر مربع.",
+      "sourceLabel": "NOAA — المحيط الأطلسي",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/atlantic.html",
+      "sourceNote": "تقدر NOAA مساحة الأطلسي بنحو 106,460,000 كم².",
+      "visualHint": [
+        "🌊📐"
+      ]
+    },
+    {
+      "id": "geography-099",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما نسبة سطح الأرض التي يغطيها المحيط الأطلسي تقريبًا؟",
+      "answer": "نحو 20٪.",
+      "hint": "نحو الخُمس.",
+      "sourceLabel": "NOAA — المحيط الأطلسي",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/atlantic.html",
+      "sourceNote": "يغطي الأطلسي نحو 20 بالمئة من سطح الأرض.",
+      "visualHint": [
+        "🌍1️⃣5️⃣"
+      ]
+    },
+    {
+      "id": "geography-100",
+      "categoryId": "geography",
+      "difficulty": "challenge",
+      "question": "ما اسم نطاق التقاء المياه القطبية الجنوبية الباردة بالمياه الأدفأ؟",
+      "answer": "التقارب القطبي الجنوبي.",
+      "hint": "خط عرض غير منتظم حول المنطقة القطبية.",
+      "sourceLabel": "ناشيونال جيوغرافيك — أنتاركتيكا",
+      "sourceUrl": "https://www.nationalgeographic.org/encyclopedia/antarctica/",
+      "sourceNote": "التقارب القطبي الجنوبي هو نطاق التقاء المياه الباردة المتجهة شمالًا بالمياه الأدفأ.",
+      "visualHint": [
+        "🧊🌊"
+      ]
+    }
+  ]
+}

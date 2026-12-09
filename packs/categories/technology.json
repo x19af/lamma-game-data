@@ -1,0 +1,1506 @@
+{
+  "id": "technology",
+  "title": "التقنية والاختراعات",
+  "questions": [
+    {
+      "id": "technology-001",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "أي قمر صناعي دشّن عمليًا عصر الفضاء حين أطلقه الاتحاد السوفيتي عام 1957؟",
+      "answer": "سبوتنيك 1.",
+      "hint": "كان أول قمر صناعي اصطناعي يدور حول الأرض.",
+      "sourceLabel": "ناسا — سبوتنيك وبداية عصر الفضاء",
+      "sourceUrl": "https://www.nasa.gov/history/sputnik//index.html",
+      "sourceNote": "أطلق سبوتنيك 1 عام 1957 وكان أول قمر اصطناعي.",
+      "visualHint": [
+        "🛰️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "technology-002",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "من المهندس الذي صمّم أول فأرة حاسوب في معهد ستانفورد للأبحاث عام 1964؟",
+      "answer": "بيل إنغليش (Bill English).",
+      "hint": "صُنعت الفأرة الأولى من الخشب الأحمر.",
+      "sourceLabel": "متحف تاريخ الحاسوب — فأرة SRI",
+      "sourceUrl": "https://computerhistory.org/sri-mouse-mn052024/",
+      "sourceNote": "يذكر المصدر أن بيل إنغليش صمم فأرة الحاسوب الأولى عام 1964.",
+      "visualHint": [
+        "🖱️",
+        "🪵"
+      ]
+    },
+    {
+      "id": "technology-003",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "في أي تاريخ نال ألكسندر غراهام بيل أول براءة اختراع لجهازه الذي سمّاه الهاتف؟",
+      "answer": "7 مارس 1876م.",
+      "hint": "جاءت البراءة قبل أول رسالة صوتية ناجحة بثلاثة أيام.",
+      "sourceLabel": "سميثسونيان — هاتف بيل",
+      "sourceUrl": "https://www.si.edu/collections/snapshot/alexander-graham-bells-large-box-telephone",
+      "sourceNote": "يذكر المصدر حصول بيل على براءة الهاتف في 7 مارس 1876.",
+      "visualHint": [
+        "📜",
+        "☎️"
+      ]
+    },
+    {
+      "id": "technology-004",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "كم استغرقت أول رحلة ناجحة لطائرة الأخوين رايت المزودة بمحرك في 17 ديسمبر 1903؟",
+      "answer": "12 ثانية.",
+      "hint": "قطعت الطائرة نحو 36 مترًا.",
+      "sourceLabel": "سميثسونيان — طائرة رايت 1903",
+      "sourceUrl": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+      "sourceNote": "يوثق المتحف رحلة فلاير الأولى بمحرك ومدتها ومسافتها.",
+      "visualHint": [
+        "✈️",
+        "⏱️"
+      ]
+    },
+    {
+      "id": "technology-005",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما اسم المكوك الفضائي الذي حمل تلسكوب هابل إلى الفضاء عام 1990؟",
+      "answer": "ديسكفري (Discovery).",
+      "hint": "اسمه الإنجليزي يعني «الاكتشاف».",
+      "sourceLabel": "ناسا — تاريخ تلسكوب هابل",
+      "sourceUrl": "https://science.nasa.gov/mission/hubble/overview/the-history-of-hubble/",
+      "sourceNote": "يوثق المصدر إطلاق هابل على متن ديسكفري عام 1990.",
+      "visualHint": [
+        "🚀",
+        "🔭"
+      ]
+    },
+    {
+      "id": "technology-006",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما اسم المكوك الفضائي الذي نفّذ أول مهمة مدارية لبرنامج المكوك الأمريكي عام 1981؟",
+      "answer": "كولومبيا (Columbia).",
+      "hint": "حمل رائدي الفضاء جون يونغ وروبرت كريبن في مهمة STS-1.",
+      "sourceLabel": "ناسا — مهمة STS-1",
+      "sourceUrl": "https://www.nasa.gov/mission/sts-1/",
+      "sourceNote": "يوثق المصدر مهمة كولومبيا الأولى في برنامج المكوك عام 1981.",
+      "visualHint": [
+        "🚀",
+        "🧑‍🚀"
+      ]
+    },
+    {
+      "id": "technology-007",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "من ابتكر الشبكة العالمية (الويب) أثناء عمله في CERN؟",
+      "answer": "تيم برنرز-لي.",
+      "hint": "كان المشروع في البداية لتبادل المعلومات بين العلماء.",
+      "sourceLabel": "CERN — نشأة الويب",
+      "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/",
+      "sourceNote": "يعرض CERN نشأة الشبكة العالمية على يد تيم برنرز-لي في المنظمة.",
+      "visualHint": [
+        "🌐",
+        "🔬"
+      ]
+    },
+    {
+      "id": "technology-008",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "في أي عام اقترح تيم برنرز-لي إنشاء الويب؟",
+      "answer": "1989م.",
+      "hint": "بدأت فكرته في مركز أبحاث أوروبي.",
+      "sourceLabel": "CERN — تاريخ موجز للويب",
+      "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+      "sourceNote": "يؤرخ CERN اقتراح تيم برنرز-لي لمشروع الويب بعام 1989.",
+      "visualHint": [
+        "🌐",
+        "📅"
+      ]
+    },
+    {
+      "id": "technology-009",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما اسم أول موقع ويب في العالم؟",
+      "answer": "موقع مشروع الويب في CERN، وعنوانه info.cern.ch.",
+      "hint": "كان الموقع يشرح مشروع الويب نفسه.",
+      "sourceLabel": "CERN — تاريخ موجز للويب",
+      "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+      "sourceNote": "يذكر المصدر أول موقع ويب وعنوان info.cern.ch.",
+      "visualHint": [
+        "🕸️",
+        "🖥️"
+      ]
+    },
+    {
+      "id": "technology-010",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما المنظمة التي أتاحت برنامج الويب للعامة عام 1993؟",
+      "answer": "CERN.",
+      "hint": "أتاحت المؤسسة البرمجيات دون رسوم ترخيص.",
+      "sourceLabel": "CERN — 30 عامًا على الويب المفتوح",
+      "sourceUrl": "https://home.cern/30-years-free-and-open-web/",
+      "sourceNote": "يوضح CERN إتاحة برمجيات الويب للعامة في 1993.",
+      "visualHint": [
+        "🏛️",
+        "💻"
+      ]
+    },
+    {
+      "id": "technology-011",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما الاختصار الإنجليزي الشائع للشبكة العالمية؟",
+      "answer": "WWW.",
+      "hint": "تظهر هذه الأحرف كثيرًا في عناوين المواقع القديمة.",
+      "sourceLabel": "CERN — نشأة الويب",
+      "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web/",
+      "sourceNote": "يسمي المصدر الشبكة العالمية World Wide Web ويستخدم الاختصار WWW.",
+      "visualHint": [
+        "🌐",
+        "🔗"
+      ]
+    },
+    {
+      "id": "technology-012",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اللغة الأساسية التي تصف بنية صفحات الويب؟",
+      "answer": "HTML.",
+      "hint": "اسمها يتضمن كلمة «ترميز».",
+      "sourceLabel": "اتحاد شبكة الويب العالمية — تاريخ الويب",
+      "sourceUrl": "https://www.w3.org/People/Berners-Lee/",
+      "sourceNote": "تاريخ الويب مرتبط بتيم برنرز-لي وتطوير HTML وHTTP وURL.",
+      "visualHint": [
+        "📄",
+        "🏷️"
+      ]
+    },
+    {
+      "id": "technology-013",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما البروتوكول الذي ينقل صفحات الويب بين الخادم والمتصفح؟",
+      "answer": "HTTP.",
+      "hint": "تظهر أحرفه عادة في بداية عنوان الموقع.",
+      "sourceLabel": "اتحاد شبكة الويب العالمية — تاريخ الويب",
+      "sourceUrl": "https://www.w3.org/People/Berners-Lee/",
+      "sourceNote": "تاريخ الويب مرتبط بتيم برنرز-لي وتطوير HTML وHTTP وURL.",
+      "visualHint": [
+        "🌐",
+        "📡"
+      ]
+    },
+    {
+      "id": "technology-014",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما المقصود بعنوان URL؟",
+      "answer": "العنوان الموحّد لمورد على الويب.",
+      "hint": "به يُحدد مكان صفحة أو ملف على الشبكة.",
+      "sourceLabel": "اتحاد شبكة الويب العالمية — تاريخ الويب",
+      "sourceUrl": "https://www.w3.org/People/Berners-Lee/",
+      "sourceNote": "تاريخ الويب مرتبط بتيم برنرز-لي وتطوير HTML وHTTP وURL.",
+      "visualHint": [
+        "🔗",
+        "📍"
+      ]
+    },
+    {
+      "id": "technology-015",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما الشبكة البحثية التي سبقت الإنترنت الحديث؟",
+      "answer": "ARPANET.",
+      "hint": "بدأت مشروعًا أمريكيًا لربط الحواسيب.",
+      "sourceLabel": "جمعية الإنترنت — تاريخ الإنترنت",
+      "sourceUrl": "https://www.internetsociety.org/internet/history-internet/",
+      "sourceNote": "يعرض المصدر تاريخ الإنترنت وتطور الشبكات والخدمات.",
+      "visualHint": [
+        "🖥️",
+        "🔗"
+      ]
+    },
+    {
+      "id": "technology-016",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما البروتوكولان اللذان يشكلان أساس نقل البيانات على الإنترنت؟",
+      "answer": "TCP/IP.",
+      "hint": "يظهر اسمهما في تاريخ الشبكات وتوحيد اتصالها.",
+      "sourceLabel": "جمعية الإنترنت — تاريخ الإنترنت",
+      "sourceUrl": "https://www.internetsociety.org/internet/history-internet/",
+      "sourceNote": "يعرض المصدر تاريخ الإنترنت وتطور الشبكات والخدمات.",
+      "visualHint": [
+        "📦",
+        "🕸️"
+      ]
+    },
+    {
+      "id": "technology-017",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "أي جهاز يوجّه حزم البيانات بين شبكات الحاسوب؟",
+      "answer": "الموجّه (الراوتر).",
+      "hint": "يوزع حركة البيانات بين الأجهزة والشبكات.",
+      "sourceLabel": "جمعية الإنترنت — تاريخ الإنترنت",
+      "sourceUrl": "https://www.internetsociety.org/internet/history-internet/",
+      "sourceNote": "يعرض المصدر تاريخ الإنترنت وتطور الشبكات والخدمات.",
+      "visualHint": [
+        "📡",
+        "🔀"
+      ]
+    },
+    {
+      "id": "technology-018",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما الاسم الشائع لرسالة البريد الإلكتروني؟",
+      "answer": "إيميل.",
+      "hint": "رسالة رقمية تُرسل عبر الإنترنت.",
+      "sourceLabel": "جمعية الإنترنت — تاريخ الإنترنت",
+      "sourceUrl": "https://www.internetsociety.org/internet/history-internet/",
+      "sourceNote": "يعرض المصدر تاريخ الإنترنت وتطور الشبكات والخدمات.",
+      "visualHint": [
+        "✉️",
+        "💻"
+      ]
+    },
+    {
+      "id": "technology-019",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "أي نوع من الذاكرة يفقد محتواه عادة عند إيقاف تشغيل الحاسوب؟",
+      "answer": "ذاكرة RAM.",
+      "hint": "تخزن مؤقتًا ما يحتاجه الجهاز أثناء التشغيل.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "💾",
+        "⚡"
+      ]
+    },
+    {
+      "id": "technology-020",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما الوحدة الأصغر لتمثيل البيانات الرقمية، وقيمتها إما صفر أو واحد؟",
+      "answer": "البت.",
+      "hint": "اسمها مأخوذ من عبارة رقم ثنائي.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "0️⃣",
+        "1️⃣"
+      ]
+    },
+    {
+      "id": "technology-021",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "كم بتًا في البايت الواحد؟",
+      "answer": "ثمانية بتات.",
+      "hint": "البايت وحدة شائعة لقياس أحجام الملفات.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "💾",
+        "8️⃣"
+      ]
+    },
+    {
+      "id": "technology-022",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم الشريحة التي تنفذ التعليمات والحسابات الأساسية في الحاسوب؟",
+      "answer": "المعالج المركزي (CPU).",
+      "hint": "يُوصف مجازًا بأنه عقل الحاسوب.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "🧩",
+        "💻"
+      ]
+    },
+    {
+      "id": "technology-023",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما الجزء الذي يخزن الملفات على الحاسوب حتى بعد إطفائه؟",
+      "answer": "وحدة التخزين، مثل SSD أو القرص الصلب.",
+      "hint": "ليس هو الذاكرة المؤقتة RAM.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "💽",
+        "📁"
+      ]
+    },
+    {
+      "id": "technology-024",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما وظيفة نظام التشغيل في الحاسوب؟",
+      "answer": "إدارة موارد الجهاز وتشغيل التطبيقات.",
+      "hint": "من أمثلته ويندوز وماك أو إس ولينكس.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "🖥️",
+        "⚙️"
+      ]
+    },
+    {
+      "id": "technology-025",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما الاسم الذي يطلق على البرامج التي تُتاح شيفرتها للاطلاع والتعديل وفق رخصتها؟",
+      "answer": "البرمجيات مفتوحة المصدر.",
+      "hint": "يسمح ترخيصها بفحص الشيفرة واستخدامها بشروط.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "💻",
+        "🔓"
+      ]
+    },
+    {
+      "id": "technology-026",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما الاسم الذي يطلق على مجموعة تعليمات مكتوبة لتنفيذ مهمة بالحاسوب؟",
+      "answer": "برنامج.",
+      "hint": "يخبر الحاسوب بما ينبغي فعله.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "⌨️",
+        "⚙️"
+      ]
+    },
+    {
+      "id": "technology-027",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما التقنية التي تحوّل الصور والنصوص إلى نقاط ضوئية صغيرة على الشاشة؟",
+      "answer": "البكسلات (العناصر الصورية).",
+      "hint": "تتكون الصور الرقمية من وحدات صغيرة متجاورة.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "🖼️",
+        "🔲"
+      ]
+    },
+    {
+      "id": "technology-028",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم الجهاز الذي يحول المستند الورقي إلى صورة رقمية؟",
+      "answer": "الماسح الضوئي.",
+      "hint": "يمرر الضوء على الورقة لالتقاط محتواها.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "📄",
+        "🔍"
+      ]
+    },
+    {
+      "id": "technology-029",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما التقنية التي تسمح للأجهزة القريبة بتبادل البيانات لاسلكيًا لمسافات قصيرة؟",
+      "answer": "Bluetooth.",
+      "hint": "تستخدم مثلًا بين الهاتف وسماعة لاسلكية.",
+      "sourceLabel": "الاتحاد الدولي للاتصالات — الاتصالات",
+      "sourceUrl": "https://www.itu.int/en/",
+      "sourceNote": "مصدر مؤسسي لمعايير الاتصالات والشبكات اللاسلكية.",
+      "visualHint": [
+        "📱",
+        "🎧"
+      ]
+    },
+    {
+      "id": "technology-030",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما التقنية التي تربط الأجهزة بشبكة محلية لاسلكيًا؟",
+      "answer": "Wi‑Fi.",
+      "hint": "تتيح الاتصال بالشبكة دون كابل مباشر.",
+      "sourceLabel": "الاتحاد الدولي للاتصالات — الاتصالات",
+      "sourceUrl": "https://www.itu.int/en/",
+      "sourceNote": "مصدر مؤسسي لمعايير الاتصالات والشبكات اللاسلكية.",
+      "visualHint": [
+        "📶",
+        "📱"
+      ]
+    },
+    {
+      "id": "technology-031",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما الوسيط الذي ينقل البيانات على هيئة نبضات ضوئية داخل خيوط رفيعة؟",
+      "answer": "الألياف الضوئية.",
+      "hint": "تعتمد على الضوء بدل الإشارات الكهربائية في الناقل.",
+      "sourceLabel": "الاتحاد الدولي للاتصالات — الاتصالات",
+      "sourceUrl": "https://www.itu.int/en/",
+      "sourceNote": "مصدر مؤسسي لمعايير الاتصالات والشبكات اللاسلكية.",
+      "visualHint": [
+        "✨",
+        "🧵"
+      ]
+    },
+    {
+      "id": "technology-032",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم الجهاز الذي يحول الصوت إلى إشارة كهربائية في الهاتف؟",
+      "answer": "الميكروفون.",
+      "hint": "يوجد قرب فم المتحدث في الهاتف.",
+      "sourceLabel": "الاتحاد الدولي للاتصالات — الاتصالات",
+      "sourceUrl": "https://www.itu.int/en/",
+      "sourceNote": "مصدر مؤسسي لمعايير الاتصالات والشبكات اللاسلكية.",
+      "visualHint": [
+        "🎙️",
+        "☎️"
+      ]
+    },
+    {
+      "id": "technology-033",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما الجزء في الهاتف الذي يحول الإشارة الكهربائية إلى صوت مسموع؟",
+      "answer": "مكبر الصوت.",
+      "hint": "يحوّل الإشارات إلى اهتزازات صوتية.",
+      "sourceLabel": "الاتحاد الدولي للاتصالات — الاتصالات",
+      "sourceUrl": "https://www.itu.int/en/",
+      "sourceNote": "مصدر مؤسسي لمعايير الاتصالات والشبكات اللاسلكية.",
+      "visualHint": [
+        "🔊",
+        "📱"
+      ]
+    },
+    {
+      "id": "technology-034",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم نظام الكتابة الذي يتيح إرسال الرسائل النصية القصيرة عبر شبكات الهاتف؟",
+      "answer": "SMS.",
+      "hint": "اختصار لخدمة الرسائل القصيرة.",
+      "sourceLabel": "الاتحاد الدولي للاتصالات — الاتصالات",
+      "sourceUrl": "https://www.itu.int/en/",
+      "sourceNote": "مصدر مؤسسي لمعايير الاتصالات والشبكات اللاسلكية.",
+      "visualHint": [
+        "📱",
+        "💬"
+      ]
+    },
+    {
+      "id": "technology-035",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما وظيفة بطاقة SIM في الهاتف المحمول؟",
+      "answer": "التعريف باشتراك المستخدم على شبكة الهاتف.",
+      "hint": "بطاقة صغيرة تُدخل في الهاتف أو تُدمج إلكترونيًا.",
+      "sourceLabel": "الاتحاد الدولي للاتصالات — الاتصالات",
+      "sourceUrl": "https://www.itu.int/en/",
+      "sourceNote": "مصدر مؤسسي لمعايير الاتصالات والشبكات اللاسلكية.",
+      "visualHint": [
+        "💳",
+        "📱"
+      ]
+    },
+    {
+      "id": "technology-036",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما اسم التقنية التي تتيح الدفع أو تبادل البيانات عند تقريب جهازين جدًا؟",
+      "answer": "NFC.",
+      "hint": "تعمل على مسافة قصيرة جدًا.",
+      "sourceLabel": "الاتحاد الدولي للاتصالات — الاتصالات",
+      "sourceUrl": "https://www.itu.int/en/",
+      "sourceNote": "مصدر مؤسسي لمعايير الاتصالات والشبكات اللاسلكية.",
+      "visualHint": [
+        "📲",
+        "💳"
+      ]
+    },
+    {
+      "id": "technology-037",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما الجهاز الذي يحول الإشارات الرقمية إلى إشارات مناسبة للاتصال عبر خط اتصالات؟",
+      "answer": "المودم.",
+      "hint": "اسمه مشتق من التضمين وفك التضمين.",
+      "sourceLabel": "الاتحاد الدولي للاتصالات — الاتصالات",
+      "sourceUrl": "https://www.itu.int/en/",
+      "sourceNote": "مصدر مؤسسي لمعايير الاتصالات والشبكات اللاسلكية.",
+      "visualHint": [
+        "📞",
+        "📡"
+      ]
+    },
+    {
+      "id": "technology-038",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "أي اختراع ينسب عادة إلى صمويل مورس، وأتاح إرسال الرسائل عبر نبضات كهربائية؟",
+      "answer": "التلغراف الكهربائي.",
+      "hint": "ارتبط استخدامه بشيفرة من نقاط وشرطات.",
+      "sourceLabel": "سميثسونيان — المتحف الوطني للطيران والفضاء",
+      "sourceUrl": "https://airandspace.si.edu/",
+      "sourceNote": "يحفظ المتحف مقتنيات عن تاريخ الطيران والتقنيات.",
+      "visualHint": [
+        "📨",
+        "⚡"
+      ]
+    },
+    {
+      "id": "technology-039",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "من صاحب أول براءة الهاتف الواردة في الحزمة الحالية؟",
+      "answer": "ألكسندر غراهام بيل.",
+      "hint": "سجلت البراءة الأمريكية في مارس 1876.",
+      "sourceLabel": "سميثسونيان — هاتف بيل",
+      "sourceUrl": "https://www.si.edu/collections/snapshot/alexander-graham-bells-large-box-telephone",
+      "sourceNote": "يذكر المصدر حصول بيل على براءة الهاتف في 7 مارس 1876.",
+      "visualHint": [
+        "☎️",
+        "📜"
+      ]
+    },
+    {
+      "id": "technology-040",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم الشيفرة التي تمثل الحروف بنقاط وشرطات؟",
+      "answer": "شفرة مورس.",
+      "hint": "ارتبطت بالتلغراف.",
+      "sourceLabel": "سميثسونيان — المتحف الوطني للطيران والفضاء",
+      "sourceUrl": "https://airandspace.si.edu/",
+      "sourceNote": "يحفظ المتحف مقتنيات عن تاريخ الطيران والتقنيات.",
+      "visualHint": [
+        "📨",
+        "⚡"
+      ]
+    },
+    {
+      "id": "technology-041",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم التقنية التي تنقل الصوت أو البيانات دون أسلاك باستخدام موجات كهرومغناطيسية؟",
+      "answer": "الاتصال اللاسلكي.",
+      "hint": "لا يحتاج إلى موصل مادي بين طرفي الإرسال والاستقبال.",
+      "sourceLabel": "الاتحاد الدولي للاتصالات — الاتصالات",
+      "sourceUrl": "https://www.itu.int/en/",
+      "sourceNote": "مصدر مؤسسي لمعايير الاتصالات والشبكات اللاسلكية.",
+      "visualHint": [
+        "📡",
+        "📶"
+      ]
+    },
+    {
+      "id": "technology-042",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما العنصر الذي تستقبله الهوائيات أو ترسله في أنظمة الراديو؟",
+      "answer": "الموجات الكهرومغناطيسية.",
+      "hint": "تشمل ترددات الراديو المستخدمة في البث والاتصالات.",
+      "sourceLabel": "الاتحاد الدولي للاتصالات — الاتصالات",
+      "sourceUrl": "https://www.itu.int/en/",
+      "sourceNote": "مصدر مؤسسي لمعايير الاتصالات والشبكات اللاسلكية.",
+      "visualHint": [
+        "📻",
+        "📶"
+      ]
+    },
+    {
+      "id": "technology-043",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم أول قمر صناعي اصطناعي أطلقه الاتحاد السوفيتي؟",
+      "answer": "سبوتنيك 1.",
+      "hint": "أُطلق عام 1957.",
+      "sourceLabel": "ناسا — سبوتنيك وبداية عصر الفضاء",
+      "sourceUrl": "https://www.nasa.gov/history/sputnik//index.html",
+      "sourceNote": "أطلق سبوتنيك 1 عام 1957 وكان أول قمر اصطناعي.",
+      "visualHint": [
+        "🛰️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "technology-044",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم أول إنسان دار حول الأرض في الفضاء؟",
+      "answer": "يوري غاغارين.",
+      "hint": "رائد فضاء سوفيتي أتم رحلة عام 1961.",
+      "sourceLabel": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/",
+      "sourceNote": "يؤرخ المصدر برامج ناسا واستكشاف الفضاء والرحلات المأهولة.",
+      "visualHint": [
+        "🚀",
+        "🌍"
+      ]
+    },
+    {
+      "id": "technology-045",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما اسم أول امرأة وصلت إلى الفضاء؟",
+      "answer": "فالنتينا تيريشكوفا.",
+      "hint": "رائدة فضاء سوفيتية حلقت عام 1963.",
+      "sourceLabel": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/",
+      "sourceNote": "يؤرخ المصدر برامج ناسا واستكشاف الفضاء والرحلات المأهولة.",
+      "visualHint": [
+        "👩‍🚀",
+        "🚀"
+      ]
+    },
+    {
+      "id": "technology-046",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم المهمة التي أوصلت أول إنسانين إلى سطح القمر؟",
+      "answer": "أبولو 11.",
+      "hint": "هبطت على القمر في يوليو 1969.",
+      "sourceLabel": "ناسا — أبولو 11",
+      "sourceUrl": "https://www.nasa.gov/mission/apollo-11/",
+      "sourceNote": "هبطت أبولو 11 على القمر عام 1969.",
+      "visualHint": [
+        "🌕",
+        "🚀"
+      ]
+    },
+    {
+      "id": "technology-047",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "من أول إنسان وطئت قدماه سطح القمر؟",
+      "answer": "نيل أرمسترونغ.",
+      "hint": "كان قائدًا لمركبة أبولو 11 القمرية.",
+      "sourceLabel": "ناسا — أبولو 11",
+      "sourceUrl": "https://www.nasa.gov/mission/apollo-11/",
+      "sourceNote": "هبطت أبولو 11 على القمر عام 1969.",
+      "visualHint": [
+        "👨‍🚀",
+        "🌕"
+      ]
+    },
+    {
+      "id": "technology-048",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما اسم المركبة التي نقلت رواد أبولو 11 من مدار القمر إلى سطحه؟",
+      "answer": "النسر (Eagle)، المركبة القمرية.",
+      "hint": "قال أرمسترونغ عبارة الهبوط الشهيرة عند وصولها.",
+      "sourceLabel": "ناسا — أبولو 11",
+      "sourceUrl": "https://www.nasa.gov/mission/apollo-11/",
+      "sourceNote": "هبطت أبولو 11 على القمر عام 1969.",
+      "visualHint": [
+        "🌕",
+        "🛬"
+      ]
+    },
+    {
+      "id": "technology-049",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم المحطة الفضائية الدولية اختصارًا؟",
+      "answer": "ISS.",
+      "hint": "تدور حول الأرض ويعيش فيها رواد فضاء لفترات.",
+      "sourceLabel": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/",
+      "sourceNote": "يؤرخ المصدر برامج ناسا واستكشاف الفضاء والرحلات المأهولة.",
+      "visualHint": [
+        "🛰️",
+        "🌍"
+      ]
+    },
+    {
+      "id": "technology-050",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما اسم أول مختبر فضائي مداري أمريكي؟",
+      "answer": "سكاي لاب (Skylab).",
+      "hint": "أطلقته الولايات المتحدة عام 1973.",
+      "sourceLabel": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/",
+      "sourceNote": "يؤرخ المصدر برامج ناسا واستكشاف الفضاء والرحلات المأهولة.",
+      "visualHint": [
+        "🧪",
+        "🛰️"
+      ]
+    },
+    {
+      "id": "technology-051",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما اسم المركبتين اللتين أطلقتهما ناسا عام 1977 لاستكشاف الكواكب الخارجية؟",
+      "answer": "فوياجر 1 وفوياجر 2.",
+      "hint": "واصلتا إرسال بيانات بعد مرورهما بالكواكب العملاقة.",
+      "sourceLabel": "ناسا — فوياجر",
+      "sourceUrl": "https://science.nasa.gov/mission/voyager/",
+      "sourceNote": "فوياجر 1 و2 مركبتان أُطلقتا عام 1977 لدراسة الكواكب الخارجية.",
+      "visualHint": [
+        "🚀",
+        "🪐"
+      ]
+    },
+    {
+      "id": "technology-052",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما الكوكب الذي هبطت عليه مركبة برسيفيرانس عام 2021؟",
+      "answer": "المريخ.",
+      "hint": "تبحث المركبة عن آثار حياة قديمة وتجمع عينات.",
+      "sourceLabel": "ناسا — مركبات المريخ",
+      "sourceUrl": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+      "sourceNote": "هبطت مركبة برسيفيرانس على المريخ وجمعت عينات لدراستها.",
+      "visualHint": [
+        "🔴",
+        "🤖"
+      ]
+    },
+    {
+      "id": "technology-053",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما اسم المروحية الصغيرة التي حملتها مركبة برسيفيرانس إلى المريخ؟",
+      "answer": "إنجينويتي (Ingenuity).",
+      "hint": "كانت تجربة طيران آلي على كوكب آخر.",
+      "sourceLabel": "ناسا — مركبات المريخ",
+      "sourceUrl": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+      "sourceNote": "هبطت مركبة برسيفيرانس على المريخ وجمعت عينات لدراستها.",
+      "visualHint": [
+        "🚁",
+        "🔴"
+      ]
+    },
+    {
+      "id": "technology-054",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما اسم أول قمر صناعي للاتصالات أطلقته ناسا عام 1962؟",
+      "answer": "تلستار 1 (Telstar 1).",
+      "hint": "ساعد في نقل إشارات التلفاز والهاتف عبر الأطلسي.",
+      "sourceLabel": "ناسا — تاريخ استكشاف الفضاء",
+      "sourceUrl": "https://www.nasa.gov/history/",
+      "sourceNote": "يوثق المصدر برامج ناسا ومهمات الاستكشاف والطيران.",
+      "visualHint": [
+        "🛰️",
+        "📺"
+      ]
+    },
+    {
+      "id": "technology-055",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم أول تلسكوب فضائي كبير اشتهر بصوره للكون؟",
+      "answer": "تلسكوب هابل الفضائي.",
+      "hint": "حمله مكوك ديسكفري إلى المدار عام 1990.",
+      "sourceLabel": "ناسا — تاريخ تلسكوب هابل",
+      "sourceUrl": "https://science.nasa.gov/mission/hubble/overview/the-history-of-hubble/",
+      "sourceNote": "يوثق المصدر إطلاق هابل على متن ديسكفري عام 1990.",
+      "visualHint": [
+        "🔭",
+        "🌌"
+      ]
+    },
+    {
+      "id": "technology-056",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما اسم التلسكوب الفضائي الذي أُطلق عام 2021 ويعمل أساسًا في نطاق الأشعة تحت الحمراء؟",
+      "answer": "تلسكوب جيمس ويب الفضائي.",
+      "hint": "يحمل اسم مدير ناسا السابق جيمس ويب.",
+      "sourceLabel": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/",
+      "sourceNote": "يؤرخ المصدر برامج ناسا واستكشاف الفضاء والرحلات المأهولة.",
+      "visualHint": [
+        "🔭",
+        "🌌"
+      ]
+    },
+    {
+      "id": "technology-057",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم المركبة التي حملت تلسكوب هابل إلى المدار؟",
+      "answer": "مكوك ديسكفري.",
+      "hint": "كانت رحلته إلى المدار في أبريل 1990.",
+      "sourceLabel": "ناسا — تاريخ تلسكوب هابل",
+      "sourceUrl": "https://science.nasa.gov/mission/hubble/overview/the-history-of-hubble/",
+      "sourceNote": "يوثق المصدر إطلاق هابل على متن ديسكفري عام 1990.",
+      "visualHint": [
+        "🚀",
+        "🔭"
+      ]
+    },
+    {
+      "id": "technology-058",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم برنامج ناسا الذي أرسل البشر إلى القمر في ستينيات وسبعينيات القرن العشرين؟",
+      "answer": "برنامج أبولو.",
+      "hint": "شمل المهمة التي حققت أول هبوط بشري على القمر.",
+      "sourceLabel": "ناسا — أبولو 11",
+      "sourceUrl": "https://www.nasa.gov/mission/apollo-11/",
+      "sourceNote": "هبطت أبولو 11 على القمر عام 1969.",
+      "visualHint": [
+        "🚀",
+        "🌕"
+      ]
+    },
+    {
+      "id": "technology-059",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما اسم صاروخ الإطلاق الذي حمل أبولو 11 إلى الفضاء؟",
+      "answer": "ساتورن 5 (Saturn V).",
+      "hint": "كان صاروخًا متعدد المراحل ضخمًا.",
+      "sourceLabel": "ناسا — أبولو 11",
+      "sourceUrl": "https://www.nasa.gov/mission/apollo-11/",
+      "sourceNote": "هبطت أبولو 11 على القمر عام 1969.",
+      "visualHint": [
+        "🚀",
+        "🔥"
+      ]
+    },
+    {
+      "id": "technology-060",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما الدور الأساسي للصاروخ في إطلاق المركبة الفضائية؟",
+      "answer": "توفير الدفع اللازم لمغادرة الأرض والوصول إلى المسار المطلوب.",
+      "hint": "يقذف كتلة من الغازات إلى الخلف فيندفع للأمام.",
+      "sourceLabel": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/",
+      "sourceNote": "يؤرخ المصدر برامج ناسا واستكشاف الفضاء والرحلات المأهولة.",
+      "visualHint": [
+        "🚀",
+        "⬆️"
+      ]
+    },
+    {
+      "id": "technology-061",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما القوة التي تُبقي الأقمار الصناعية في مدارها حول الأرض؟",
+      "answer": "الجاذبية مع الحركة المدارية.",
+      "hint": "تجعل الجاذبية مسار القمر ينحني حول الكوكب.",
+      "sourceLabel": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/",
+      "sourceNote": "يؤرخ المصدر برامج ناسا واستكشاف الفضاء والرحلات المأهولة.",
+      "visualHint": [
+        "🌍",
+        "🛰️"
+      ]
+    },
+    {
+      "id": "technology-062",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم النظام العالمي الذي يستخدم الأقمار الصناعية لتحديد الموقع؟",
+      "answer": "GPS.",
+      "hint": "يستقبل الهاتف إشارات عدة أقمار لحساب موقعه.",
+      "sourceLabel": "GPS.gov — نظام تحديد المواقع العالمي",
+      "sourceUrl": "https://www.gps.gov/gps",
+      "sourceNote": "يعرف المصدر GPS نظامًا للملاحة وتحديد المواقع يعتمد على إشارات الأقمار الصناعية.",
+      "visualHint": [
+        "🛰️",
+        "📍"
+      ]
+    },
+    {
+      "id": "technology-063",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "كم قمرًا صناعيًا يحتاج مستقبل GPS عادةً لحساب موقع ثلاثي الأبعاد وتصحيح توقيته؟",
+      "answer": "أربعة أقمار على الأقل.",
+      "hint": "يُستخدم أحدها لمزامنة ساعة المستقبل وتصحيح خطئها.",
+      "sourceLabel": "GPS.gov — نظام تحديد المواقع العالمي",
+      "sourceUrl": "https://www.gps.gov/gps",
+      "sourceNote": "يشرح المصدر أن تحديد الموقع ثلاثي الأبعاد يتطلب عادةً استقبال إشارات أربعة أقمار صناعية على الأقل.",
+      "visualHint": [
+        "🛰️",
+        "🔢"
+      ]
+    },
+    {
+      "id": "technology-064",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "هل يحتاج مستقبل GPS عادة إلى إرسال موقعه إلى الأقمار كي يحدد مكانه؟",
+      "answer": "لا؛ يستقبل إشارات الأقمار ويحسب الموقع محليًا.",
+      "hint": "التدفق المعتاد للمعلومات من الأقمار إلى جهاز الاستقبال.",
+      "sourceLabel": "وكالة الفضاء الأوروبية — الملاحة عبر الأقمار الصناعية",
+      "sourceUrl": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/about-satellite-navigation",
+      "sourceNote": "تشرح الصفحة أن الأقمار تبث إشاراتها إلى أجهزة الاستقبال؛ يحسب المستقبل موقعه من الإشارات المستقبلة ولا يحتاج إلى إرسال موقعه للأقمار.",
+      "visualHint": [
+        "📡",
+        "📱"
+      ]
+    },
+    {
+      "id": "technology-065",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما وظيفة الأقمار الصناعية الخاصة بالطقس؟",
+      "answer": "رصد السحب والعواصف والظواهر الجوية من المدار.",
+      "hint": "تلتقط صورًا وقياسات للغلاف الجوي والأرض.",
+      "sourceLabel": "NOAA — GPS والطقس الفضائي",
+      "sourceUrl": "https://www.swpc.noaa.gov/impacts/space-weather-and-gps-systems",
+      "sourceNote": "قد يؤثر الطقس الفضائي في إشارات GPS.",
+      "visualHint": [
+        "🌦️",
+        "🛰️"
+      ]
+    },
+    {
+      "id": "technology-066",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما اسم المدار الذي يبدو فيه القمر الصناعي ثابتًا فوق نقطة من الأرض؟",
+      "answer": "المدار الثابت بالنسبة إلى الأرض (جغرافي متزامن).",
+      "hint": "يدور بزمن يقارب دوران الأرض حول نفسها.",
+      "sourceLabel": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/",
+      "sourceNote": "يؤرخ المصدر برامج ناسا واستكشاف الفضاء والرحلات المأهولة.",
+      "visualHint": [
+        "🌍",
+        "🛰️"
+      ]
+    },
+    {
+      "id": "technology-067",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم المركبة الفضائية التي تدور حول جرم سماوي لدراسته؟",
+      "answer": "مسبار مداري.",
+      "hint": "تجمع بيانات من مسار حول الكوكب أو القمر.",
+      "sourceLabel": "ناسا — استكشاف النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "sourceNote": "يعرض المصدر حقائق ومهمات استكشاف النظام الشمسي.",
+      "visualHint": [
+        "🪐",
+        "🔭"
+      ]
+    },
+    {
+      "id": "technology-068",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم العربة الآلية التي تتحرك على سطح كوكب لجمع القياسات؟",
+      "answer": "مركبة جوالة (روفر).",
+      "hint": "من أمثلتها مركبات ناسا على المريخ.",
+      "sourceLabel": "ناسا — مركبات المريخ",
+      "sourceUrl": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+      "sourceNote": "هبطت مركبة برسيفيرانس على المريخ وجمعت عينات لدراستها.",
+      "visualHint": [
+        "🤖",
+        "🪐"
+      ]
+    },
+    {
+      "id": "technology-069",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "أي قمر من أقمار زحل استهدفته مهمة كاسيني بهبوط المسبار هيغنز؟",
+      "answer": "تيتان.",
+      "hint": "هو أكبر أقمار زحل وله غلاف جوي كثيف.",
+      "sourceLabel": "ناسا — استكشاف النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "sourceNote": "يعرض المصدر حقائق ومهمات استكشاف النظام الشمسي.",
+      "visualHint": [
+        "🪐",
+        "🌙"
+      ]
+    },
+    {
+      "id": "technology-070",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "أي كوكب كان وجهة مركبة جونو لدراسة غلافه ومجاله المغناطيسي؟",
+      "answer": "المشتري.",
+      "hint": "هو أكبر كواكب المجموعة الشمسية.",
+      "sourceLabel": "ناسا — استكشاف النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "sourceNote": "يعرض المصدر حقائق ومهمات استكشاف النظام الشمسي.",
+      "visualHint": [
+        "🪐",
+        "🔭"
+      ]
+    },
+    {
+      "id": "technology-071",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "أي كوكب زارته مركبة نيو هورايزنز في أول تحليق قريب له عام 2015؟",
+      "answer": "بلوتو.",
+      "hint": "كان يُعد كوكبًا وقت اكتشافه، ويصنف اليوم كوكبًا قزمًا.",
+      "sourceLabel": "ناسا — استكشاف النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/",
+      "sourceNote": "يعرض المصدر حقائق ومهمات استكشاف النظام الشمسي.",
+      "visualHint": [
+        "🪐",
+        "🚀"
+      ]
+    },
+    {
+      "id": "technology-072",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما اسم المهمة الأوروبية التي ترسم مواقع وخصائص نجوم مجرة درب التبانة؟",
+      "answer": "غايا (Gaia).",
+      "hint": "جمعت قياسات فلكية دقيقة لعدد هائل من النجوم.",
+      "sourceLabel": "وكالة الفضاء الأوروبية — حقائق عن Gaia",
+      "sourceUrl": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-factsheet",
+      "sourceNote": "تصف ESA مهمة Gaia ورسمها لمواقع وخصائص أجرام مجرة درب التبانة.",
+      "visualHint": [
+        "🌌",
+        "✨"
+      ]
+    },
+    {
+      "id": "technology-073",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما اسم المحطة الفضائية السوفيتية التي سبقت المحطة الدولية واستقبلت طواقم طويلة الإقامة؟",
+      "answer": "مير (Mir).",
+      "hint": "اسمها يعني «السلام» أو «العالم» بالروسية.",
+      "sourceLabel": "NASA",
+      "sourceUrl": "https://www.nasa.gov/history/",
+      "sourceNote": "يؤرخ المصدر برامج ناسا واستكشاف الفضاء والرحلات المأهولة.",
+      "visualHint": [
+        "🛰️",
+        "👨‍🚀"
+      ]
+    },
+    {
+      "id": "technology-074",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما نوع الطاقة التي تستخدمها الألواح الشمسية لإنتاج الكهرباء مباشرة؟",
+      "answer": "الطاقة الضوئية من الشمس عبر الخلايا الكهروضوئية.",
+      "hint": "تحول الخلية الضوء إلى تيار كهربائي.",
+      "sourceLabel": "وزارة الطاقة الأمريكية — أساسيات الخلايا الشمسية الكهروضوئية",
+      "sourceUrl": "https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics",
+      "sourceNote": "يشرح المصدر أن الخلايا الكهروضوئية تحول ضوء الشمس مباشرة إلى كهرباء.",
+      "visualHint": [
+        "☀️",
+        "🔋"
+      ]
+    },
+    {
+      "id": "technology-075",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما الجهاز الذي يخزن الطاقة الكهربائية لاستخدامها لاحقًا؟",
+      "answer": "البطارية.",
+      "hint": "تغذي الهاتف عند فصله عن الشاحن.",
+      "sourceLabel": "وزارة الطاقة الأمريكية — شرح البطاريات",
+      "sourceUrl": "https://www.energy.gov/science/doe-explainsbatteries",
+      "sourceNote": "يوضح المصدر أن البطاريات تستقبل الطاقة وتخزنها ثم تطلقها عند الحاجة.",
+      "visualHint": [
+        "🔋",
+        "⚡"
+      ]
+    },
+    {
+      "id": "technology-076",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما المكوّن الرئيس في بطاريات الليثيوم-أيون القابلة للشحن؟",
+      "answer": "أيونات الليثيوم التي تنتقل بين القطبين.",
+      "hint": "اسم التقنية يشير إلى عنصر خفيف معروف.",
+      "sourceLabel": "مختبر أرغون الوطني — أساسيات البطاريات",
+      "sourceUrl": "https://www.anl.gov/science-101/batteries",
+      "sourceNote": "يوضح المصدر أن أيونات الليثيوم تتحرك عبر الإلكتروليت بين المصعد والمهبط أثناء التفريغ، وتعود بالعكس أثناء الشحن.",
+      "visualHint": [
+        "🔋",
+        "⚡"
+      ]
+    },
+    {
+      "id": "technology-077",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما وظيفة المحول الكهربائي في شبكة الطاقة؟",
+      "answer": "رفع أو خفض الجهد الكهربائي.",
+      "hint": "يغير الجهد المتناوب باستخدام الحث الكهرومغناطيسي.",
+      "sourceLabel": "وزارة الطاقة الأمريكية — محولات التوزيع",
+      "sourceUrl": "https://www.energy.gov/oe/articles/energy-department-researches-distribution-transformer-types-and-demand-drivers",
+      "sourceNote": "يعرض المصدر أنواع محولات التوزيع في شبكة الكهرباء ووظيفتها في مستويات الجهد.",
+      "visualHint": [
+        "⚡",
+        "🔌"
+      ]
+    },
+    {
+      "id": "technology-078",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما اسم المصباح الذي ينتج الضوء باستخدام صمام ثنائي باعث للضوء؟",
+      "answer": "مصباح LED.",
+      "hint": "يستهلك عادة طاقة أقل من المصباح المتوهج.",
+      "sourceLabel": "وزارة الطاقة الأمريكية — تاريخ المصباح الكهربائي",
+      "sourceUrl": "https://www.energy.gov/articles/history-light-bulb",
+      "sourceNote": "يشرح المصدر تقنية الصمام الثنائي الباعث للضوء (LED) المستخدمة لإنتاج الضوء.",
+      "visualHint": [
+        "💡",
+        "⚡"
+      ]
+    },
+    {
+      "id": "technology-079",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما العنصر الذي يحول ضوء الشمس إلى كهرباء في اللوح الشمسي؟",
+      "answer": "الخلية الكهروضوئية.",
+      "hint": "غالبًا تُصنع من مادة شبه موصلة مثل السيليكون.",
+      "sourceLabel": "وزارة الطاقة الأمريكية — أساسيات الخلايا الشمسية الكهروضوئية",
+      "sourceUrl": "https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics",
+      "sourceNote": "يشرح المصدر أن الخلية الكهروضوئية هي العنصر الذي يحول ضوء الشمس إلى كهرباء.",
+      "visualHint": [
+        "☀️",
+        "🔲"
+      ]
+    },
+    {
+      "id": "technology-080",
+      "categoryId": "technology",
+      "difficulty": "easy",
+      "question": "ما الجهاز المنزلي الذي يسخن الطعام باستخدام موجات كهرومغناطيسية قصيرة؟",
+      "answer": "فرن الميكروويف.",
+      "hint": "يهز جزيئات الماء في الطعام لتوليد الحرارة.",
+      "sourceLabel": "سميثسونيان — المتحف الوطني للطيران والفضاء",
+      "sourceUrl": "https://airandspace.si.edu/",
+      "sourceNote": "يحفظ المتحف مقتنيات عن تاريخ الطيران والتقنيات.",
+      "visualHint": [
+        "🍲",
+        "〰️"
+      ]
+    },
+    {
+      "id": "technology-081",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما اسم التقنية التي تسخن الطعام في الفرن المنزلي التقليدي عبر مقاومة كهربائية أو لهب؟",
+      "answer": "التسخين الحراري.",
+      "hint": "ينتقل الدفء إلى الطعام من الهواء والأسطح الساخنة.",
+      "sourceLabel": "سميثسونيان — المتحف الوطني للطيران والفضاء",
+      "sourceUrl": "https://airandspace.si.edu/",
+      "sourceNote": "يحفظ المتحف مقتنيات عن تاريخ الطيران والتقنيات.",
+      "visualHint": [
+        "🔥",
+        "🍲"
+      ]
+    },
+    {
+      "id": "technology-082",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما القطعة التي تحول الطاقة الكهربائية إلى حركة في المروحة؟",
+      "answer": "المحرك الكهربائي.",
+      "hint": "يدير الشفرات لتحريك الهواء.",
+      "sourceLabel": "وزارة الطاقة الأمريكية — المحركات الكهربائية وأنظمة الدفع",
+      "sourceUrl": "https://www.energy.gov/cmei/vehicles/research-and-development-advanced-motors-and-electric-drives",
+      "sourceNote": "يعرض المصدر المحركات الكهربائية وأنظمة الدفع التي تحول الكهرباء إلى حركة.",
+      "visualHint": [
+        "🌀",
+        "⚡"
+      ]
+    },
+    {
+      "id": "technology-083",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما وظيفة منظم الحرارة في الثلاجة أو المكيف؟",
+      "answer": "استشعار الحرارة والتحكم في تشغيل التبريد للمحافظة على درجة محددة.",
+      "hint": "يشغل الجهاز أو يوقفه بحسب درجة الحرارة.",
+      "sourceLabel": "وزارة الطاقة الأمريكية — منظمات الحرارة القابلة للبرمجة",
+      "sourceUrl": "https://bsesc.energy.gov/energy-basics/hvac-programmable-thermostats",
+      "sourceNote": "يوضح المصدر دور منظم الحرارة في التحكم بتشغيل نظام التدفئة أو التبريد وفق درجة الحرارة والإعداد المحدد.",
+      "visualHint": [
+        "🌡️",
+        "❄️"
+      ]
+    },
+    {
+      "id": "technology-084",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما التقنية التي تحفظ بيانات الهاتف دون جزء ميكانيكي متحرك في معظم الهواتف الحديثة؟",
+      "answer": "ذاكرة فلاش.",
+      "hint": "تحتفظ بالبيانات من دون طاقة مستمرة.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "📱",
+        "💾"
+      ]
+    },
+    {
+      "id": "technology-085",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما الاسم الذي يطلق على النسخة الرقمية الاحتياطية من الملفات؟",
+      "answer": "نسخة احتياطية.",
+      "hint": "تساعد على استعادة البيانات عند فقد الأصل.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "📁",
+        "🛡️"
+      ]
+    },
+    {
+      "id": "technology-086",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما المصادقة التي تتطلب عاملين مختلفين لإثبات هوية المستخدم؟",
+      "answer": "المصادقة متعددة العوامل.",
+      "hint": "قد تجمع كلمة مرور ورمزًا أو بصمة.",
+      "sourceLabel": "المعهد الوطني الأمريكي للمعايير والتقنية",
+      "sourceUrl": "https://www.nist.gov/",
+      "sourceNote": "جهة حكومية للقياس والمعايير والبحث التقني.",
+      "visualHint": [
+        "🔐",
+        "👆"
+      ]
+    },
+    {
+      "id": "technology-087",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما التقنية التي تحول المعلومات إلى صيغة غير مقروءة إلا بمفتاح مناسب؟",
+      "answer": "التشفير.",
+      "hint": "تحمي سرية البيانات أثناء التخزين أو النقل.",
+      "sourceLabel": "المعهد الوطني الأمريكي للمعايير والتقنية",
+      "sourceUrl": "https://www.nist.gov/",
+      "sourceNote": "جهة حكومية للقياس والمعايير والبحث التقني.",
+      "visualHint": [
+        "🔒",
+        "🗝️"
+      ]
+    },
+    {
+      "id": "technology-088",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما البرنامج الذي يساعد على اكتشاف البرمجيات الضارة ومنعها؟",
+      "answer": "مكافح الفيروسات أو برنامج الحماية.",
+      "hint": "يفحص الملفات والسلوكيات المشبوهة.",
+      "sourceLabel": "المعهد الوطني الأمريكي للمعايير والتقنية",
+      "sourceUrl": "https://www.nist.gov/",
+      "sourceNote": "جهة حكومية للقياس والمعايير والبحث التقني.",
+      "visualHint": [
+        "🛡️",
+        "🦠"
+      ]
+    },
+    {
+      "id": "technology-089",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما الاسم الذي يطلق على رسالة احتيالية تحاول خداع المستخدم لكشف كلمة مروره؟",
+      "answer": "التصيد الاحتيالي.",
+      "hint": "غالبًا تصل في رسالة تبدو كأنها من جهة موثوقة.",
+      "sourceLabel": "المعهد الوطني الأمريكي للمعايير والتقنية",
+      "sourceUrl": "https://www.nist.gov/",
+      "sourceNote": "جهة حكومية للقياس والمعايير والبحث التقني.",
+      "visualHint": [
+        "📧",
+        "🎣"
+      ]
+    },
+    {
+      "id": "technology-090",
+      "categoryId": "technology",
+      "difficulty": "medium",
+      "question": "ما وسيلة التحقق الحيوية التي تقرأ نمطًا مميزًا في أطراف الأصابع؟",
+      "answer": "بصمة الإصبع.",
+      "hint": "يستخدمها الهاتف لفتح القفل أو تأكيد الهوية.",
+      "sourceLabel": "المعهد الوطني الأمريكي للمعايير والتقنية",
+      "sourceUrl": "https://www.nist.gov/",
+      "sourceNote": "جهة حكومية للقياس والمعايير والبحث التقني.",
+      "visualHint": [
+        "👆",
+        "🔓"
+      ]
+    },
+    {
+      "id": "technology-091",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما الفرق الأساسي بين شبكة الإنترنت والويب؟",
+      "answer": "الإنترنت بنية الشبكات، والويب خدمة تعمل فوقها.",
+      "hint": "الويب واحد من خدمات عديدة تستخدم الإنترنت.",
+      "sourceLabel": "جمعية الإنترنت — تاريخ الإنترنت",
+      "sourceUrl": "https://www.internetsociety.org/internet/history-internet/",
+      "sourceNote": "يعرض المصدر تاريخ الإنترنت وتطور الشبكات والخدمات.",
+      "visualHint": [
+        "🌐",
+        "🕸️"
+      ]
+    },
+    {
+      "id": "technology-092",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما العنصر الذي يتيح للهاتف تصوير المشهد وتحويله إلى بيانات رقمية؟",
+      "answer": "مستشعر الصورة.",
+      "hint": "يستقبل الضوء عبر العدسة.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "📷",
+        "💡"
+      ]
+    },
+    {
+      "id": "technology-093",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما اسم التقنية التي تتيح عرض عناصر رقمية فوق مشهد العالم الحقيقي عبر كاميرا الهاتف؟",
+      "answer": "الواقع المعزز.",
+      "hint": "تضيف طبقات رقمية إلى رؤية البيئة الفعلية.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "📱",
+        "🪄"
+      ]
+    },
+    {
+      "id": "technology-094",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما اسم التقنية التي تنشئ بيئة رقمية غامرة يراها المستخدم عبر نظارة؟",
+      "answer": "الواقع الافتراضي.",
+      "hint": "تستبدل المشهد المحيط بعالم مُنشأ بالحاسوب.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "🥽",
+        "🌌"
+      ]
+    },
+    {
+      "id": "technology-095",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما أداة الإدخال التي تحرك مؤشر الحاسوب على الشاشة؟",
+      "answer": "الفأرة.",
+      "hint": "اخترع النموذج الأول بيل إنغليش في SRI.",
+      "sourceLabel": "متحف تاريخ الحاسوب — فأرة SRI",
+      "sourceUrl": "https://computerhistory.org/sri-mouse-mn052024/",
+      "sourceNote": "يذكر المصدر أن بيل إنغليش صمم فأرة الحاسوب الأولى عام 1964.",
+      "visualHint": [
+        "🖱️",
+        "🖥️"
+      ]
+    },
+    {
+      "id": "technology-096",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "أي جهاز إخراج يعرض الصور والنصوص بصريًا للمستخدم؟",
+      "answer": "الشاشة.",
+      "hint": "تُقاس دقتها عادة بعدد البكسلات.",
+      "sourceLabel": "متحف تاريخ الحاسوب — تاريخ الحوسبة",
+      "sourceUrl": "https://www.computerhistory.org/revolution/",
+      "sourceNote": "يعرض المصدر ابتكارات الحوسبة وأجهزتها ومكوناتها.",
+      "visualHint": [
+        "🖥️",
+        "🖼️"
+      ]
+    },
+    {
+      "id": "technology-097",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما الاسم العام للشبكات التي تربط أجهزة قريبة ضمن منزل أو مبنى؟",
+      "answer": "شبكة محلية (LAN).",
+      "hint": "تغطي مساحة أصغر من شبكة الإنترنت العالمية.",
+      "sourceLabel": "جمعية الإنترنت — تاريخ الإنترنت",
+      "sourceUrl": "https://www.internetsociety.org/internet/history-internet/",
+      "sourceNote": "يعرض المصدر تاريخ الإنترنت وتطور الشبكات والخدمات.",
+      "visualHint": [
+        "🏠",
+        "🖧"
+      ]
+    },
+    {
+      "id": "technology-098",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما التقنية التي تحدد اتجاهها بالاعتماد على المجال المغناطيسي للأرض في البوصلة الرقمية؟",
+      "answer": "المستشعر المغناطيسي.",
+      "hint": "يقيس المجال المغناطيسي المحيط بالجهاز.",
+      "sourceLabel": "المعهد الوطني الأمريكي للمعايير والتقنية",
+      "sourceUrl": "https://www.nist.gov/",
+      "sourceNote": "جهة حكومية للقياس والمعايير والبحث التقني.",
+      "visualHint": [
+        "🧭",
+        "🧲"
+      ]
+    },
+    {
+      "id": "technology-099",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما اسم الجهاز الذي يقيس التسارع والحركة في الهاتف؟",
+      "answer": "مقياس التسارع.",
+      "hint": "يساعد الهاتف على معرفة اتجاهه أو حركته.",
+      "sourceLabel": "المعهد الوطني الأمريكي للمعايير والتقنية",
+      "sourceUrl": "https://www.nist.gov/",
+      "sourceNote": "جهة حكومية للقياس والمعايير والبحث التقني.",
+      "visualHint": [
+        "📱",
+        "↔️"
+      ]
+    },
+    {
+      "id": "technology-100",
+      "categoryId": "technology",
+      "difficulty": "challenge",
+      "question": "ما النظام الذي يضيف رقما أو رمزا إلى اسم نطاق الإنترنت لتوجيهه إلى عنوان رقمي؟",
+      "answer": "نظام أسماء النطاقات DNS.",
+      "hint": "يحوّل أسماء المواقع المقروءة إلى عناوين IP.",
+      "sourceLabel": "جمعية الإنترنت — تاريخ الإنترنت",
+      "sourceUrl": "https://www.internetsociety.org/internet/history-internet/",
+      "sourceNote": "يعرض المصدر تاريخ الإنترنت وتطور الشبكات والخدمات.",
+      "visualHint": [
+        "🌐",
+        "🔢"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1506 @@
+{
+  "id": "saudi",
+  "title": "السعودية",
+  "questions": [
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "كم منطقة إدارية تضم المملكة العربية السعودية؟",
+      "answer": "13 منطقة إدارية.",
+      "hint": "العدد أكبر بقليل من اثنتي عشرة منطقة.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "تذكر سعوديبيديا أن التقسيم الإداري للمملكة يتكون من 13 منطقة.",
+      "id": "saudi-001",
+      "visualHint": [
+        "🗺️",
+        "🔢"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما البحر الذي تطل عليه المملكة العربية السعودية من الغرب؟",
+      "answer": "البحر الأحمر.",
+      "hint": "يمتد بمحاذاة الساحل الغربي للمملكة.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "تطل المملكة على البحر الأحمر من جهتها الغربية.",
+      "id": "saudi-002",
+      "visualHint": [
+        "🌊",
+        "🧭"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "في أي منطقة إدارية تقع جبال السودة قرب أبها؟",
+      "answer": "منطقة عسير.",
+      "hint": "تقع في جنوب غرب المملكة.",
+      "sourceLabel": "سعوديبيديا — جبل السودة",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A9",
+      "sourceNote": "تقع جبال السودة في منطقة عسير قرب أبها.",
+      "id": "saudi-003",
+      "visualHint": [
+        "⛰️",
+        "🌿"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "في أي عام صدر الأمر الملكي بتسمية البلاد «المملكة العربية السعودية»؟",
+      "answer": "1932م.",
+      "hint": "السنة نفسها التي يوافق تاريخها 23 سبتمبر اليوم الوطني السعودي.",
+      "sourceLabel": "سعوديبيديا — توحيد المملكة العربية السعودية",
+      "sourceUrl": "https://saudipedia.com/توحيد-المملكة-العربية-السعودية",
+      "sourceNote": "تذكر الصفحة صدور الأمر الملكي في 18 سبتمبر 1932، وبدء الاسم/الإعلان في 23 سبتمبر 1932؛ الإجابة عن السنة هي 1932م.",
+      "id": "saudi-004",
+      "visualHint": [
+        "📜",
+        "🇸🇦"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما اسم الموقع الأثري السعودي الذي كان أول موقع من المملكة يُدرج على قائمة التراث العالمي؟",
+      "answer": "الحِجر الأثري (مدائن صالح).",
+      "hint": "تشتهر المنطقة بمقابر نبطية منحوتة في الصخر.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "تصف اليونسكو الحِجر بأنه أول موقع تراث عالمي أُدرج من السعودية.",
+      "id": "saudi-005",
+      "visualHint": [
+        "🪨",
+        "🏺"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "أي حي في الدرعية كان أول عاصمة لأسرة آل سعود، وفق سجل اليونسكو؟",
+      "answer": "حي الطريف.",
+      "hint": "يضم بقايا قصور تاريخية بطراز نجدي.",
+      "sourceLabel": "اليونسكو — حي الطريف في الدرعية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1329/",
+      "sourceNote": "تذكر اليونسكو أن حي الطريف كان أول عاصمة لأسرة آل سعود.",
+      "id": "saudi-006",
+      "visualHint": [
+        "🏰",
+        "🌴"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما اسم أكبر صحراء رملية متصلة تقع في جنوب المملكة؟",
+      "answer": "الربع الخالي.",
+      "hint": "تقع في النصف الجنوبي من البلاد.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الربع الخالي.",
+      "id": "saudi-007",
+      "visualHint": [
+        "🏜️",
+        "☀️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما الهضبة التي تشغل مساحة واسعة من وسط المملكة؟",
+      "answer": "هضبة نجد.",
+      "hint": "تقع في وسط شبه الجزيرة العربية.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: هضبة نجد.",
+      "id": "saudi-008",
+      "visualHint": [
+        "🗺️",
+        "🏞️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما الخليج الذي تطل عليه المملكة من الشرق؟",
+      "answer": "الخليج العربي.",
+      "hint": "يقع بمحاذاة المنطقة الشرقية.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الخليج العربي.",
+      "id": "saudi-009",
+      "visualHint": [
+        "🌊",
+        "🧭"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما اسم السهل الساحلي بمحاذاة البحر الأحمر؟",
+      "answer": "سهل تهامة.",
+      "hint": "يقع بين الساحل والمرتفعات الغربية.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: سهل تهامة.",
+      "id": "saudi-010",
+      "visualHint": [
+        "🏖️",
+        "⛰️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما اسم الصحراء الرملية الممتدة شمال الربع الخالي؟",
+      "answer": "صحراء الدهناء.",
+      "hint": "تصل بين رمال الشمال والجنوب.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: صحراء الدهناء.",
+      "id": "saudi-011",
+      "visualHint": [
+        "🏜️",
+        "🧭"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما أكبر كتلة رملية في شمال المملكة؟",
+      "answer": "النفود الكبير.",
+      "hint": "تقع في شمال البلاد.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: النفود الكبير.",
+      "id": "saudi-012",
+      "visualHint": [
+        "🏜️",
+        "🧭"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "في أي اتجاه عام تقع منطقة جازان؟",
+      "answer": "جنوب غرب المملكة.",
+      "hint": "من مناطق الساحل المطل على البحر الأحمر.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: جنوب غرب المملكة.",
+      "id": "saudi-013",
+      "visualHint": [
+        "🌊",
+        "🧭"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما المدينة السعودية الساحلية التي تعرف تاريخيًا ببوابة مكة؟",
+      "answer": "جدة.",
+      "hint": "تقع على البحر الأحمر.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: جدة.",
+      "id": "saudi-014",
+      "visualHint": [
+        "⛵",
+        "🏙️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "على أي مسطح مائي تطل مدينة الدمام؟",
+      "answer": "الخليج العربي.",
+      "hint": "تقع في المنطقة الشرقية.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الخليج العربي.",
+      "id": "saudi-015",
+      "visualHint": [
+        "🌊",
+        "🏙️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما اسم السلسلة الجبلية الممتدة بمحاذاة غرب شبه الجزيرة؟",
+      "answer": "جبال السروات.",
+      "hint": "تمتد في غرب المملكة.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: جبال السروات.",
+      "id": "saudi-016",
+      "visualHint": [
+        "⛰️",
+        "🗺️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "في أي جزء من المملكة تقع منطقة الحدود الشمالية؟",
+      "answer": "شمال المملكة.",
+      "hint": "اسم المنطقة يدل على موقعها.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: شمال المملكة.",
+      "id": "saudi-017",
+      "visualHint": [
+        "🧭",
+        "❄️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما الوصف الجغرافي الشائع لمساحة الربع الخالي؟",
+      "answer": "بحر رملي واسع.",
+      "hint": "تغطيه الكثبان الرملية.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: بحر رملي واسع.",
+      "id": "saudi-018",
+      "visualHint": [
+        "🏜️",
+        "🌬️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما المسطح المائي الذي يشكل الحد البحري الغربي للمملكة؟",
+      "answer": "البحر الأحمر.",
+      "hint": "يقع بين المملكة وأفريقيا.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: البحر الأحمر.",
+      "id": "saudi-019",
+      "visualHint": [
+        "🌊",
+        "🗺️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "أي جهة من المملكة تطل على الخليج العربي؟",
+      "answer": "الجهة الشرقية.",
+      "hint": "تقابلها المنطقة الشرقية.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الجهة الشرقية.",
+      "id": "saudi-020",
+      "visualHint": [
+        "🧭",
+        "🌊"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما اسم الهضبة التي تشتهر بامتدادها قرب الرياض؟",
+      "answer": "طويق.",
+      "hint": "تتكون من صخور جيرية.",
+      "sourceLabel": "سعوديبيديا — جغرافيا السعودية",
+      "sourceUrl": "https://saudipedia.com/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: طويق.",
+      "id": "saudi-021",
+      "visualHint": [
+        "⛰️",
+        "🪨"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما المدينة التي استعادها الملك عبدالعزيز عام 1902؟",
+      "answer": "الرياض.",
+      "hint": "ارتبط الحدث بحصن تاريخي في المدينة.",
+      "sourceLabel": "سعوديبيديا — معركة الرياض",
+      "sourceUrl": "https://saudipedia.com/en/battle-of-riyadh",
+      "sourceNote": "يحدد المصدر معركة استعادة الرياض بقيادة الملك عبدالعزيز في 15 يناير 1902.",
+      "id": "saudi-022",
+      "visualHint": [
+        "🏙️",
+        "🗝️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما اسم القصر الذي ارتبطت به أحداث استعادة الرياض؟",
+      "answer": "قصر المصمك.",
+      "hint": "حصن تاريخي من الطين في الرياض.",
+      "sourceLabel": "سعوديبيديا — معركة استعادة الرياض",
+      "sourceUrl": "https://saudipedia.com/معركة-استعادة-الرياض",
+      "sourceNote": "يسرد المصدر دخول الملك عبدالعزيز ورجاله قصر المصمك ووقوع المواجهة عند فتح بابه ضمن أحداث استعادة الرياض.",
+      "id": "saudi-023",
+      "visualHint": [
+        "🏰",
+        "🧱"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "من مؤسس الدولة السعودية الأولى؟",
+      "answer": "الإمام محمد بن سعود.",
+      "hint": "حكم من الدرعية.",
+      "sourceLabel": "وكالة الأنباء السعودية — تأسيس الدولة السعودية",
+      "sourceUrl": "https://www.spa.gov.sa/w1857788",
+      "sourceNote": "تذكر وكالة الأنباء السعودية أن الإمام محمد بن سعود أسس الدولة السعودية الأولى.",
+      "id": "saudi-024",
+      "visualHint": [
+        "📜",
+        "🏛️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "في أي سنة أسس الإمام محمد بن سعود الدولة السعودية الأولى؟",
+      "answer": "1727م.",
+      "hint": "في القرن الثامن عشر.",
+      "sourceLabel": "وكالة الأنباء السعودية — تأسيس الدولة السعودية",
+      "sourceUrl": "https://www.spa.gov.sa/w1857788",
+      "sourceNote": "تؤرخ وكالة الأنباء السعودية تأسيس الدولة على يد الإمام محمد بن سعود بعام 1139هـ/1727م.",
+      "id": "saudi-025",
+      "visualHint": [
+        "📜",
+        "🕰️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما المدينة التي اتخذها الإمام تركي بن عبدالله عاصمة للدولة السعودية الثانية؟",
+      "answer": "الرياض.",
+      "hint": "تقع جنوب الدرعية.",
+      "sourceLabel": "سعوديبيديا — الدولة السعودية الثانية",
+      "sourceUrl": "https://saudipedia.com/الدولة-السعودية-الثانية",
+      "sourceNote": "تذكر الصفحة أن الإمام تركي بن عبدالله اتخذ الرياض عاصمة للدولة السعودية الثانية.",
+      "id": "saudi-026",
+      "visualHint": [
+        "🏙️",
+        "🏛️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "في أي عام أُسست الدولة السعودية الثانية؟",
+      "answer": "1824م.",
+      "hint": "في الربع الأول من القرن التاسع عشر.",
+      "sourceLabel": "سعوديبيديا — الدولة السعودية الثانية",
+      "sourceUrl": "https://saudipedia.com/الدولة-السعودية-الثانية",
+      "sourceNote": "تذكر الصفحة أن الإمام تركي بن عبدالله أسس الدولة السعودية الثانية عام 1240هـ/1824م.",
+      "id": "saudi-027",
+      "visualHint": [
+        "📜",
+        "🕰️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما المدينة التي كانت مقر حكم الدولة السعودية الأولى؟",
+      "answer": "الدرعية.",
+      "hint": "تقع شمال غرب الرياض.",
+      "sourceLabel": "وكالة الأنباء السعودية — تأسيس الدولة السعودية",
+      "sourceUrl": "https://www.spa.gov.sa/w1857788",
+      "sourceNote": "تذكر وكالة الأنباء السعودية أن الدرعية كانت عاصمة الدولة السعودية الأولى ومقر حكمها.",
+      "id": "saudi-028",
+      "visualHint": [
+        "🏰",
+        "🌴"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "متى توفي الملك عبدالعزيز؟",
+      "answer": "1953م.",
+      "hint": "في منتصف القرن العشرين.",
+      "sourceLabel": "وكالة الأنباء السعودية — وفاة الملك عبدالعزيز",
+      "sourceUrl": "https://www.spa.gov.sa/2386250",
+      "sourceNote": "تؤرخ الوكالة وفاة الملك عبدالعزيز في 9 نوفمبر 1953م.",
+      "id": "saudi-029",
+      "visualHint": [
+        "🕰️",
+        "👑"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما اسم الجامعة السعودية التي أُنشئت عام 1957؟",
+      "answer": "جامعة الملك سعود.",
+      "hint": "تحمل اسم مؤسس المملكة.",
+      "sourceLabel": "سعوديبيديا — جامعة الملك سعود",
+      "sourceUrl": "https://saudipedia.com/جامعة-الملك-سعود",
+      "sourceNote": "تذكر الصفحة تأسيس جامعة الملك سعود عام 1377هـ/1957م.",
+      "id": "saudi-030",
+      "visualHint": [
+        "🎓",
+        "🏛️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "في أي عام استعاد الملك عبدالعزيز الرياض؟",
+      "answer": "1902م.",
+      "hint": "بداية القرن العشرين.",
+      "sourceLabel": "سعوديبيديا — معركة استعادة الرياض",
+      "sourceUrl": "https://saudipedia.com/معركة-استعادة-الرياض",
+      "sourceNote": "يؤرخ المصدر معركة استعادة الرياض بقيادة الملك عبدالعزيز بعام 1902م.",
+      "id": "saudi-031",
+      "visualHint": [
+        "🕰️",
+        "🐎"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "من القائد الذي استعاد الرياض عام 1902 وانطلقت من الحدث مرحلة توحيد المملكة؟",
+      "answer": "الملك عبدالعزيز.",
+      "hint": "قاد عملية استعادة المدينة بنفسه.",
+      "sourceLabel": "سعوديبيديا — معركة استعادة الرياض",
+      "sourceUrl": "https://saudipedia.com/معركة-استعادة-الرياض",
+      "sourceNote": "تذكر الصفحة أن الملك عبدالعزيز استعاد الرياض عام 1902، ومنها انطلقت مرحلة توحيد المملكة.",
+      "id": "saudi-032",
+      "visualHint": [
+        "👑",
+        "🐎"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما المدينة التي انتقلت إليها عاصمة الدولة الثانية من الدرعية؟",
+      "answer": "الرياض.",
+      "hint": "أصبحت لاحقًا عاصمة المملكة.",
+      "sourceLabel": "سعوديبيديا — الدولة السعودية الثانية",
+      "sourceUrl": "https://saudipedia.com/en/second-saudi-state",
+      "sourceNote": "تذكر الصفحة اختيار الرياض عاصمةً للدولة السعودية الثانية بدلًا من الدرعية.",
+      "id": "saudi-033",
+      "visualHint": [
+        "🏙️",
+        "🧭"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "في أي عام ضُمّت مكة إلى مناطق الدولة السعودية ضمن مراحل التوحيد؟",
+      "answer": "1924م.",
+      "hint": "قبل إعلان المملكة بسنوات.",
+      "sourceLabel": "سعوديبيديا — الخط الزمني لتوحيد المملكة",
+      "sourceUrl": "https://saudipedia.com/الخط-الزمني-لتوحيد-المملكة-العربية-السعودية",
+      "sourceNote": "يذكر التسلسل الزمني لعام 1343هـ/1924م ضم مكة المكرمة سلمًا؛ عُدّلت الصياغة لتشير إلى ضم المدينة لا دخول الملك شخصيًا.",
+      "id": "saudi-034",
+      "visualHint": [
+        "🕋",
+        "🐎"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "أي مدينة اختارها الشيخ محمد بن عبدالوهاب لما وجد فيها من قوة واستقلال ونصرة للدعوة؟",
+      "answer": "الدرعية.",
+      "hint": "كانت مقر الدولة الأولى.",
+      "sourceLabel": "وكالة الأنباء السعودية — الإمام محمد بن سعود وتأسيس الدولة",
+      "sourceUrl": "https://www.spa.gov.sa/2331366",
+      "sourceNote": "تذكر الوكالة اختيار الشيخ محمد بن عبدالوهاب الدرعية لقوتها واستقلالها وقدرة حاكمها على نصرة الدعوة وحمايتها.",
+      "id": "saudi-035",
+      "visualHint": [
+        "🏛️",
+        "📜"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "إلى أي مدينة انتقل الإمام عبدالرحمن بن فيصل للإقامة بعد مغادرة الرياض عام 1891؟",
+      "answer": "الكويت.",
+      "hint": "تقع شمال شرق شبه الجزيرة العربية.",
+      "sourceLabel": "سعوديبيديا — عبدالرحمن بن فيصل بن تركي آل سعود",
+      "sourceUrl": "https://saudipedia.com/عبدالرحمن-بن-فيصل-بن-تركي-آل-سعود",
+      "sourceNote": "تذكر الصفحة مغادرة الإمام عبدالرحمن الرياض بأسرته إلى شرق الجزيرة عام 1891م، ثم انتقاله لاحقًا إلى الكويت للإقامة فيها؛ لذا صيغ السؤال عن انتقاله هو إلى المدينة.",
+      "id": "saudi-036",
+      "visualHint": [
+        "🧭",
+        "🏙️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "إلى أي حضارة تنتمي المقابر الضخمة في الحِجر؟",
+      "answer": "الحضارة النبطية.",
+      "hint": "اشتهرت بنحت الواجهات الصخرية.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الحضارة النبطية.",
+      "id": "saudi-037",
+      "visualHint": [
+        "🪨",
+        "🏺"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "ما نوع الصخر الذي نحتت فيه واجهات مقابر الحِجر؟",
+      "answer": "الحجر الرملي.",
+      "hint": "صخر رسوبي شائع في المنطقة.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الحجر الرملي.",
+      "id": "saudi-038",
+      "visualHint": [
+        "🪨",
+        "⛏️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "كم عدد المقابر الأثرية الضخمة التي يسجلها الموقع؟",
+      "answer": "111 مقبرة.",
+      "hint": "يزيد العدد على مئة.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: 111 مقبرة.",
+      "id": "saudi-039",
+      "visualHint": [
+        "⚱️",
+        "🔢"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "easy",
+      "question": "كم مقبرة من مقابر الحِجر ذات واجهات مزخرفة؟",
+      "answer": "94 مقبرة.",
+      "hint": "غالبية المقابر المذكورة مزينة.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: 94 مقبرة.",
+      "id": "saudi-040",
+      "visualHint": [
+        "⚱️",
+        "✨"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما المنشآت التي تكشف براعة الأنباط في إدارة الماء بالحِجر؟",
+      "answer": "الآبار المحفورة في الصخر.",
+      "hint": "وفرت الماء في البيئة الجافة.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الآبار المحفورة في الصخر.",
+      "id": "saudi-041",
+      "visualHint": [
+        "🪨",
+        "💧"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "أين يقع الحِجر بالنسبة إلى البتراء؟",
+      "answer": "جنوب البتراء.",
+      "hint": "الموقع السعودي امتداد جنوبي لمنطقة الأنباط.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: جنوب البتراء.",
+      "id": "saudi-042",
+      "visualHint": [
+        "🧭",
+        "🗺️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما الاسم القديم الذي عرف به موقع الحِجر؟",
+      "answer": "هِجرا.",
+      "hint": "اسم قديم مرتبط بالموقع النبطي.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: هِجرا.",
+      "id": "saudi-043",
+      "visualHint": [
+        "🏺",
+        "📜"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما النشاط الاقتصادي القديم الذي يشهد عليه الحِجر؟",
+      "answer": "تجارة القوافل.",
+      "hint": "كان الموقع على طريق تجاري بين مناطق عدة.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: تجارة القوافل.",
+      "id": "saudi-044",
+      "visualHint": [
+        "🐪",
+        "🛤️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما نوع الرسوم القديمة الموجودة في كهوف الحِجر؟",
+      "answer": "رسوم صخرية.",
+      "hint": "صور سجلت على أسطح الصخور.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: رسوم صخرية.",
+      "id": "saudi-045",
+      "visualHint": [
+        "🪨",
+        "🎨"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "كم يعود تاريخ بعض واجهات مقابر الحِجر تقريبًا؟",
+      "answer": "من القرن الأول قبل الميلاد إلى القرن الأول الميلادي.",
+      "hint": "تقع حول مطلع التقويم الميلادي.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: من القرن الأول قبل الميلاد إلى القرن الأول الميلادي.",
+      "id": "saudi-046",
+      "visualHint": [
+        "🕰️",
+        "🏺"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "في أي قرن تأسس حي الطريف؟",
+      "answer": "القرن الخامس عشر.",
+      "hint": "سبق ازدهار دوره السياسي لاحقًا.",
+      "sourceLabel": "اليونسكو — حي الطريف في الدرعية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1329/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: القرن الخامس عشر.",
+      "id": "saudi-047",
+      "visualHint": [
+        "🏰",
+        "🕰️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما الطراز المعماري الذي يمثله حي الطريف؟",
+      "answer": "الطراز النجدي.",
+      "hint": "نسبة إلى منطقة نجد.",
+      "sourceLabel": "اليونسكو — حي الطريف في الدرعية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1329/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الطراز النجدي.",
+      "id": "saudi-048",
+      "visualHint": [
+        "🏠",
+        "🌴"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما مادة البناء التقليدية المستخدمة في قصور الطريف؟",
+      "answer": "اللبِن.",
+      "hint": "طوب ترابي مجفف.",
+      "sourceLabel": "اليونسكو — حي الطريف في الدرعية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1329/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: اللبِن.",
+      "id": "saudi-049",
+      "visualHint": [
+        "🧱",
+        "🏗️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "على طرف أي واحة بني حي الطريف؟",
+      "answer": "واحة الدرعية.",
+      "hint": "تقع بمحاذاة الموقع التاريخي.",
+      "sourceLabel": "اليونسكو — حي الطريف في الدرعية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1329/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: واحة الدرعية.",
+      "id": "saudi-050",
+      "visualHint": [
+        "🌴",
+        "💧"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "أي مدينة تقع الدرعية شمال غربها؟",
+      "answer": "الرياض.",
+      "hint": "هي عاصمة المملكة حاليًا.",
+      "sourceLabel": "اليونسكو — حي الطريف في الدرعية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1329/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الرياض.",
+      "id": "saudi-051",
+      "visualHint": [
+        "🏙️",
+        "🧭"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما نوع المباني التاريخية التي تضم المنطقة بقاياها؟",
+      "answer": "القصور.",
+      "hint": "كانت مركزًا للحكم.",
+      "sourceLabel": "اليونسكو — حي الطريف في الدرعية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1329/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: القصور.",
+      "id": "saudi-052",
+      "visualHint": [
+        "🏰",
+        "🏛️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "كيف تصف اليونسكو الطريف من حيث نسيجه العمراني؟",
+      "answer": "مجمع حضري محصن ضمن واحة.",
+      "hint": "يجمع القصور والمباني ضمن بيئة الواحة.",
+      "sourceLabel": "اليونسكو — حي الطريف في الدرعية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1329/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: مجمع حضري محصن ضمن واحة.",
+      "id": "saudi-053",
+      "visualHint": [
+        "🏰",
+        "🌴"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "في أي قرن تعاظم الدور السياسي للطريف؟",
+      "answer": "القرن الثامن عشر.",
+      "hint": "تحول حينها إلى مركز للحكم.",
+      "sourceLabel": "اليونسكو — حي الطريف في الدرعية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1329/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: القرن الثامن عشر.",
+      "id": "saudi-054",
+      "visualHint": [
+        "🏛️",
+        "🕰️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "على أي ساحل تقع جدة التاريخية؟",
+      "answer": "الساحل الشرقي للبحر الأحمر.",
+      "hint": "تقع على الجانب العربي من البحر.",
+      "sourceLabel": "اليونسكو — جدة التاريخية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1361/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الساحل الشرقي للبحر الأحمر.",
+      "id": "saudi-055",
+      "visualHint": [
+        "🌊",
+        "🏙️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما الدور التجاري الذي أدته جدة منذ القرن السابع الميلادي؟",
+      "answer": "ميناء لتجارة المحيط الهندي إلى مكة.",
+      "hint": "مرت عبرها السلع المتجهة إلى مكة.",
+      "sourceLabel": "اليونسكو — جدة التاريخية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1361/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: ميناء لتجارة المحيط الهندي إلى مكة.",
+      "id": "saudi-056",
+      "visualHint": [
+        "🚢",
+        "📦"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "كيف وصل الحجاج بحرًا إلى مكة تاريخيًا؟",
+      "answer": "عبر ميناء جدة.",
+      "hint": "وصفتها اليونسكو ببوابة مكة.",
+      "sourceLabel": "اليونسكو — جدة التاريخية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1361/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: عبر ميناء جدة.",
+      "id": "saudi-057",
+      "visualHint": [
+        "⛴️",
+        "🕋"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما مادة البناء المحلية البارزة في جدة القديمة؟",
+      "answer": "الحجر المرجاني.",
+      "hint": "استخرج من بيئة ساحل البحر الأحمر.",
+      "sourceLabel": "اليونسكو — جدة التاريخية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1361/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الحجر المرجاني.",
+      "id": "saudi-058",
+      "visualHint": [
+        "🪸",
+        "🏠"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما اسم النوافذ الخشبية البارزة في بيوت جدة التاريخية؟",
+      "answer": "الرواشين.",
+      "hint": "تزين واجهات البيوت البرجية.",
+      "sourceLabel": "اليونسكو — جدة التاريخية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1361/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الرواشين.",
+      "id": "saudi-059",
+      "visualHint": [
+        "🪟",
+        "🪵"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "في أي قرن شيدت النخبة التجارية بيوت جدة البرجية؟",
+      "answer": "القرن التاسع عشر.",
+      "hint": "ازدهرت العمارة في أواخر ذلك القرن.",
+      "sourceLabel": "اليونسكو — جدة التاريخية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1361/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: القرن التاسع عشر.",
+      "id": "saudi-060",
+      "visualHint": [
+        "🏙️",
+        "🕰️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما القناة التي أدى افتتاحها عام 1869 إلى تنشيط الملاحة بين أوروبا وآسيا؟",
+      "answer": "قناة السويس.",
+      "hint": "تصل البحر المتوسط بالبحر الأحمر.",
+      "sourceLabel": "اليونسكو — جدة التاريخية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1361/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: قناة السويس.",
+      "id": "saudi-061",
+      "visualHint": [
+        "🌬️",
+        "🏠"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما الاستخدام الذي أدته بعض غرف الطابق الأرضي في بيوت جدة؟",
+      "answer": "المكاتب والتجارة.",
+      "hint": "يوثق المصدر الوظيفة العملية للغرف.",
+      "sourceLabel": "اليونسكو — جدة التاريخية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1361/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: المكاتب والتجارة.",
+      "id": "saudi-062",
+      "visualHint": [
+        "🏢",
+        "📦"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما العنصر الذي ساعد على تهوية البيوت التقليدية في جدة؟",
+      "answer": "الرواشين ووسائل التهوية الداخلية.",
+      "hint": "تراعي العمارة الحرارة والرطوبة.",
+      "sourceLabel": "اليونسكو — جدة التاريخية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1361/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الرواشين ووسائل التهوية الداخلية.",
+      "id": "saudi-063",
+      "visualHint": [
+        "⛵",
+        "📦"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "بماذا امتزجت عمارة جدة المرجانية بحسب اليونسكو؟",
+      "answer": "تأثيرات وحرف طرق التجارة.",
+      "hint": "جاءت أفكار من مسارات المحيط الهندي.",
+      "sourceLabel": "اليونسكو — جدة التاريخية",
+      "sourceUrl": "https://whc.unesco.org/en/list/1361/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: تأثيرات وحرف طرق التجارة.",
+      "id": "saudi-064",
+      "visualHint": [
+        "🕋",
+        "🧭"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "في أي جهة من شبه الجزيرة العربية تقع واحة الأحساء؟",
+      "answer": "الشرق.",
+      "hint": "قريبة من الخليج العربي.",
+      "sourceLabel": "اليونسكو — واحة الأحساء",
+      "sourceUrl": "https://whc.unesco.org/en/list/1563/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الشرق.",
+      "id": "saudi-065",
+      "visualHint": [
+        "🏠",
+        "🌊"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "كم عدد أشجار النخيل الذي تذكره اليونسكو تقريبًا؟",
+      "answer": "2.5 مليون نخلة.",
+      "hint": "أكثر من مليوني نخلة.",
+      "sourceLabel": "اليونسكو — واحة الأحساء",
+      "sourceUrl": "https://whc.unesco.org/en/list/1563/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: 2.5 مليون نخلة.",
+      "id": "saudi-066",
+      "visualHint": [
+        "🪟",
+        "🌬️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما نوع القنوات المستخدمة لتوزيع مياه الينابيع في بساتين الأحساء؟",
+      "answer": "قنوات ري مفتوحة.",
+      "hint": "تنقل المياه بين الأراضي الزراعية.",
+      "sourceLabel": "اليونسكو — واحة الأحساء",
+      "sourceUrl": "https://whc.unesco.org/en/list/1563/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: قنوات ري مفتوحة.",
+      "id": "saudi-067",
+      "visualHint": [
+        "📜",
+        "🛤️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما اسم البحيرة التي تضمها مكونات واحة الأحساء؟",
+      "answer": "بحيرة الأصفر.",
+      "hint": "بحيرة تقع في المنطقة الشرقية.",
+      "sourceLabel": "اليونسكو — واحة الأحساء",
+      "sourceUrl": "https://whc.unesco.org/en/list/1563/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: بحيرة الأصفر.",
+      "id": "saudi-068",
+      "visualHint": [
+        "🌿",
+        "💧"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "من أي فترة تمتد آثار الاستقرار البشري في الأحساء إلى اليوم؟",
+      "answer": "من العصر الحجري الحديث.",
+      "hint": "تسلسل زمني طويل يصل إلى الحاضر.",
+      "sourceLabel": "اليونسكو — واحة الأحساء",
+      "sourceUrl": "https://whc.unesco.org/en/list/1563/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: من العصر الحجري الحديث.",
+      "id": "saudi-069",
+      "visualHint": [
+        "🌊",
+        "🪸"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما مصدر الماء الطبيعي الذي يغذي بعض بساتين الأحساء؟",
+      "answer": "الينابيع.",
+      "hint": "عيون ماء عذبة تظهر في الواحة.",
+      "sourceLabel": "اليونسكو — واحة الأحساء",
+      "sourceUrl": "https://whc.unesco.org/en/list/1563/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الينابيع.",
+      "id": "saudi-070",
+      "visualHint": [
+        "🧭",
+        "🏝️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما المعالم التاريخية التي تظهر ضمن المشهد الثقافي للأحساء؟",
+      "answer": "الحصون والمساجد والآبار.",
+      "hint": "تضم الواحة عناصر عمرانية ومائية قديمة.",
+      "sourceLabel": "اليونسكو — واحة الأحساء",
+      "sourceUrl": "https://whc.unesco.org/en/list/1563/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الحصون والمساجد والآبار.",
+      "id": "saudi-071",
+      "visualHint": [
+        "🏜️",
+        "🦌"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما المحصول الذي تشتهر به بساتين الأحساء؟",
+      "answer": "التمور.",
+      "hint": "تكثر أشجار النخيل في الواحة.",
+      "sourceLabel": "اليونسكو — واحة الأحساء",
+      "sourceUrl": "https://whc.unesco.org/en/list/1563/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: التمور.",
+      "id": "saudi-072",
+      "visualHint": [
+        "🐪",
+        "🏜️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما الذي تكشفه القنوات والآبار القديمة في الواحة؟",
+      "answer": "نظم إدارة المياه.",
+      "hint": "استُخدمت لدعم الزراعة والاستقرار.",
+      "sourceLabel": "اليونسكو — واحة الأحساء",
+      "sourceUrl": "https://whc.unesco.org/en/list/1563/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: نظم إدارة المياه.",
+      "id": "saudi-073",
+      "visualHint": [
+        "🦎",
+        "🏜️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما اسم الجبل الذي يضم أحد موقعي الفن الصخري في جبة؟",
+      "answer": "جبل أم سنمان.",
+      "hint": "يقع قرب بلدة جبة.",
+      "sourceLabel": "اليونسكو — الفن الصخري في منطقة حائل",
+      "sourceUrl": "https://whc.unesco.org/en/list/1472/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: جبل أم سنمان.",
+      "id": "saudi-074",
+      "visualHint": [
+        "🌵",
+        "☀️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما الموقع الآخر للفن الصخري في حائل إلى جانب جبة؟",
+      "answer": "الشويمس.",
+      "hint": "تضم جبال المنجور وراط.",
+      "sourceLabel": "اليونسكو — الفن الصخري في منطقة حائل",
+      "sourceUrl": "https://whc.unesco.org/en/list/1472/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الشويمس.",
+      "id": "saudi-075",
+      "visualHint": [
+        "🦊",
+        "🌙"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما الصور المتكررة في رسوم الشويمس؟",
+      "answer": "أشكال بشرية وحيوانية.",
+      "hint": "تعرض مشاهد من حياة المجتمعات القديمة.",
+      "sourceLabel": "اليونسكو — الفن الصخري في منطقة حائل",
+      "sourceUrl": "https://whc.unesco.org/en/list/1472/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: أشكال بشرية وحيوانية.",
+      "id": "saudi-076",
+      "visualHint": [
+        "🏜️",
+        "🪨"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما مصدر المياه القديم قرب جبل أم سنمان؟",
+      "answer": "بحيرة مياه عذبة اندثرت.",
+      "hint": "كانت مصدرًا للماء للإنسان والحيوان.",
+      "sourceLabel": "اليونسكو — الفن الصخري في منطقة حائل",
+      "sourceUrl": "https://whc.unesco.org/en/list/1472/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: بحيرة مياه عذبة اندثرت.",
+      "id": "saudi-077",
+      "visualHint": [
+        "🦎",
+        "🏜️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "ما الأداة التي استخدمت لنقر كثير من النقوش الصخرية؟",
+      "answer": "مطارق حجرية بسيطة.",
+      "hint": "أداة حجرية استخدمت على واجهات الصخور.",
+      "sourceLabel": "اليونسكو — الفن الصخري في منطقة حائل",
+      "sourceUrl": "https://whc.unesco.org/en/list/1472/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: مطارق حجرية بسيطة.",
+      "id": "saudi-078",
+      "visualHint": [
+        "🌱",
+        "🏜️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "كم تقارب مدة التاريخ البشري التي تغطيها رسوم الشويمس؟",
+      "answer": "نحو عشرة آلاف سنة.",
+      "hint": "تمتد على مدى زمني واسع.",
+      "sourceLabel": "اليونسكو — الفن الصخري في منطقة حائل",
+      "sourceUrl": "https://whc.unesco.org/en/list/1472/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: نحو عشرة آلاف سنة.",
+      "id": "saudi-079",
+      "visualHint": [
+        "🏜️",
+        "📏"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "medium",
+      "question": "في أي منطقة إدارية يقع موقعا جبة والشويمس؟",
+      "answer": "منطقة حائل.",
+      "hint": "تحمل المنطقة اسم مدينة حائل.",
+      "sourceLabel": "اليونسكو — الفن الصخري في منطقة حائل",
+      "sourceUrl": "https://whc.unesco.org/en/list/1472/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: منطقة حائل.",
+      "id": "saudi-080",
+      "visualHint": [
+        "🐾",
+        "🌿"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما التغير البيئي الذي أثر على الاستيطان القديم في مواقع حائل؟",
+      "answer": "التصحر التدريجي.",
+      "hint": "أدى إلى تبدل البيئة وأنماط السكن.",
+      "sourceLabel": "اليونسكو — الفن الصخري في منطقة حائل",
+      "sourceUrl": "https://whc.unesco.org/en/list/1472/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: التصحر التدريجي.",
+      "id": "saudi-081",
+      "visualHint": [
+        "🏜️",
+        "🌬️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "في أي صحراء يقع موقع عروق بني معارض؟",
+      "answer": "الربع الخالي.",
+      "hint": "يمثل طرفًا من أكبر بحر رملي متصل.",
+      "sourceLabel": "اليونسكو — عروق بني معارض",
+      "sourceUrl": "https://whc.unesco.org/en/list/1699/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الربع الخالي.",
+      "id": "saudi-082",
+      "visualHint": [
+        "🌊",
+        "🏝️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما الحيوان الصحراوي الذي أعيد إلى موطنه في المحمية؟",
+      "answer": "المها العربي.",
+      "hint": "ظبي صحراوي مميز.",
+      "sourceLabel": "اليونسكو — عروق بني معارض",
+      "sourceUrl": "https://whc.unesco.org/en/list/1699/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: المها العربي.",
+      "id": "saudi-083",
+      "visualHint": [
+        "🪸",
+        "🐠"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما الغزال الذي يسجله الموقع ضمن أنواع الحياة الفطرية؟",
+      "answer": "غزال الرمال العربي.",
+      "hint": "يحمل اسمه موطنه الصحراوي.",
+      "sourceLabel": "اليونسكو — عروق بني معارض",
+      "sourceUrl": "https://whc.unesco.org/en/list/1699/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: غزال الرمال العربي.",
+      "id": "saudi-084",
+      "visualHint": [
+        "🌿",
+        "🌊"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما نوع الهضبة التي تجاور كثبان المحمية؟",
+      "answer": "هضبة جيرية.",
+      "hint": "تقطعها أودية عميقة.",
+      "sourceLabel": "اليونسكو — عروق بني معارض",
+      "sourceUrl": "https://whc.unesco.org/en/list/1699/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: هضبة جيرية.",
+      "id": "saudi-085",
+      "visualHint": [
+        "🕊️",
+        "🌊"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما موئل الكائنات التي تغوص في الرمل بالمحمية؟",
+      "answer": "الكثبان المتحركة.",
+      "hint": "توفر بيئة مناسبة للافقاريات والزواحف.",
+      "sourceLabel": "اليونسكو — عروق بني معارض",
+      "sourceUrl": "https://whc.unesco.org/en/list/1699/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الكثبان المتحركة.",
+      "id": "saudi-086",
+      "visualHint": [
+        "💧",
+        "🌊"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما النباتات النادرة التي تحميها أودية الهضبة؟",
+      "answer": "نباتات أثرية باقية.",
+      "hint": "توجد في أودية محفورة ضمن الهضبة.",
+      "sourceLabel": "اليونسكو — عروق بني معارض",
+      "sourceUrl": "https://whc.unesco.org/en/list/1699/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: نباتات أثرية باقية.",
+      "id": "saudi-087",
+      "visualHint": [
+        "🦅",
+        "🛡️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "إلى أي طول قد تمتد بعض الكثبان الطولية بالمحمية؟",
+      "answer": "نحو 200 كيلومتر.",
+      "hint": "كثبان طويلة الامتداد.",
+      "sourceLabel": "اليونسكو — عروق بني معارض",
+      "sourceUrl": "https://whc.unesco.org/en/list/1699/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: نحو 200 كيلومتر.",
+      "id": "saudi-088",
+      "visualHint": [
+        "🪸",
+        "🌿"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما أبرز فائدة بيئية للمحمية للحيوانات الصحراوية؟",
+      "answer": "توفير موائل طبيعية واسعة.",
+      "hint": "تدعم أنواعًا أعيد توطينها.",
+      "sourceLabel": "اليونسكو — عروق بني معارض",
+      "sourceUrl": "https://whc.unesco.org/en/list/1699/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: توفير موائل طبيعية واسعة.",
+      "id": "saudi-089",
+      "visualHint": [
+        "🪨",
+        "⚱️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما نوع الكثبان الذي يميز المشهد الصحراوي في عروق بني معارض؟",
+      "answer": "كثبان طولية متوازية.",
+      "hint": "تمتد لمسافات طويلة في بحر الرمال.",
+      "sourceLabel": "اليونسكو — عروق بني معارض",
+      "sourceUrl": "https://whc.unesco.org/en/list/1699/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: كثبان طولية متوازية.",
+      "id": "saudi-090",
+      "visualHint": [
+        "💧",
+        "🌴"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "في أي بحر تقع جزر فرسان؟",
+      "answer": "البحر الأحمر.",
+      "hint": "تقع قبالة الساحل الجنوبي الغربي.",
+      "sourceLabel": "وكالة الأنباء السعودية — محمية جزر فرسان",
+      "sourceUrl": "https://www.spa.gov.sa/en/N2456392",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: البحر الأحمر.",
+      "id": "saudi-091",
+      "visualHint": [
+        "🌊",
+        "🏝️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما النظام البيئي البحري المعروف في محمية فرسان؟",
+      "answer": "الشعاب المرجانية.",
+      "hint": "تعيش في المياه الساحلية الدافئة.",
+      "sourceLabel": "وكالة الأنباء السعودية — محمية جزر فرسان",
+      "sourceUrl": "https://www.spa.gov.sa/en/N2456392",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الشعاب المرجانية.",
+      "id": "saudi-092",
+      "visualHint": [
+        "🪸",
+        "🐠"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما الأشجار الساحلية المتحملة للملوحة التي توجد في فرسان؟",
+      "answer": "المانغروف.",
+      "hint": "تنمو في مناطق المد ومصبات المياه.",
+      "sourceLabel": "وكالة الأنباء السعودية — محمية جزر فرسان",
+      "sourceUrl": "https://www.spa.gov.sa/en/N2456392",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: المانغروف.",
+      "id": "saudi-093",
+      "visualHint": [
+        "🌿",
+        "🌊"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "أي طيور تعد فرسان محطة مهمة لهجرتها؟",
+      "answer": "الطيور المائية المهاجرة.",
+      "hint": "تتوقف في رحلاتها العابرة للقارات.",
+      "sourceLabel": "وكالة الأنباء السعودية — محمية جزر فرسان",
+      "sourceUrl": "https://www.spa.gov.sa/en/N2456392",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الطيور المائية المهاجرة.",
+      "id": "saudi-094",
+      "visualHint": [
+        "🕊️",
+        "🌍"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما نوع البيئات الانتقالية التي توجد في فرسان؟",
+      "answer": "مصبات الأودية.",
+      "hint": "تلتقي فيها المياه العذبة والبحرية.",
+      "sourceLabel": "وكالة الأنباء السعودية — محمية جزر فرسان",
+      "sourceUrl": "https://www.spa.gov.sa/en/N2456392",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: مصبات الأودية.",
+      "id": "saudi-095",
+      "visualHint": [
+        "💧",
+        "🌊"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما اسم الاتفاقية الدولية التي أدرجت محمية فرسان للأراضي الرطبة؟",
+      "answer": "اتفاقية رامسار.",
+      "hint": "تعنى بحماية الأراضي الرطبة.",
+      "sourceLabel": "وكالة الأنباء السعودية — محمية جزر فرسان",
+      "sourceUrl": "https://www.spa.gov.sa/en/N2456392",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: اتفاقية رامسار.",
+      "id": "saudi-096",
+      "visualHint": [
+        "🪷",
+        "🛡️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما حالة بعض الأنواع التي توفر لها فرسان موئلًا؟",
+      "answer": "نادرة ومهددة بالانقراض.",
+      "hint": "تدعم المحمية حماية التنوع الحيوي.",
+      "sourceLabel": "وكالة الأنباء السعودية — محمية جزر فرسان",
+      "sourceUrl": "https://www.spa.gov.sa/en/N2456392",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: نادرة ومهددة بالانقراض.",
+      "id": "saudi-097",
+      "visualHint": [
+        "🦅",
+        "🌱"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما الأنظمة البيئية الثلاثة التي تجمعها فرسان؟",
+      "answer": "الشعاب المرجانية والمانغروف ومصبات الأودية.",
+      "hint": "تضم بيئات بحرية وساحلية متعددة.",
+      "sourceLabel": "وكالة الأنباء السعودية — محمية جزر فرسان",
+      "sourceUrl": "https://www.spa.gov.sa/en/N2456392",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الشعاب المرجانية والمانغروف ومصبات الأودية.",
+      "id": "saudi-098",
+      "visualHint": [
+        "🪸",
+        "🌿"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما نوع المعالم التي نحت الأنباط واجهاتها مباشرة في الصخر؟",
+      "answer": "المقابر والنصب الجنائزية.",
+      "hint": "واجهاتها المزخرفة من أبرز ما يميز الموقع.",
+      "sourceLabel": "اليونسكو — الحِجر الأثري",
+      "sourceUrl": "https://whc.unesco.org/en/list/1293/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: المقابر والنصب الجنائزية.",
+      "id": "saudi-099",
+      "visualHint": [
+        "🪨",
+        "⚱️"
+      ]
+    },
+    {
+      "categoryId": "saudi",
+      "difficulty": "challenge",
+      "question": "ما المنشآت التي تروي تاريخ إدارة الماء في الأحساء إلى جانب القنوات؟",
+      "answer": "الآبار والينابيع.",
+      "hint": "تتصل بطرق الري التقليدية في الواحة.",
+      "sourceLabel": "اليونسكو — واحة الأحساء",
+      "sourceUrl": "https://whc.unesco.org/en/list/1563/",
+      "sourceNote": "يسند المصدر حقيقة أن الإجابة عن السؤال هي: الآبار والينابيع.",
+      "id": "saudi-100",
+      "visualHint": [
+        "💧",
+        "🕳️"
+      ]
+    }
+  ]
+}

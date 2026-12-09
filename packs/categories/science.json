@@ -1,0 +1,1506 @@
+{
+  "id": "science",
+  "title": "العلوم",
+  "questions": [
+    {
+      "id": "science-001",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "في أي جزء دقيق من الرئة يحدث انتقال الأكسجين من الهواء إلى الدم؟",
+      "answer": "الحويصلات الهوائية.",
+      "hint": "أكياس هوائية صغيرة تتصل بنهايات القصيبات.",
+      "sourceLabel": "المعهد الوطني للقلب والرئة والدم (NHLBI)",
+      "sourceUrl": "https://www.nhlbi.nih.gov/health/lungs/respiratory-system",
+      "sourceNote": "الحويصلات الهوائية موضع تبادل الغازات وانتقال الأكسجين من الهواء إلى الدم.",
+      "visualHint": [
+        "🫁",
+        "🩸"
+      ]
+    },
+    {
+      "id": "science-002",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما عدد البروتونات في نواة ذرة متعادلة عددها الذري 17؟",
+      "answer": "17 بروتونًا.",
+      "hint": "العدد الذري يحدد العنصر، لا مجموع البروتونات والنيوترونات.",
+      "sourceLabel": "Chemistry LibreTexts — العناصر والعدد الذري",
+      "sourceUrl": "https://chem.libretexts.org/Courses/Saint_Marys_College_Notre_Dame_IN/CHEM_118_(Under_Construction)/CHEM_118_Textbook/02%3A_Atoms_and_Radioactivity/2.2_Elements_and_Atomic_Number",
+      "sourceNote": "العدد الذري هو عدد البروتونات في الذرة.",
+      "visualHint": [
+        "⚛️",
+        "🔢"
+      ]
+    },
+    {
+      "id": "science-003",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما العضوان اللذان يرشحان الدم ويزيلان الفضلات منه لتكوين البول؟",
+      "answer": "الكليتان.",
+      "hint": "عضوان بحجم قبضة اليد يقعان على جانبي العمود الفقري.",
+      "sourceLabel": "MedlinePlus — المكتبة الوطنية الأمريكية للطب",
+      "sourceUrl": "https://medlineplus.gov/kidneytests.html",
+      "sourceNote": "الكليتان ترشحان الدم وتزيلان الفضلات وتنتجان البول.",
+      "visualHint": [
+        "🧪",
+        "🩸"
+      ]
+    },
+    {
+      "id": "science-004",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "كم تبلغ سرعة الضوء في الفراغ بالمتر لكل ثانية؟",
+      "answer": "299,792,458 مترًا في الثانية.",
+      "hint": "تُرمز إليها غالبًا بالحرف اللاتيني c.",
+      "sourceLabel": "ناسا — وحدات القياس",
+      "sourceUrl": "https://science.nasa.gov/learn/basics-of-space-flight/units/",
+      "sourceNote": "يسرد مرجع ناسا قيمة سرعة الضوء في الفراغ: 299,792,458 مترًا في الثانية.",
+      "visualHint": [
+        "✨",
+        "🌌"
+      ]
+    },
+    {
+      "id": "science-005",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما الغاز الذي ينقله الدم من الرئتين إلى خلايا الجسم ليستعمله الجسم؟",
+      "answer": "الأكسجين.",
+      "hint": "يدخل هذا الغاز إلى الدم في الحويصلات الهوائية.",
+      "sourceLabel": "المعهد الوطني للقلب والرئة والدم (NHLBI)",
+      "sourceUrl": "https://www.nhlbi.nih.gov/health/lungs/respiratory-system",
+      "sourceNote": "تبادل الغازات في الحويصلات ينقل الأكسجين إلى الدم.",
+      "visualHint": [
+        "🫁",
+        "🔴"
+      ]
+    },
+    {
+      "id": "science-006",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما درجة غليان الماء العادية تقريبًا بوحدة كلفن؟",
+      "answer": "نحو 373.15 كلفن.",
+      "hint": "تعادل تقريبًا مئة درجة على مقياس سلسيوس.",
+      "sourceLabel": "NIST Chemistry WebBook — بيانات الماء",
+      "sourceUrl": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Type=TBOIL",
+      "sourceNote": "تعرض بيانات NIST نقطة غليان الماء قرب 373.15 كلفن عند الضغط القياسي.",
+      "visualHint": [
+        "🌡️",
+        "💧"
+      ]
+    },
+    {
+      "id": "science-007",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "كم كوكبًا في النظام الشمسي؟",
+      "answer": "ثمانية.",
+      "hint": "أقل من تسعة منذ إعادة تصنيف بلوتو.",
+      "sourceLabel": "ناسا — حقائق الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "للنظام الشمسي ثمانية كواكب.",
+      "visualHint": [
+        "🪐",
+        "☀️"
+      ]
+    },
+    {
+      "id": "science-008",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما أقرب كوكب إلى الشمس؟",
+      "answer": "عطارد.",
+      "hint": "أصغر الكواكب أيضًا.",
+      "sourceLabel": "ناسا — حقائق الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "عطارد أقرب الكواكب إلى الشمس.",
+      "visualHint": [
+        "☀️",
+        "🪨"
+      ]
+    },
+    {
+      "id": "science-009",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما الكوكب المعروف بالأحمر؟",
+      "answer": "المريخ.",
+      "hint": "سطحه غني بأكاسيد الحديد.",
+      "sourceLabel": "ناسا — حقائق الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "المريخ رابع الكواكب من الشمس.",
+      "visualHint": [
+        "🔴",
+        "🪐"
+      ]
+    },
+    {
+      "id": "science-010",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما أكبر كواكب النظام الشمسي؟",
+      "answer": "المشتري.",
+      "hint": "عملاق غازي.",
+      "sourceLabel": "ناسا — حقائق الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "المشتري هو الأكبر.",
+      "visualHint": [
+        "🪐",
+        "🌪️"
+      ]
+    },
+    {
+      "id": "science-011",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "على أي كوكب نعيش؟",
+      "answer": "الأرض.",
+      "hint": "ثالث كوكب من الشمس.",
+      "sourceLabel": "ناسا — حقائق الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "الأرض كوكبنا وثالث الكواكب.",
+      "visualHint": [
+        "🌍",
+        "🌊"
+      ]
+    },
+    {
+      "id": "science-012",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "أي كوكب يشتهر بحلقاته؟",
+      "answer": "زحل.",
+      "hint": "سادس كوكب من الشمس.",
+      "sourceLabel": "ناسا — حقائق الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "زحل ثاني أكبر الكواكب وله حلقات.",
+      "visualHint": [
+        "🪐",
+        "⭕"
+      ]
+    },
+    {
+      "id": "science-013",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما أبعد كواكب المجموعة الشمسية الثمانية؟",
+      "answer": "نبتون.",
+      "hint": "كوكب أزرق.",
+      "sourceLabel": "ناسا — حقائق الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "نبتون هو الكوكب الثامن والأبعد.",
+      "visualHint": [
+        "🔵",
+        "🌌"
+      ]
+    },
+    {
+      "id": "science-014",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما ثاني كوكب من الشمس؟",
+      "answer": "الزهرة.",
+      "hint": "اسمه اسم إلهة رومانية.",
+      "sourceLabel": "ناسا — حقائق الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "الزهرة ثاني الكواكب من الشمس.",
+      "visualHint": [
+        "☀️",
+        "💫"
+      ]
+    },
+    {
+      "id": "science-015",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما النجم في مركز نظامنا الكوكبي؟",
+      "answer": "الشمس.",
+      "hint": "مصدر الضوء والحرارة الرئيس.",
+      "sourceLabel": "ناسا — حقائق عن الشمس",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceNote": "الشمس النجم الوحيد في نظامنا ومركزه.",
+      "visualHint": [
+        "☀️",
+        "🌞"
+      ]
+    },
+    {
+      "id": "science-016",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما الغازان الرئيسيان في الشمس؟",
+      "answer": "الهيدروجين والهيليوم.",
+      "hint": "الأول يندمج ليكوّن الثاني.",
+      "sourceLabel": "ناسا — حقائق عن الشمس",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceNote": "الشمس كرة من الهيدروجين والهيليوم.",
+      "visualHint": [
+        "☀️",
+        "⚗️"
+      ]
+    },
+    {
+      "id": "science-017",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما الطبقة المرئية من الشمس؟",
+      "answer": "الغلاف الضوئي.",
+      "hint": "تبدو كأنها سطح الشمس.",
+      "sourceLabel": "ناسا — حقائق عن الشمس",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceNote": "الطبقة التي نراها تسمى photosphere.",
+      "visualHint": [
+        "☀️",
+        "🔭"
+      ]
+    },
+    {
+      "id": "science-018",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما العملية التي تولد طاقة الشمس؟",
+      "answer": "اندماج الهيدروجين لتكوين الهيليوم.",
+      "hint": "تحدث في قلبها.",
+      "sourceLabel": "ناسا — حقائق عن الشمس",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceNote": "اندماج الهيدروجين في القلب يمد الشمس بالطاقة.",
+      "visualHint": [
+        "☀️",
+        "⚛️"
+      ]
+    },
+    {
+      "id": "science-019",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "هل للشمس سطح صلب؟",
+      "answer": "لا؛ إنها كرة من البلازما.",
+      "hint": "مادة شديدة السخونة ومتأينة.",
+      "sourceLabel": "ناسا — حقائق عن الشمس",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceNote": "الشمس لا تملك سطحًا صلبًا.",
+      "visualHint": [
+        "🔥",
+        "⚡"
+      ]
+    },
+    {
+      "id": "science-020",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما العملية التي تصنع بها النباتات السكر باستعمال ضوء الشمس؟",
+      "answer": "البناء الضوئي.",
+      "hint": "تحتاج ماء وثاني أكسيد الكربون.",
+      "sourceLabel": "National Geographic Society — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "تستعمل النباتات الضوء والماء وثاني أكسيد الكربون لصنع السكر.",
+      "visualHint": [
+        "🌿",
+        "☀️"
+      ]
+    },
+    {
+      "id": "science-021",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما الغاز الذي تطلقه النباتات في البناء الضوئي؟",
+      "answer": "الأكسجين.",
+      "hint": "ضروري لتنفس كثير من الكائنات.",
+      "sourceLabel": "National Geographic Society — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "ينتج البناء الضوئي الأكسجين.",
+      "visualHint": [
+        "🌱",
+        "💨"
+      ]
+    },
+    {
+      "id": "science-022",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما الصبغة الخضراء التي تمتص الضوء؟",
+      "answer": "الكلوروفيل.",
+      "hint": "تعطي الأوراق لونها المعتاد.",
+      "sourceLabel": "National Geographic Society — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "الكلوروفيل يمتص الضوء ويمنح النبات لونه الأخضر.",
+      "visualHint": [
+        "🍃",
+        "🌞"
+      ]
+    },
+    {
+      "id": "science-023",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "في أي عضيّة نباتية يجري البناء الضوئي؟",
+      "answer": "البلاستيدة الخضراء.",
+      "hint": "تحتوي على الكلوروفيل.",
+      "sourceLabel": "National Geographic Society — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "البلاستيدات الخضراء تقوم بالبناء الضوئي.",
+      "visualHint": [
+        "🌿",
+        "🔬"
+      ]
+    },
+    {
+      "id": "science-024",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما السكر الذي ينتج في البناء الضوئي؟",
+      "answer": "الغلوكوز.",
+      "hint": "تخزن فيه الطاقة الكيميائية.",
+      "sourceLabel": "National Geographic Society — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "النبات يخزن الطاقة في جزيئات الغلوكوز.",
+      "visualHint": [
+        "🍬",
+        "🌱"
+      ]
+    },
+    {
+      "id": "science-025",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما الغاز الذي تمتصه النباتات من الهواء للبناء الضوئي؟",
+      "answer": "ثاني أكسيد الكربون.",
+      "hint": "جزيئه يحوي ذرة كربون وذرتي أكسجين.",
+      "sourceLabel": "National Geographic Society — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "تمتص النباتات CO2 من الهواء.",
+      "visualHint": [
+        "🌬️",
+        "🌿"
+      ]
+    },
+    {
+      "id": "science-026",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما تحول الماء السائل إلى بخار؟",
+      "answer": "التبخر.",
+      "hint": "تسخنه الشمس من السطح.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "طاقة الشمس تسبب تبخر الماء.",
+      "visualHint": [
+        "☀️",
+        "💧"
+      ]
+    },
+    {
+      "id": "science-027",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما تحول بخار الماء إلى قطرات في الجو؟",
+      "answer": "التكاثف.",
+      "hint": "يسهم في تكوين السحب.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "تتكون السحب بتكاثف الماء في الجو.",
+      "visualHint": [
+        "☁️",
+        "💧"
+      ]
+    },
+    {
+      "id": "science-028",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما الاسم العام للماء الهابط من السحب؟",
+      "answer": "الهطول.",
+      "hint": "يشمل المطر والثلج.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الماء العائد من الجو إلى الأرض يسمى هطولًا.",
+      "visualHint": [
+        "🌧️",
+        "☁️"
+      ]
+    },
+    {
+      "id": "science-029",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما القوة التي تسحب الماء إلى أسفل؟",
+      "answer": "الجاذبية.",
+      "hint": "تسبب سقوط المطر والجريان نزولًا.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الجاذبية تحرك الماء إلى الأسفل.",
+      "visualHint": [
+        "🍎",
+        "⬇️"
+      ]
+    },
+    {
+      "id": "science-030",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما الماء المخزن تحت سطح الأرض؟",
+      "answer": "المياه الجوفية.",
+      "hint": "توجد في مسام وشقوق الصخور.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "تخزن المياه الجوفية في الصخور.",
+      "visualHint": [
+        "🪨",
+        "💧"
+      ]
+    },
+    {
+      "id": "science-031",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما مصدر الطاقة الذي يساعد على تحريك دورة الماء؟",
+      "answer": "الشمس.",
+      "hint": "تسخن الماء وتسبب تبخره.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "طاقة الشمس والجاذبية تحركان دورة الماء.",
+      "visualHint": [
+        "☀️",
+        "🌡️"
+      ]
+    },
+    {
+      "id": "science-032",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "كم قلبًا للأخطبوط؟",
+      "answer": "ثلاثة.",
+      "hint": "اثنان منها مرتبطان بالخياشيم.",
+      "sourceLabel": "سميثسونيان — رأسيات الأرجل",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+      "sourceNote": "للأخطبوط ثلاثة قلوب.",
+      "visualHint": [
+        "🐙",
+        "❤️"
+      ]
+    },
+    {
+      "id": "science-033",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما العضوان اللذان يرشحان الدم لتكوين البول؟",
+      "answer": "الكليتان.",
+      "hint": "يقعان على جانبي العمود الفقري.",
+      "sourceLabel": "MedlinePlus — الكلى",
+      "sourceUrl": "https://medlineplus.gov/kidneytests.html",
+      "sourceNote": "الكليتان ترشحان الدم وتزيلان الفضلات.",
+      "visualHint": [
+        "🧪",
+        "🩸"
+      ]
+    },
+    {
+      "id": "science-034",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "أين يحدث تبادل الغازات في الرئتين؟",
+      "answer": "الحويصلات الهوائية.",
+      "hint": "أكياس دقيقة بنهايات القصيبات.",
+      "sourceLabel": "NHLBI — الجهاز التنفسي",
+      "sourceUrl": "https://www.nhlbi.nih.gov/health/lungs/respiratory-system",
+      "sourceNote": "الحويصلات موضع تبادل الغازات.",
+      "visualHint": [
+        "🫁",
+        "🔬"
+      ]
+    },
+    {
+      "id": "science-035",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما العضو الذي يضخ الدم؟",
+      "answer": "القلب.",
+      "hint": "عضلة تعمل باستمرار.",
+      "sourceLabel": "MedlinePlus — القلب",
+      "sourceUrl": "https://medlineplus.gov/heartdiseases.html",
+      "sourceNote": "القلب يضخ الدم في الجسم.",
+      "visualHint": [
+        "❤️",
+        "🩸"
+      ]
+    },
+    {
+      "id": "science-036",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما وحدة القوة في النظام الدولي؟",
+      "answer": "النيوتن.",
+      "hint": "سميت على اسم إسحاق.",
+      "sourceLabel": "BIPM — وحدات القياس",
+      "sourceUrl": "https://www.bipm.org/en/measurement-units",
+      "sourceNote": "النيوتن وحدة القوة.",
+      "visualHint": [
+        "💪",
+        "📏"
+      ]
+    },
+    {
+      "id": "science-037",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما الرمز الكيميائي للأكسجين؟",
+      "answer": "O.",
+      "hint": "حرف لاتيني واحد.",
+      "sourceLabel": "IUPAC — الجدول الدوري",
+      "sourceUrl": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "sourceNote": "رمز الأكسجين O.",
+      "visualHint": [
+        "🧪",
+        "🔤"
+      ]
+    },
+    {
+      "id": "science-038",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما الذي يحدد هوية العنصر؟",
+      "answer": "عدد البروتونات.",
+      "hint": "يسمى العدد الذري.",
+      "sourceLabel": "Chemistry LibreTexts — العدد الذري",
+      "sourceUrl": "https://chem.libretexts.org/Courses/Saint_Marys_College_Notre_Dame_IN/CHEM_118_(Under_Construction)/CHEM_118_Textbook/02%3A_Atoms_and_Radioactivity/2.2_Elements_and_Atomic_Number",
+      "sourceNote": "العدد الذري هو عدد البروتونات.",
+      "visualHint": [
+        "⚛️",
+        "🔢"
+      ]
+    },
+    {
+      "id": "science-039",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "أين توجد البروتونات والنيوترونات؟",
+      "answer": "في النواة.",
+      "hint": "مركز الذرة.",
+      "sourceLabel": "Chemistry LibreTexts — العدد الذري",
+      "sourceUrl": "https://chem.libretexts.org/Courses/Saint_Marys_College_Notre_Dame_IN/CHEM_118_(Under_Construction)/CHEM_118_Textbook/02%3A_Atoms_and_Radioactivity/2.2_Elements_and_Atomic_Number",
+      "sourceNote": "البروتونات والنيوترونات في النواة.",
+      "visualHint": [
+        "⚛️",
+        "🎯"
+      ]
+    },
+    {
+      "id": "science-040",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما شحنة الإلكترون؟",
+      "answer": "سالبة.",
+      "hint": "عكس شحنة البروتون.",
+      "sourceLabel": "Chemistry LibreTexts — العدد الذري",
+      "sourceUrl": "https://chem.libretexts.org/Courses/Saint_Marys_College_Notre_Dame_IN/CHEM_118_(Under_Construction)/CHEM_118_Textbook/02%3A_Atoms_and_Radioactivity/2.2_Elements_and_Atomic_Number",
+      "sourceNote": "الإلكترون سالب الشحنة.",
+      "visualHint": [
+        "⚛️",
+        "➖"
+      ]
+    },
+    {
+      "id": "science-041",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ماذا يسمى ذرتا العنصر نفسه باختلاف عدد النيوترونات؟",
+      "answer": "نظيران.",
+      "hint": "لهما العدد نفسه من البروتونات.",
+      "sourceLabel": "Chemistry LibreTexts — العدد الذري",
+      "sourceUrl": "https://chem.libretexts.org/Courses/Saint_Marys_College_Notre_Dame_IN/CHEM_118_(Under_Construction)/CHEM_118_Textbook/02%3A_Atoms_and_Radioactivity/2.2_Elements_and_Atomic_Number",
+      "sourceNote": "النظائر تختلف في عدد النيوترونات.",
+      "visualHint": [
+        "⚛️",
+        "🔬"
+      ]
+    },
+    {
+      "id": "science-042",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما مجموع البروتونات والنيوترونات؟",
+      "answer": "العدد الكتلي.",
+      "hint": "لا يشمل الإلكترونات.",
+      "sourceLabel": "Chemistry LibreTexts — العدد الذري",
+      "sourceUrl": "https://chem.libretexts.org/Courses/Saint_Marys_College_Notre_Dame_IN/CHEM_118_(Under_Construction)/CHEM_118_Textbook/02%3A_Atoms_and_Radioactivity/2.2_Elements_and_Atomic_Number",
+      "sourceNote": "العدد الكتلي مجموع البروتونات والنيوترونات.",
+      "visualHint": [
+        "⚛️",
+        "⚖️"
+      ]
+    },
+    {
+      "id": "science-043",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "كم إلكترونًا في ذرة متعادلة عددها الذري 8؟",
+      "answer": "ثمانية.",
+      "hint": "في المتعادلة يتساوى عدد الإلكترونات والبروتونات.",
+      "sourceLabel": "Chemistry LibreTexts — العدد الذري",
+      "sourceUrl": "https://chem.libretexts.org/Courses/Saint_Marys_College_Notre_Dame_IN/CHEM_118_(Under_Construction)/CHEM_118_Textbook/02%3A_Atoms_and_Radioactivity/2.2_Elements_and_Atomic_Number",
+      "sourceNote": "الذرة المتعادلة لها إلكترونات بعدد بروتوناتها.",
+      "visualHint": [
+        "⚛️",
+        "🔋"
+      ]
+    },
+    {
+      "id": "science-044",
+      "categoryId": "science",
+      "difficulty": "easy",
+      "question": "ما اسم المجرة التي يقع فيها نظامنا الشمسي؟",
+      "answer": "درب التبانة.",
+      "hint": "مجرة حلزونية قضيبية.",
+      "sourceLabel": "ناسا — حقائق النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceNote": "يقع النظام الشمسي في درب التبانة.",
+      "visualHint": [
+        "🌌",
+        "✨"
+      ]
+    },
+    {
+      "id": "science-045",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما الكواكب الأربعة الداخلية؟",
+      "answer": "عطارد والزهرة والأرض والمريخ.",
+      "hint": "كلها ذات أسطح صلبة.",
+      "sourceLabel": "ناسا — حقائق النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceNote": "أول أربعة كواكب صخرية أرضية.",
+      "visualHint": [
+        "🪨",
+        "🪐"
+      ]
+    },
+    {
+      "id": "science-046",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "أي كوكبين لا يملكان أقمارًا؟",
+      "answer": "عطارد والزهرة.",
+      "hint": "هما الأقرب إلى الشمس.",
+      "sourceLabel": "ناسا — حقائق النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceNote": "هما الكوكبان الوحيدان بلا أقمار.",
+      "visualHint": [
+        "☀️",
+        "🌑"
+      ]
+    },
+    {
+      "id": "science-047",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما الحزام الجليدي وراء نبتون؟",
+      "answer": "حزام كايبر.",
+      "hint": "بلوتو من أجرامه المعروفة.",
+      "sourceLabel": "ناسا — حقائق النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceNote": "حزام كايبر يقع وراء مدار نبتون.",
+      "visualHint": [
+        "🧊",
+        "🪐"
+      ]
+    },
+    {
+      "id": "science-048",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما اسم وحدة متوسط المسافة بين الأرض والشمس؟",
+      "answer": "الوحدة الفلكية.",
+      "hint": "اختصارها AU.",
+      "sourceLabel": "ناسا — حقائق النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceNote": "الوحدة الفلكية هي مسافة الأرض عن الشمس.",
+      "visualHint": [
+        "🌍",
+        "☀️"
+      ]
+    },
+    {
+      "id": "science-049",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما نوع مجرة درب التبانة؟",
+      "answer": "حلزونية قضيبية.",
+      "hint": "لها أذرع وقضيب مركزي.",
+      "sourceLabel": "ناسا — حقائق النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceNote": "ناسا تصفها بالمجرة الحلزونية القضيبية.",
+      "visualHint": [
+        "🌌",
+        "🌀"
+      ]
+    },
+    {
+      "id": "science-050",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما اسم خروج المياه الجوفية طبيعيًا إلى السطح؟",
+      "answer": "التصريف، مثل الينابيع.",
+      "hint": "قد تعود المياه عبر نبع.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "المياه الجوفية قد تخرج إلى السطح عبر الينابيع.",
+      "visualHint": [
+        "💧",
+        "⛲"
+      ]
+    },
+    {
+      "id": "science-051",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "كيف تدخل مياه المطر إلى باطن الأرض؟",
+      "answer": "بالتسرب.",
+      "hint": "تغذي المياه الجوفية.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "التسرب ينقل الماء إلى الأرض.",
+      "visualHint": [
+        "🌧️",
+        "🪨"
+      ]
+    },
+    {
+      "id": "science-052",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما الحالة الفيزيائية لبخار الماء؟",
+      "answer": "غازية.",
+      "hint": "إحدى حالات الماء الثلاث.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الماء يوجد صلبًا وسائلاً وغازًا.",
+      "visualHint": [
+        "💨",
+        "💧"
+      ]
+    },
+    {
+      "id": "science-053",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما اسم الماء الجاري فوق الأرض؟",
+      "answer": "الجريان السطحي.",
+      "hint": "ينتقل إلى المجاري المائية.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الجريان السطحي يحرك الماء فوق سطح الأرض.",
+      "visualHint": [
+        "🏞️",
+        "🌊"
+      ]
+    },
+    {
+      "id": "science-054",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما نوع الماء في البحيرات والأنهار غير المالحة؟",
+      "answer": "ماء عذب.",
+      "hint": "قليل الملوحة مقارنة بالبحر.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الأنهار والبحيرات تخزن مياهًا عذبة.",
+      "visualHint": [
+        "🏞️",
+        "💧"
+      ]
+    },
+    {
+      "id": "science-055",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما اللون الذي يعكسه الكلوروفيل؟",
+      "answer": "الأخضر.",
+      "hint": "يمتص الأحمر والأزرق غالبًا.",
+      "sourceLabel": "National Geographic Society — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "الكلوروفيل يعكس الضوء الأخضر.",
+      "visualHint": [
+        "🍃",
+        "🎨"
+      ]
+    },
+    {
+      "id": "science-056",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "أين تحدث تفاعلات الضوء في البلاستيدة؟",
+      "answer": "أغشية الثايلاكويد.",
+      "hint": "أغشية تحوي الكلوروفيل.",
+      "sourceLabel": "National Geographic Society — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "تفاعلات الضوء تتم في أغشية الثايلاكويد.",
+      "visualHint": [
+        "🍃",
+        "🔬"
+      ]
+    },
+    {
+      "id": "science-057",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما اسم الدورة التي تستخدم ATP وNADPH لصنع الكربوهيدرات؟",
+      "answer": "دورة كالفن.",
+      "hint": "مرحلة البناء غير المعتمدة مباشرة على الضوء.",
+      "sourceLabel": "National Geographic Society — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "تستخدم دورة كالفن ATP وNADPH لبناء الكربوهيدرات.",
+      "visualHint": [
+        "🔄",
+        "🌿"
+      ]
+    },
+    {
+      "id": "science-058",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "أي كائنات غير النباتات تقوم بالبناء الضوئي؟",
+      "answer": "الطحالب وبعض البكتيريا.",
+      "hint": "تلتقط طاقة الضوء أيضًا.",
+      "sourceLabel": "National Geographic Society — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "الطحالب وأنواع من البكتيريا تقوم بالبناء الضوئي.",
+      "visualHint": [
+        "🌊",
+        "🦠"
+      ]
+    },
+    {
+      "id": "science-059",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما مصدر الكربون في السكر النباتي؟",
+      "answer": "ثاني أكسيد الكربون.",
+      "hint": "يؤخذ من الهواء.",
+      "sourceLabel": "National Geographic Society — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "الكربون في السكر يأتي من CO2 الممتص.",
+      "visualHint": [
+        "🌬️",
+        "🌿"
+      ]
+    },
+    {
+      "id": "science-060",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما القوة التي تسبب المد والجزر؟",
+      "answer": "جاذبية القمر والشمس.",
+      "hint": "القمر أقرب ويؤثر في مياه الأرض.",
+      "sourceLabel": "NOAA — المد والجزر",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/tides.html",
+      "sourceNote": "المدود استجابة لجذب القمر والشمس.",
+      "visualHint": [
+        "🌙",
+        "🌊"
+      ]
+    },
+    {
+      "id": "science-061",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما اسم الفرق بين ارتفاع المد والجزر؟",
+      "answer": "المدى المدّي.",
+      "hint": "فرق ارتفاع الماء بين الحالتين.",
+      "sourceLabel": "NOAA — المد والجزر",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/tides.html",
+      "sourceNote": "الفرق بين المد العالي والمنخفض هو المدى المدّي.",
+      "visualHint": [
+        "🌊",
+        "📏"
+      ]
+    },
+    {
+      "id": "science-062",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "متى يحدث المد العالي؟",
+      "answer": "عند وصول قمة موجة المد إلى الموقع.",
+      "hint": "هو أعلى نقطة للموجة.",
+      "sourceLabel": "NOAA — المد والجزر",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/tides.html",
+      "sourceNote": "قمة موجة المد تعطي المد العالي.",
+      "visualHint": [
+        "🌊",
+        "⬆️"
+      ]
+    },
+    {
+      "id": "science-063",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما وحدة قياس التردد؟",
+      "answer": "الهرتز.",
+      "hint": "دورة واحدة في الثانية.",
+      "sourceLabel": "BIPM — وحدات القياس",
+      "sourceUrl": "https://www.bipm.org/en/measurement-units",
+      "sourceNote": "الهرتز وحدة التردد.",
+      "visualHint": [
+        "〰️",
+        "⏱️"
+      ]
+    },
+    {
+      "id": "science-064",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما وحدة قياس الطاقة؟",
+      "answer": "الجول.",
+      "hint": "سميت تكريمًا لعالم.",
+      "sourceLabel": "BIPM — وحدات القياس",
+      "sourceUrl": "https://www.bipm.org/en/measurement-units",
+      "sourceNote": "الجول وحدة الطاقة.",
+      "visualHint": [
+        "⚡",
+        "🔋"
+      ]
+    },
+    {
+      "id": "science-065",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما وحدة درجة الحرارة في النظام الدولي؟",
+      "answer": "الكلفن.",
+      "hint": "رمزها K.",
+      "sourceLabel": "BIPM — وحدات القياس",
+      "sourceUrl": "https://www.bipm.org/en/measurement-units",
+      "sourceNote": "الكلفن وحدة الحرارة الديناميكية.",
+      "visualHint": [
+        "🌡️",
+        "📏"
+      ]
+    },
+    {
+      "id": "science-066",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "هل ينتقل الصوت في الفراغ؟",
+      "answer": "لا.",
+      "hint": "يحتاج وسطًا ماديًا.",
+      "sourceLabel": "NASA — موجات الصوت والفراغ",
+      "sourceUrl": "https://science.nasa.gov/ems/02_anatomy/",
+      "sourceNote": "توضح NASA أن موجات الصوت ميكانيكية تحتاج إلى وسط مادي، لذلك لا تنتقل في فراغ الفضاء.",
+      "visualHint": [
+        "🔊",
+        "🌌"
+      ]
+    },
+    {
+      "id": "science-067",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "هل ينتقل الضوء في الفراغ؟",
+      "answer": "نعم.",
+      "hint": "يصل ضوء الشمس عبر الفضاء.",
+      "sourceLabel": "NASA — الطيف الكهرومغناطيسي",
+      "sourceUrl": "https://science.nasa.gov/ems/",
+      "sourceNote": "الموجات الكهرومغناطيسية تنتقل في الفراغ.",
+      "visualHint": [
+        "✨",
+        "🌌"
+      ]
+    },
+    {
+      "id": "science-068",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما رمز الحديد الكيميائي؟",
+      "answer": "Fe.",
+      "hint": "مشتق من اسمه اللاتيني.",
+      "sourceLabel": "IUPAC — الجدول الدوري",
+      "sourceUrl": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "sourceNote": "رمز الحديد Fe.",
+      "visualHint": [
+        "🧲",
+        "⚙️"
+      ]
+    },
+    {
+      "id": "science-069",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما الغاز الأكثر وفرة في الغلاف الجوي؟",
+      "answer": "النيتروجين.",
+      "hint": "يقارب أربعة أخماس الهواء الجاف.",
+      "sourceLabel": "NOAA — الغلاف الجوي",
+      "sourceUrl": "https://www.noaa.gov/jetstream/atmosphere",
+      "sourceNote": "يذكر المصدر أن النيتروجين يشكل نحو 78% من الغلاف الجوي، وهو الغاز الأوفر.",
+      "visualHint": [
+        "🌬️",
+        "🌎"
+      ]
+    },
+    {
+      "id": "science-070",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما الطبقة الدنيا من الغلاف الجوي؟",
+      "answer": "التروبوسفير.",
+      "hint": "تحدث فيها معظم ظواهر الطقس.",
+      "sourceLabel": "NASA Space Place — التروبوسفير",
+      "sourceUrl": "https://spaceplace.nasa.gov/troposphere/",
+      "sourceNote": "يحدد المصدر التروبوسفير بوصفها أدنى طبقات الغلاف الجوي.",
+      "visualHint": [
+        "☁️",
+        "🌧️"
+      ]
+    },
+    {
+      "id": "science-071",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما الصخر المنصهر تحت سطح الأرض؟",
+      "answer": "الصهارة.",
+      "hint": "إذا خرج للسطح صار لابة.",
+      "sourceLabel": "USGS — الصخور النارية",
+      "sourceUrl": "https://www.usgs.gov/faqs/what-are-igneous-rocks",
+      "sourceNote": "الصهارة مادة منصهرة تحت السطح.",
+      "visualHint": [
+        "🌋",
+        "🪨"
+      ]
+    },
+    {
+      "id": "science-072",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما اسم الصخر المنصهر حين يخرج إلى السطح؟",
+      "answer": "اللابة.",
+      "hint": "تسيل من البركان.",
+      "sourceLabel": "USGS — الصخور النارية",
+      "sourceUrl": "https://www.usgs.gov/faqs/what-are-igneous-rocks",
+      "sourceNote": "الصهارة السطحية تسمى لابة.",
+      "visualHint": [
+        "🌋",
+        "🔥"
+      ]
+    },
+    {
+      "id": "science-073",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "كيف تتكون الصخور النارية؟",
+      "answer": "بتبريد الصهارة أو اللابة.",
+      "hint": "ترتبط بالنشاط البركاني.",
+      "sourceLabel": "USGS — الصخور النارية",
+      "sourceUrl": "https://www.usgs.gov/faqs/what-are-igneous-rocks",
+      "sourceNote": "الصخور النارية تتشكل من تبريد المادة المنصهرة.",
+      "visualHint": [
+        "🌋",
+        "🪨"
+      ]
+    },
+    {
+      "id": "science-074",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما الحالة الصلبة للماء؟",
+      "answer": "الجليد.",
+      "hint": "يتكون عندما يتجمد الماء.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الماء قد يوجد في صورة صلبة متجمدة.",
+      "visualHint": [
+        "❄️",
+        "💧"
+      ]
+    },
+    {
+      "id": "science-075",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما اسم القمر الطبيعي للأرض؟",
+      "answer": "القمر.",
+      "hint": "يدور حول كوكبنا.",
+      "sourceLabel": "NASA — القمر",
+      "sourceUrl": "https://science.nasa.gov/moon/",
+      "sourceNote": "القمر تابع الأرض الطبيعي.",
+      "visualHint": [
+        "🌍",
+        "🌙"
+      ]
+    },
+    {
+      "id": "science-076",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما القوة التي تبقي الكواكب في مداراتها حول الشمس؟",
+      "answer": "الجاذبية.",
+      "hint": "الشمس تجذب الأجسام المحيطة.",
+      "sourceLabel": "ناسا — الشمس",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceNote": "جاذبية الشمس تحفظ الأجسام في مداراتها.",
+      "visualHint": [
+        "🪐",
+        "☀️"
+      ]
+    },
+    {
+      "id": "science-077",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "أين يقع حزام الكويكبات الرئيسي؟",
+      "answer": "بين المريخ والمشتري.",
+      "hint": "بين كوكب صخري وعملاق غازي.",
+      "sourceLabel": "NASA — النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceNote": "حزام الكويكبات بين المريخ والمشتري.",
+      "visualHint": [
+        "🪨",
+        "🪐"
+      ]
+    },
+    {
+      "id": "science-078",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما وحدة شدة التيار الكهربائي؟",
+      "answer": "الأمبير.",
+      "hint": "وحدة أساسية في النظام الدولي.",
+      "sourceLabel": "BIPM — وحدات القياس",
+      "sourceUrl": "https://www.bipm.org/en/measurement-units",
+      "sourceNote": "الأمبير وحدة شدة التيار.",
+      "visualHint": [
+        "⚡",
+        "🔌"
+      ]
+    },
+    {
+      "id": "science-079",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما اسم الجهاز الذي يقيس درجة الحرارة؟",
+      "answer": "مقياس الحرارة.",
+      "hint": "يُستخدم في الطقس والطب والمختبر.",
+      "sourceLabel": "NIST — درجة الحرارة",
+      "sourceUrl": "https://www.nist.gov/si-redefinition/kelvin",
+      "sourceNote": "تقاس درجة الحرارة بأجهزة قياس الحرارة.",
+      "visualHint": [
+        "🌡️",
+        "🧪"
+      ]
+    },
+    {
+      "id": "science-080",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما اسم انقسام الخلية الذي ينتج خليتين متماثلتين؟",
+      "answer": "الانقسام المتساوي.",
+      "hint": "يحدث للنمو وتجديد الخلايا.",
+      "sourceLabel": "NHGRI — انقسام الخلية",
+      "sourceUrl": "https://www.genome.gov/genetics-glossary/Mitosis",
+      "sourceNote": "الانقسام المتساوي ينتج خليتين ابنتين.",
+      "visualHint": [
+        "🔬",
+        "🧫"
+      ]
+    },
+    {
+      "id": "science-081",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما الجزء من النبات الذي يمتص الماء غالبًا من التربة؟",
+      "answer": "الجذور.",
+      "hint": "تثبت النبات أيضًا.",
+      "sourceLabel": "USDA — أجزاء النبات",
+      "sourceUrl": "https://www.fs.usda.gov/wildflowers/",
+      "sourceNote": "الجذور تمتص الماء والأملاح من التربة.",
+      "visualHint": [
+        "🌱",
+        "🪴"
+      ]
+    },
+    {
+      "id": "science-082",
+      "categoryId": "science",
+      "difficulty": "medium",
+      "question": "ما اسم تحول السائل إلى غاز من سطحه دون بلوغه درجة الغليان؟",
+      "answer": "التبخر.",
+      "hint": "يحدث عند درجات حرارة مختلفة.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "التبخر انتقال الماء السائل إلى بخار.",
+      "visualHint": [
+        "💧",
+        "☀️"
+      ]
+    },
+    {
+      "id": "science-083",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما ترتيب الأرض من حيث البعد عن الشمس؟",
+      "answer": "الثالثة.",
+      "hint": "بعد الزهرة وقبل المريخ.",
+      "sourceLabel": "ناسا — الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "الأرض ثالث كوكب من الشمس.",
+      "visualHint": [
+        "🌍",
+        "☀️"
+      ]
+    },
+    {
+      "id": "science-084",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما الكوكب الخامس من الشمس؟",
+      "answer": "المشتري.",
+      "hint": "أكبر الكواكب.",
+      "sourceLabel": "ناسا — الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "المشتري خامس الكواكب.",
+      "visualHint": [
+        "🪐",
+        "🌌"
+      ]
+    },
+    {
+      "id": "science-085",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما الكوكب الوحيد المصنف قزمًا في حزام الكويكبات؟",
+      "answer": "سيريس.",
+      "hint": "أكبر جسم في الحزام.",
+      "sourceLabel": "ناسا — الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "سيريس أكبر جسم في حزام الكويكبات والقزم الوحيد في النظام الداخلي.",
+      "visualHint": [
+        "☄️",
+        "🪨"
+      ]
+    },
+    {
+      "id": "science-086",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما اسم الطبقة الخارجية الواسعة من جو الشمس؟",
+      "answer": "الهالة الشمسية.",
+      "hint": "تظهر بوضوح في الكسوف الكلي.",
+      "sourceLabel": "ناسا — الشمس",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceNote": "الهالة هي الغلاف الخارجي الواسع للشمس.",
+      "visualHint": [
+        "🌞",
+        "🌘"
+      ]
+    },
+    {
+      "id": "science-087",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما اسم الرياح المتدفقة من الشمس؟",
+      "answer": "الرياح الشمسية.",
+      "hint": "تيار من غاز مشحون كهربائيًا.",
+      "sourceLabel": "ناسا — حقائق النظام الشمسي",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceNote": "الرياح الشمسية تيار من جسيمات مشحونة من الشمس.",
+      "visualHint": [
+        "☀️",
+        "💨"
+      ]
+    },
+    {
+      "id": "science-088",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما اسم الغلاف الفقاعي الذي تصنعه الرياح الشمسية؟",
+      "answer": "الغلاف الشمسي.",
+      "hint": "يمتد إلى ما وراء مدارات الكواكب.",
+      "sourceLabel": "ناسا — حقائق عن الشمس",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceNote": "الرياح الشمسية تكوّن الغلاف الشمسي.",
+      "visualHint": [
+        "🪐",
+        "🫧"
+      ]
+    },
+    {
+      "id": "science-089",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما اسم النقطة الأعمق المعروفة في المحيط؟",
+      "answer": "تشالنجر ديب.",
+      "hint": "تقع بخندق ماريانا.",
+      "sourceLabel": "NOAA — أعماق المحيط",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+      "sourceNote": "تشالنجر ديب أعمق جزء معروف من المحيط.",
+      "visualHint": [
+        "🌊",
+        "⬇️"
+      ]
+    },
+    {
+      "id": "science-090",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما اسم الصخر الذي يتكون من فتات مترسب ومتماسك؟",
+      "answer": "الصخر الرسوبي.",
+      "hint": "قد يحوي أحافير.",
+      "sourceLabel": "USGS — دورة الصخور",
+      "sourceUrl": "https://www.usgs.gov/educational-resources/whats-new-weeks-9-12",
+      "sourceNote": "الصخور الرسوبية تتكون من رواسب متراكمة ومتماسكة.",
+      "visualHint": [
+        "🪨",
+        "🦴"
+      ]
+    },
+    {
+      "id": "science-091",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما نوع الصخور الناتج عن تحول صخور سابقة بالحرارة والضغط؟",
+      "answer": "الصخور المتحولة.",
+      "hint": "لم تنصهر كليًا أثناء التحول.",
+      "sourceLabel": "USGS — دورة الصخور",
+      "sourceUrl": "https://www.usgs.gov/educational-resources/whats-new-weeks-9-12",
+      "sourceNote": "الحرارة والضغط يغيران الصخور إلى متحولة.",
+      "visualHint": [
+        "🪨",
+        "🔥"
+      ]
+    },
+    {
+      "id": "science-092",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما العملية التي تتفكك فيها الصخور بفعل الماء والهواء وتغيرات الطقس؟",
+      "answer": "التجوية.",
+      "hint": "تسبق نقل الفتات بالتعرية.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — التجوية والتعرية",
+      "sourceUrl": "https://www.nps.gov/articles/000/weathering-erosion.htm",
+      "sourceNote": "يعرف المصدر التجوية بأنها تفكك الصخور بفعل عوامل التجوية؛ عُدّلت صياغة السؤال لتذكر عوامل متعددة بدل الإيحاء بأن تعرضًا واحدًا للجو وحده يحدد العملية.",
+      "visualHint": [
+        "🪨",
+        "🌧️"
+      ]
+    },
+    {
+      "id": "science-093",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما الجسيم الذي يحدد العدد الذري للعنصر؟",
+      "answer": "البروتون.",
+      "hint": "يوجد في النواة ويحمل شحنة موجبة.",
+      "sourceLabel": "Chemistry LibreTexts — العدد الذري",
+      "sourceUrl": "https://chem.libretexts.org/Courses/Saint_Marys_College_Notre_Dame_IN/CHEM_118_(Under_Construction)/CHEM_118_Textbook/02%3A_Atoms_and_Radioactivity/2.2_Elements_and_Atomic_Number",
+      "sourceNote": "عدد البروتونات هو العدد الذري.",
+      "visualHint": [
+        "⚛️",
+        "➕"
+      ]
+    },
+    {
+      "id": "science-094",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما الذي يفسر اختلاف الكتلة بين نظائر العنصر؟",
+      "answer": "اختلاف عدد النيوترونات.",
+      "hint": "عدد البروتونات متساوٍ فيها.",
+      "sourceLabel": "Chemistry LibreTexts — العدد الذري",
+      "sourceUrl": "https://chem.libretexts.org/Courses/Saint_Marys_College_Notre_Dame_IN/CHEM_118_(Under_Construction)/CHEM_118_Textbook/02%3A_Atoms_and_Radioactivity/2.2_Elements_and_Atomic_Number",
+      "sourceNote": "نظائر العنصر تختلف في عدد النيوترونات.",
+      "visualHint": [
+        "⚛️",
+        "⚖️"
+      ]
+    },
+    {
+      "id": "science-095",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "أين تحدث تفاعلات الضوء في البناء الضوئي؟",
+      "answer": "في أغشية الثايلاكويد.",
+      "hint": "ضمن البلاستيدة الخضراء.",
+      "sourceLabel": "National Geographic — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "التفاعلات المعتمدة على الضوء تقع في أغشية الثايلاكويد.",
+      "visualHint": [
+        "🍃",
+        "🔬"
+      ]
+    },
+    {
+      "id": "science-096",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما الغازان الداخلان في المعادلة الأساسية للبناء الضوئي؟",
+      "answer": "ثاني أكسيد الكربون والماء.",
+      "hint": "ينتج عنهما سكر وأكسجين بوجود الضوء.",
+      "sourceLabel": "National Geographic — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "النبات يأخذ CO2 والماء لصنع الغلوكوز والأكسجين.",
+      "visualHint": [
+        "🌿",
+        "💧"
+      ]
+    },
+    {
+      "id": "science-097",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما اسم دورة الماء التي لا تملك نقطة بداية ثابتة؟",
+      "answer": "الدورة الهيدرولوجية.",
+      "hint": "تصف حركة الماء بين الجو واليابسة والبحار.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "تصف الدورة مواقع الماء وحركته المستمرة.",
+      "visualHint": [
+        "🌍",
+        "🔄"
+      ]
+    },
+    {
+      "id": "science-098",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما العاملان الطبيعيان الرئيسيان المحركان لدورة الماء؟",
+      "answer": "طاقة الشمس والجاذبية.",
+      "hint": "الأولى تبخر، والثانية تسحب الماء لأسفل.",
+      "sourceLabel": "USGS — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان الماء بين مخازنه.",
+      "visualHint": [
+        "☀️",
+        "🍎"
+      ]
+    },
+    {
+      "id": "science-099",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "ما اسم الكوكبين المصنفين عملاقين جليديين؟",
+      "answer": "أورانوس ونبتون.",
+      "hint": "يقعان في المجموعة الخارجية.",
+      "sourceLabel": "ناسا — الكواكب",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceNote": "أورانوس ونبتون عملاقان جليديان.",
+      "visualHint": [
+        "🧊",
+        "🪐"
+      ]
+    },
+    {
+      "id": "science-100",
+      "categoryId": "science",
+      "difficulty": "challenge",
+      "question": "لماذا يبدو النبات أخضر للعين؟",
+      "answer": "لأن الكلوروفيل يعكس الضوء الأخضر.",
+      "hint": "يمتص أجزاء أخرى من الطيف المرئي.",
+      "sourceLabel": "National Geographic — البناء الضوئي",
+      "sourceUrl": "https://education.nationalgeographic.org/resource/photosynthesis/",
+      "sourceNote": "الكلوروفيل يعكس موجات الضوء الأخضر.",
+      "visualHint": [
+        "🍃",
+        "🌈"
+      ]
+    }
+  ]
+}

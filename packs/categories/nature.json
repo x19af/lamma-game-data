@@ -1,0 +1,1606 @@
+{
+  "id": "nature",
+  "title": "الطبيعة",
+  "questions": [
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "كيف تستطيع الخفافيش تحديد موضع الحشرات أثناء الطيران في الظلام؟",
+      "answer": "بتحديد الموقع بالصدى؛ تطلق أصواتًا فوق سمع الإنسان وتستقبل صداها.",
+      "hint": "تعتمد على أصوات لا نسمع معظمها وارتدادها عن الأجسام.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — تحديد الموقع بالصدى",
+      "sourceUrl": "https://www.nps.gov/subjects/bats/echolocation.htm",
+      "sourceNote": "تستخدم الخفافيش تحديد الموقع بالصدى للملاحة والعثور على فرائسها.",
+      "id": "nature-001",
+      "visualHint": [
+        "🦇",
+        "🔊",
+        "🌙"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كم قلبًا لدى الأخطبوط، وما وظيفة القلبين المرتبطين بالخياشيم؟",
+      "answer": "ثلاثة قلوب؛ يضخ القلبان الخيشوميان الدم إلى الخياشيم.",
+      "hint": "القلبان يؤديان عملًا مرتبطًا بالتنفس، والثالث يضخ الدم في الجسم.",
+      "sourceLabel": "مؤسسة سميثسونيان — المحيط",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+      "sourceNote": "لرأسيات الأرجل ثلاثة قلوب؛ يضخ القلبان الخيشوميان الدم عبر الخياشيم.",
+      "id": "nature-002",
+      "visualHint": [
+        "🐙",
+        "❤️",
+        "🫁"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما الصفة التي تمكّن أشجار المانغروف من العيش في البيئات الساحلية المالحة؟",
+      "answer": "تحمّل الملوحة.",
+      "hint": "تتعلق هذه الصفة بقدرتها على التعامل مع ملح الماء والتربة الساحلية.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — بيئة إيفرغليدز",
+      "sourceUrl": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-everglades-national-park",
+      "sourceNote": "تصف هيئة المسح الجيولوجي المانغروف بأنها أشجار تتحمل الملوحة.",
+      "id": "nature-003",
+      "visualHint": [
+        "🌳",
+        "🌊",
+        "🧂"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما الذي قد يطرده المرجان من أنسجته عند تعرضه لإجهاد حراري يسبب التبيّض؟",
+      "answer": "الطحالب التكافلية التي تعيش في أنسجته.",
+      "hint": "هذه الكائنات المجهرية تمنح المرجان لونه وتساعده غذائيًا.",
+      "sourceLabel": "NOAA — ما تبيّض المرجان؟",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/coral_bleach.html",
+      "sourceNote": "قد يدفع ارتفاع حرارة الماء المرجان إلى طرد الطحالب التكافلية من أنسجته.",
+      "id": "nature-004",
+      "visualHint": [
+        "🪸",
+        "🌡️",
+        "🦠"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما الأثر الذي تؤديه الأراضي الرطبة في ذروة مياه الفيضان؟",
+      "answer": "تخزن المياه وتطلقها ببطء، فتخفض ارتفاع ذروة الفيضان.",
+      "hint": "تشبّهها وكالة حماية البيئة بإسفنجة طبيعية.",
+      "sourceLabel": "وكالة حماية البيئة الأمريكية — أهمية الأراضي الرطبة",
+      "sourceUrl": "https://www.epa.gov/wetlands/why-are-wetlands-important",
+      "sourceNote": "تحتجز الأراضي الرطبة الماء وتطلقه ببطء، ما يخفض ذروة الفيضان.",
+      "id": "nature-005",
+      "visualHint": [
+        "🌾",
+        "💧",
+        "🧽"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "ما النسبة الدنيا تقريبًا من النباتات المزهرة التي تلقحها الحشرات والحيوانات؟",
+      "answer": "ما لا يقل عن 75٪.",
+      "hint": "النسبة تتجاوز النصف بوضوح، وتُذكر كحد أدنى.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقّحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "تذكر خدمة المتنزهات أن ما لا يقل عن 75٪ من النباتات المزهرة تلقحها الحشرات والحيوانات.",
+      "id": "nature-006",
+      "visualHint": [
+        "🌼",
+        "🐝",
+        "🔢"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "كم ذراعًا للأخطبوط؟",
+      "answer": "ثمانية أذرع.",
+      "hint": "من رأسيات الأرجل.",
+      "sourceLabel": "مؤسسة سميثسونيان — رأسيات الأرجل",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+      "sourceNote": "للأخطبوط ثمانية أذرع، ولرأسيات الأرجل ثلاثة قلوب؛ القلبان الخيشوميان يضخان الدم إلى الخياشيم.",
+      "id": "nature-007",
+      "visualHint": [
+        "🐙",
+        "🦑",
+        "8️⃣"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما لون دم الأخطبوط؟",
+      "answer": "أزرق.",
+      "hint": "ناقل الأكسجين فيه نحاسي.",
+      "sourceLabel": "مؤسسة سميثسونيان — رأسيات الأرجل",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+      "sourceNote": "للأخطبوط ثمانية أذرع، ولرأسيات الأرجل ثلاثة قلوب؛ القلبان الخيشوميان يضخان الدم إلى الخياشيم.",
+      "id": "nature-008",
+      "visualHint": [
+        "🐙",
+        "🩸",
+        "🔵"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "كيف يتحرك كثير من رأسيات الأرجل بسرعة؟",
+      "answer": "بالدفع النفاث عبر القمع.",
+      "hint": "يدفع الماء في اتجاه ويتحرك عكسه.",
+      "sourceLabel": "مؤسسة سميثسونيان — رأسيات الأرجل",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+      "sourceNote": "للأخطبوط ثمانية أذرع، ولرأسيات الأرجل ثلاثة قلوب؛ القلبان الخيشوميان يضخان الدم إلى الخياشيم.",
+      "id": "nature-009",
+      "visualHint": [
+        "🦑",
+        "💦",
+        "➡️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "هل المرجان نبات أم حيوان؟",
+      "answer": "حيوان.",
+      "hint": "يبني مستعمرات الشعاب.",
+      "sourceLabel": "NOAA — النظم البيئية للشعاب المرجانية",
+      "sourceUrl": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "sourceNote": "الشعاب من أكثر النظم تنوعًا، والمرجان حيوان يبني الشعاب.",
+      "id": "nature-010",
+      "visualHint": [
+        "🪸",
+        "🐠",
+        "🌊"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما الكائنات التي تبني الشعاب المرجانية؟",
+      "answer": "السلائل المرجانية.",
+      "hint": "حيوانات صغيرة قد تعيش بمستعمرات.",
+      "sourceLabel": "NOAA — النظم البيئية للشعاب المرجانية",
+      "sourceUrl": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "sourceNote": "الشعاب من أكثر النظم تنوعًا، والمرجان حيوان يبني الشعاب.",
+      "id": "nature-011",
+      "visualHint": [
+        "🪸",
+        "🔬",
+        "🏝️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "هل تعيش جميع أنواع المرجان في المياه الضحلة الدافئة؟",
+      "answer": "لا؛ بعضها يعيش في أعماق باردة ومظلمة.",
+      "hint": "تتنوع البيئات البحرية.",
+      "sourceLabel": "NOAA — النظم البيئية للشعاب المرجانية",
+      "sourceUrl": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "sourceNote": "الشعاب من أكثر النظم تنوعًا، والمرجان حيوان يبني الشعاب.",
+      "id": "nature-012",
+      "visualHint": [
+        "🪸",
+        "🌊",
+        "🌑"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما اسم تحول الماء السائل إلى بخار؟",
+      "answer": "التبخر.",
+      "hint": "تساعد الشمس على حدوثه.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-013",
+      "visualHint": [
+        "☀️",
+        "💧",
+        "♨️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما اسم تحول بخار الماء إلى قطرات سائلة؟",
+      "answer": "التكاثف.",
+      "hint": "يسبق تشكل قطرات السحب.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-014",
+      "visualHint": [
+        "☁️",
+        "💧",
+        "🌡️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما اسم الماء الساقط من السحب مطرًا أو ثلجًا؟",
+      "answer": "الهطول.",
+      "hint": "يشمل المطر والثلج والبرد.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-015",
+      "visualHint": [
+        "☁️",
+        "🌧️",
+        "❄️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما مصدر الطاقة الرئيس لدورة الماء؟",
+      "answer": "الشمس.",
+      "hint": "تسخن المسطحات المائية.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-016",
+      "visualHint": [
+        "☀️",
+        "🌊",
+        "♻️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما القوة التي تسحب الماء إلى أسفل على اليابسة؟",
+      "answer": "الجاذبية.",
+      "hint": "تحرك الماء نحو المنخفضات.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-017",
+      "visualHint": [
+        "💧",
+        "⬇️",
+        "🌍"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما اسم إطلاق النباتات الماء إلى الجو عبر الأوراق؟",
+      "answer": "النتح.",
+      "hint": "يخرج عبر مسام الأوراق.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-018",
+      "visualHint": [
+        "🌿",
+        "🍃",
+        "💨"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "مم تتكون السحب غالبًا؟",
+      "answer": "قطرات ماء دقيقة أو بلورات جليد.",
+      "hint": "ينشأ ذلك من تكاثف بخار الماء.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-019",
+      "visualHint": [
+        "☁️",
+        "💧",
+        "❄️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما اسم جريان الماء فوق سطح الأرض؟",
+      "answer": "الجريان السطحي.",
+      "hint": "يحدث بعد المطر أو ذوبان الثلج.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-020",
+      "visualHint": [
+        "🌧️",
+        "🏞️",
+        "➡️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما اسم نفاذ الماء من السطح إلى التربة؟",
+      "answer": "التسرّب.",
+      "hint": "ينفذ الماء إلى باطن الأرض.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-021",
+      "visualHint": [
+        "💧",
+        "🪨",
+        "⬇️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "في أي طور يوجد الماء في الثلج؟",
+      "answer": "الطور الصلب.",
+      "hint": "الماء متجمد.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-022",
+      "visualHint": [
+        "❄️",
+        "🧊",
+        "💧"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما العضو التنفسي الذي تضخ القلوب الخيشومية الدم عبره؟",
+      "answer": "الخياشيم.",
+      "hint": "تستخلص الأكسجين من الماء.",
+      "sourceLabel": "مؤسسة سميثسونيان — رأسيات الأرجل",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+      "sourceNote": "للأخطبوط ثمانية أذرع، ولرأسيات الأرجل ثلاثة قلوب؛ القلبان الخيشوميان يضخان الدم إلى الخياشيم.",
+      "id": "nature-023",
+      "visualHint": [
+        "🐟",
+        "🫁",
+        "💧"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما الذي تنقله الملقحات بين الأزهار؟",
+      "answer": "حبوب اللقاح.",
+      "hint": "تساعد على التكاثر النباتي.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "ينقل الملقح حبوب اللقاح؛ يساعد ذلك على الإخصاب وتكوين البذور والثمار.",
+      "id": "nature-024",
+      "visualHint": [
+        "🌸",
+        "🐝",
+        "🟡"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما الجزء من الزهرة الذي ينتج حبوب اللقاح؟",
+      "answer": "السداة.",
+      "hint": "الجزء الذكري في الزهرة.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "ينقل الملقح حبوب اللقاح؛ يساعد ذلك على الإخصاب وتكوين البذور والثمار.",
+      "id": "nature-025",
+      "visualHint": [
+        "🌼",
+        "🟡",
+        "🌱"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما الذي يتكون غالبًا بعد إخصاب مبيض الزهرة؟",
+      "answer": "ثمرة تحتوي بذورًا.",
+      "hint": "تحمي البذور أو تساعد على نشرها.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "ينقل الملقح حبوب اللقاح؛ يساعد ذلك على الإخصاب وتكوين البذور والثمار.",
+      "id": "nature-026",
+      "visualHint": [
+        "🌸",
+        "🍎",
+        "🌰"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "اذكر حيوانًا ثدييًا يمكنه تلقيح الأزهار.",
+      "answer": "الخفاش.",
+      "hint": "يبحث بعضه عن الرحيق ليلًا.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "ينقل الملقح حبوب اللقاح؛ يساعد ذلك على الإخصاب وتكوين البذور والثمار.",
+      "id": "nature-027",
+      "visualHint": [
+        "🦇",
+        "🌺",
+        "🌙"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "هل تعتمد كل النباتات على الحيوانات لنقل اللقاح؟",
+      "answer": "لا؛ بعضها يلقح نفسه أو يستخدم الرياح أو الماء.",
+      "hint": "الحيوانات ليست الوسيلة الوحيدة.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "ينقل الملقح حبوب اللقاح؛ يساعد ذلك على الإخصاب وتكوين البذور والثمار.",
+      "id": "nature-028",
+      "visualHint": [
+        "🌬️",
+        "💧",
+        "🌼"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما فائدة الرحيق للعديد من الملقحات؟",
+      "answer": "مصدر غذاء يجذبها إلى الأزهار.",
+      "hint": "سائل حلو تنتجه أزهار كثيرة.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "ينقل الملقح حبوب اللقاح؛ يساعد ذلك على الإخصاب وتكوين البذور والثمار.",
+      "id": "nature-029",
+      "visualHint": [
+        "🌺",
+        "🍯",
+        "🐝"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "كيف تصل حبوب اللقاح إلى زهرة أخرى بواسطة حشرة؟",
+      "answer": "تلتصق بجسمها ثم تنتقل عند زيارتها زهرة أخرى.",
+      "hint": "قد يحدث ذلك عرضًا.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "ينقل الملقح حبوب اللقاح؛ يساعد ذلك على الإخصاب وتكوين البذور والثمار.",
+      "id": "nature-030",
+      "visualHint": [
+        "🐝",
+        "🌼",
+        "🟡"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما الصفة التي تساعد المانغروف على العيش في السواحل المالحة؟",
+      "answer": "تحمل الملوحة.",
+      "hint": "تتكيف مع الماء والتربة الساحليين.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — بيئة إيفرغليدز",
+      "sourceUrl": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-everglades-national-park",
+      "sourceNote": "المانغروف أشجار متحملة للملوحة وجذورها تمتص طاقة الأمواج.",
+      "id": "nature-031",
+      "visualHint": [
+        "🌳",
+        "🌊",
+        "🧂"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "كيف تسهم جذور المانغروف في حماية الساحل؟",
+      "answer": "تمتص جزءًا من طاقة الأمواج.",
+      "hint": "تعمل البنية الجذرية حاجزًا طبيعيًا.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — بيئة إيفرغليدز",
+      "sourceUrl": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-everglades-national-park",
+      "sourceNote": "المانغروف أشجار متحملة للملوحة وجذورها تمتص طاقة الأمواج.",
+      "id": "nature-032",
+      "visualHint": [
+        "🌿",
+        "🌊",
+        "🌬️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما الدور البيئي للمانغروف تجاه الكربون؟",
+      "answer": "تعمل مخزنًا للكربون.",
+      "hint": "تزيل ثاني أكسيد الكربون من الجو.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — بيئة إيفرغليدز",
+      "sourceUrl": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-everglades-national-park",
+      "sourceNote": "المانغروف أشجار متحملة للملوحة وجذورها تمتص طاقة الأمواج.",
+      "id": "nature-033",
+      "visualHint": [
+        "🌳",
+        "🌍",
+        "🌫️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "لماذا قد يبهت المرجان عند الإجهاد الحراري؟",
+      "answer": "قد يطرد الطحالب التكافلية من أنسجته.",
+      "hint": "تعيش الطحالب المجهرية داخله.",
+      "sourceLabel": "NOAA — النظم البيئية للشعاب المرجانية",
+      "sourceUrl": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "sourceNote": "الشعاب من أكثر النظم تنوعًا، والمرجان حيوان يبني الشعاب.",
+      "id": "nature-034",
+      "visualHint": [
+        "🪸",
+        "🌡️",
+        "🦠"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما الذي يجعل الشعاب موطنًا مهمًا لكائنات كثيرة؟",
+      "answer": "تنوع موائلها واحتضانها أنواعًا عديدة.",
+      "hint": "من أكثر النظم تنوعًا.",
+      "sourceLabel": "NOAA — النظم البيئية للشعاب المرجانية",
+      "sourceUrl": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "sourceNote": "الشعاب من أكثر النظم تنوعًا، والمرجان حيوان يبني الشعاب.",
+      "id": "nature-035",
+      "visualHint": [
+        "🪸",
+        "🐠",
+        "🐟"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما الأثر الذي تؤديه الأراضي الرطبة عند الفيضان؟",
+      "answer": "تخزن الماء وتطلقه ببطء.",
+      "hint": "تعمل كإسفنجة طبيعية.",
+      "sourceLabel": "وكالة حماية البيئة الأمريكية — أهمية الأراضي الرطبة",
+      "sourceUrl": "https://www.epa.gov/wetlands/why-are-wetlands-important",
+      "sourceNote": "تخزن الأراضي الرطبة مياه الفيضان وتطلقها ببطء.",
+      "id": "nature-036",
+      "visualHint": [
+        "🌾",
+        "💧",
+        "🧽"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "أين يوجد الماء في الخزان الجوفي؟",
+      "answer": "في شقوق ومسام الصخور.",
+      "hint": "ليس بالضرورة بحيرة مفتوحة.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-037",
+      "visualHint": [
+        "🪨",
+        "💧",
+        "🕳️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما المسارات الممكنة للماء بعد هطوله على اليابسة؟",
+      "answer": "قد يتبخر أو يتسرب أو يجري إلى الأنهار.",
+      "hint": "له مسارات متعددة.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-038",
+      "visualHint": [
+        "🌧️",
+        "🌊",
+        "🌱"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما مصدر معظم بخار الماء في الغلاف الجوي؟",
+      "answer": "تبخر المياه من البحار والمحيطات والمسطحات.",
+      "hint": "النتح يضيف أيضًا بخارًا.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-039",
+      "visualHint": [
+        "🌊",
+        "☀️",
+        "💨"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "كيف تتشكل السحب؟",
+      "answer": "يتكاثف بخار الماء في الجو إلى قطرات صغيرة.",
+      "hint": "يحدث عند برودة الهواء الرطب.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-040",
+      "visualHint": [
+        "☁️",
+        "💧",
+        "❄️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما الذي ينقل ماء الجريان السطحي إلى الأنهار؟",
+      "answer": "حركة الماء فوق سطح الأرض نحو المجاري.",
+      "hint": "قد يتبع المطر أو ذوبان الثلج.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-041",
+      "visualHint": [
+        "🌧️",
+        "🏞️",
+        "➡️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "كيف ينشأ الرعد؟",
+      "answer": "يسخن البرق الهواء بسرعة فتتولد موجة صوتية.",
+      "hint": "الصوت ينتج عن تمدد الهواء.",
+      "sourceLabel": "هيئة الأرصاد الجوية الوطنية — أخطار العواصف الرعدية",
+      "sourceUrl": "https://www.weather.gov/key/tstmhazards",
+      "sourceNote": "البرق يحدث مع جميع العواصف الرعدية، وتسخين الهواء السريع يسبب موجة الصوت المعروفة بالرعد.",
+      "id": "nature-042",
+      "visualHint": [
+        "⚡",
+        "🌡️",
+        "🔊"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "هل تنتج جميع العواصف الرعدية برقًا؟",
+      "answer": "نعم.",
+      "hint": "البرق يحدث مع كل عاصفة رعدية.",
+      "sourceLabel": "هيئة الأرصاد الجوية الوطنية — أخطار العواصف الرعدية",
+      "sourceUrl": "https://www.weather.gov/key/tstmhazards",
+      "sourceNote": "البرق يحدث مع جميع العواصف الرعدية، وتسخين الهواء السريع يسبب موجة الصوت المعروفة بالرعد.",
+      "id": "nature-043",
+      "visualHint": [
+        "⛈️",
+        "⚡",
+        "☁️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "ما العناصر الثلاثة اللازمة لتكوّن عاصفة رعدية؟",
+      "answer": "الرطوبة والهواء غير المستقر وآلية رفع.",
+      "hint": "الجبهة الباردة مثال لآلية الرفع.",
+      "sourceLabel": "هيئة الأرصاد الجوية الوطنية — أخطار العواصف الرعدية",
+      "sourceUrl": "https://www.weather.gov/key/tstmhazards",
+      "sourceNote": "البرق يحدث مع جميع العواصف الرعدية، وتسخين الهواء السريع يسبب موجة الصوت المعروفة بالرعد.",
+      "id": "nature-044",
+      "visualHint": [
+        "💧",
+        "🌬️",
+        "⬆️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "easy",
+      "question": "هل يضرب البرق أحيانًا بعيدًا عن المطر؟",
+      "answer": "نعم، قد يصل إلى مناطق بعيدة عن المطر الغزير.",
+      "hint": "ليس شرطًا أن يهطل المطر في موضع الضربة.",
+      "sourceLabel": "هيئة الأرصاد الجوية الوطنية — أخطار العواصف الرعدية",
+      "sourceUrl": "https://www.weather.gov/key/tstmhazards",
+      "sourceNote": "البرق يحدث مع جميع العواصف الرعدية، وتسخين الهواء السريع يسبب موجة الصوت المعروفة بالرعد.",
+      "id": "nature-045",
+      "visualHint": [
+        "⚡",
+        "🌧️",
+        "🌍"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف تنجو بعض الحشرات من برد الشتاء؟",
+      "answer": "بالهجرة أو الاختباء أو السكون في مراحل حياتية مختلفة.",
+      "hint": "تختلف الاستراتيجية حسب النوع.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-046",
+      "visualHint": [
+        "🐛",
+        "❄️",
+        "🍂"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما المادة التي تعمل كمضاد تجمد طبيعي لدى بعض اليرقات؟",
+      "answer": "الغليسرول.",
+      "hint": "تساعد على مقاومة البرد.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-047",
+      "visualHint": [
+        "🐛",
+        "🧪",
+        "❄️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "أين تختبئ بعض الحشرات البالغة شتاءً؟",
+      "answer": "في تجاويف الأشجار أو تحت الأوراق والصخور.",
+      "hint": "تبحث عن مأوى يحميها.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-048",
+      "visualHint": [
+        "🐞",
+        "🌳",
+        "🍂"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما اسم طور حياة الحشرة السابق للعذراء؟",
+      "answer": "اليرقة.",
+      "hint": "يأتي بعد البيضة.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-049",
+      "visualHint": [
+        "🥚",
+        "🐛",
+        "🦋"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما الذي تفعله بعض الحشرات لتفادي برد الشتاء القارس؟",
+      "answer": "تهاجر إلى مناطق أدفأ.",
+      "hint": "الفراشة الملكية مثال مشهور.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-050",
+      "visualHint": [
+        "🦋",
+        "🌍",
+        "☀️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف تحافظ نحل العسل على دفء الخلية؟",
+      "answer": "تتجمع وتولد حرارة بتحريك عضلات الأجنحة.",
+      "hint": "تتكتل في الطقس البارد.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-051",
+      "visualHint": [
+        "🐝",
+        "🐝",
+        "❄️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما الذي تفعله بعض الحشرات شتاءً في مرحلة البيض؟",
+      "answer": "تظل البيوض حية حتى تحسن الظروف.",
+      "hint": "مثالها بعض أنواع فرس النبي.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-052",
+      "visualHint": [
+        "🥚",
+        "🌿",
+        "⏳"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما الفرق بين التلقيح والإخصاب؟",
+      "answer": "التلقيح نقل حبوب اللقاح، والإخصاب اتحاد الخلايا الجنسية.",
+      "hint": "الأول يسبق الثاني.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "ينقل الملقح حبوب اللقاح؛ يساعد ذلك على الإخصاب وتكوين البذور والثمار.",
+      "id": "nature-053",
+      "visualHint": [
+        "🌼",
+        "🟡",
+        "🌱"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما العلاقة التكافلية التي تسهم في لون المرجان؟",
+      "answer": "علاقة بين المرجان وطحالب مجهرية تعيش في أنسجته.",
+      "hint": "قد يطردها المرجان تحت الإجهاد.",
+      "sourceLabel": "NOAA — النظم البيئية للشعاب المرجانية",
+      "sourceUrl": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "sourceNote": "الشعاب من أكثر النظم تنوعًا، والمرجان حيوان يبني الشعاب.",
+      "id": "nature-054",
+      "visualHint": [
+        "🪸",
+        "🦠",
+        "🌈"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "هل موت المرجان حتمي بمجرد حدوث التبيّض؟",
+      "answer": "لا؛ التبيّض علامة إجهاد وقد يتعافى إذا تحسنت الظروف.",
+      "hint": "فقد الطحالب لا يعني الموت الفوري.",
+      "sourceLabel": "NOAA — النظم البيئية للشعاب المرجانية",
+      "sourceUrl": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "sourceNote": "الشعاب من أكثر النظم تنوعًا، والمرجان حيوان يبني الشعاب.",
+      "id": "nature-055",
+      "visualHint": [
+        "🪸",
+        "🌡️",
+        "🌱"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف تخفف جذور المانغروف أثر العواصف؟",
+      "answer": "تبدد بعض طاقة الأمواج قبل وصولها لليابسة.",
+      "hint": "تركيب الجذور كثيف.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — بيئة إيفرغليدز",
+      "sourceUrl": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-everglades-national-park",
+      "sourceNote": "المانغروف أشجار متحملة للملوحة وجذورها تمتص طاقة الأمواج.",
+      "id": "nature-056",
+      "visualHint": [
+        "🌳",
+        "🌊",
+        "🌬️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما الذي يقود حركة الماء بين خزاناته الطبيعية؟",
+      "answer": "طاقة الشمس والجاذبية.",
+      "hint": "الشمس تسبب التبخر والجاذبية تحرك الماء لأسفل.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-057",
+      "visualHint": [
+        "☀️",
+        "💧",
+        "⬇️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف يعود بخار الماء إلى سطح الأرض؟",
+      "answer": "يتكاثف في السحب ثم يهطل.",
+      "hint": "قد يكون مطرًا أو ثلجًا.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-058",
+      "visualHint": [
+        "☁️",
+        "🌧️",
+        "❄️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "لماذا تهطل قطرات المطر بعد تجمعها في السحب؟",
+      "answer": "تكبر حتى تصبح ثقيلة فتسقط بفعل الجاذبية.",
+      "hint": "يتحول بخار الماء أولًا إلى قطرات.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-059",
+      "visualHint": [
+        "☁️",
+        "💧",
+        "⬇️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف يختلف التبخر عن النتح؟",
+      "answer": "التبخر من الأسطح؛ والنتح إطلاق النبات للماء.",
+      "hint": "كلاهما ينقل الماء إلى الجو.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-060",
+      "visualHint": [
+        "🌊",
+        "🌿",
+        "💨"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما اسم تحول الثلج مباشرة إلى بخار؟",
+      "answer": "التسامي.",
+      "hint": "يتجاوز الحالة السائلة.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-061",
+      "visualHint": [
+        "❄️",
+        "💨",
+        "🌡️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف تسهم النباتات في رطوبة الهواء؟",
+      "answer": "تمتص الماء ثم تطلق جزءًا منه بالنتح.",
+      "hint": "يخرج بخار الماء من الأوراق.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-062",
+      "visualHint": [
+        "🌱",
+        "🍃",
+        "💨"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما اسم الماء الذي يتسرب ويعيد ملء الخزانات الجوفية؟",
+      "answer": "تغذية المياه الجوفية.",
+      "hint": "ينفذ الماء إلى باطن الأرض.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-063",
+      "visualHint": [
+        "🌧️",
+        "🪨",
+        "⬇️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف يصل الماء الجوفي إلى سطح الأرض أحيانًا؟",
+      "answer": "قد يتدفق إلى نبع أو نهر.",
+      "hint": "تصريف طبيعي للمياه الجوفية.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-064",
+      "visualHint": [
+        "💧",
+        "⛰️",
+        "🌱"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف يساهم ذوبان الثلوج في تغذية الأنهار؟",
+      "answer": "يتحول إلى ماء يجري أو يتسرب إلى الأرض.",
+      "hint": "مصدر موسمي للماء.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-065",
+      "visualHint": [
+        "❄️",
+        "🌊",
+        "🏞️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما الذي يسبب البرق داخل العاصفة؟",
+      "answer": "انفصال الشحنات الكهربائية ثم تفريغها.",
+      "hint": "حركة الهواء والماء والجليد تسهم في فصلها.",
+      "sourceLabel": "هيئة الأرصاد الجوية الوطنية — أخطار العواصف الرعدية",
+      "sourceUrl": "https://www.weather.gov/key/tstmhazards",
+      "sourceNote": "البرق يحدث مع جميع العواصف الرعدية، وتسخين الهواء السريع يسبب موجة الصوت المعروفة بالرعد.",
+      "id": "nature-066",
+      "visualHint": [
+        "⛈️",
+        "⚡",
+        "🌬️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "لماذا لا تحمي الإطارات المطاطية السيارة من البرق؟",
+      "answer": "الحماية لا تأتي من المطاط؛ هيكل السيارة المعدني يوفر حماية أكبر.",
+      "hint": "المسار المعدني يحيط بالمقصورة.",
+      "sourceLabel": "هيئة الأرصاد الجوية الوطنية — أخطار العواصف الرعدية",
+      "sourceUrl": "https://www.weather.gov/key/tstmhazards",
+      "sourceNote": "البرق يحدث مع جميع العواصف الرعدية، وتسخين الهواء السريع يسبب موجة الصوت المعروفة بالرعد.",
+      "id": "nature-067",
+      "visualHint": [
+        "🚗",
+        "⚡",
+        "🛡️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما المقصود بالبرد في الطقس؟",
+      "answer": "قطع جليد تسقط من السحب.",
+      "hint": "قد يصاحب العواصف الرعدية.",
+      "sourceLabel": "هيئة الأرصاد الجوية الوطنية — أخطار العواصف الرعدية",
+      "sourceUrl": "https://www.weather.gov/key/tstmhazards",
+      "sourceNote": "البرق يحدث مع جميع العواصف الرعدية، وتسخين الهواء السريع يسبب موجة الصوت المعروفة بالرعد.",
+      "id": "nature-068",
+      "visualHint": [
+        "☁️",
+        "🧊",
+        "🌨️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف تتجنب الحشرات الشتاء عبر مرحلة العذراء؟",
+      "answer": "تبقى عذراء خاملة ثم تخرج بالغة في الربيع.",
+      "hint": "مرحلة انتقالية في دورة حياة الحشرة.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-069",
+      "visualHint": [
+        "🐛",
+        "🦋",
+        "🌱"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما اسم السكون الموسمي الذي يوقف نمو بعض الحشرات مؤقتًا؟",
+      "answer": "الدياپوز أو السكون الشتوي.",
+      "hint": "تتوقف أنشطة النمو مؤقتًا.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-070",
+      "visualHint": [
+        "🐞",
+        "❄️",
+        "⏸️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف يساعد الغطاء الثلجي بعض الحشرات على النجاة؟",
+      "answer": "يعزل التربة ويحافظ على حرارة أكثر استقرارًا.",
+      "hint": "يوفر موئلًا شتويًا.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-071",
+      "visualHint": [
+        "❄️",
+        "🌱",
+        "🧣"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما دور الجريان السطحي في دورة الماء؟",
+      "answer": "ينقل الماء إلى الجداول والأنهار والمسطحات.",
+      "hint": "يجري فوق اليابسة.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-072",
+      "visualHint": [
+        "🌧️",
+        "🏞️",
+        "🌊"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "لماذا قد يزداد الجريان السطحي بعد المطر؟",
+      "answer": "إذا زادت المياه على قدرة التربة على امتصاصها.",
+      "hint": "يتحرك الماء الزائد فوق السطح.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-073",
+      "visualHint": [
+        "🌧️",
+        "🪨",
+        "🌊"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما فائدة الشعاب المرجانية للحياة البحرية؟",
+      "answer": "توفر موائل لأنواع بحرية كثيرة.",
+      "hint": "هي نظم عالية التنوع.",
+      "sourceLabel": "NOAA — النظم البيئية للشعاب المرجانية",
+      "sourceUrl": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "sourceNote": "الشعاب من أكثر النظم تنوعًا، والمرجان حيوان يبني الشعاب.",
+      "id": "nature-074",
+      "visualHint": [
+        "🪸",
+        "🐠",
+        "🏠"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما الخاصية التي تجعل دم رأسيات الأرجل أزرق؟",
+      "answer": "يعتمد ناقل الأكسجين فيه على النحاس.",
+      "hint": "يختلف عن الهيموغلوبين المحتوي على الحديد.",
+      "sourceLabel": "مؤسسة سميثسونيان — رأسيات الأرجل",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+      "sourceNote": "للأخطبوط ثمانية أذرع، ولرأسيات الأرجل ثلاثة قلوب؛ القلبان الخيشوميان يضخان الدم إلى الخياشيم.",
+      "id": "nature-075",
+      "visualHint": [
+        "🐙",
+        "🩸",
+        "🪙"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف تستخدم الأخطبوطات أذرعها بعيدًا عن السباحة؟",
+      "answer": "للمشي والتعامل مع الأشياء.",
+      "hint": "تستعمل الممصات في الإمساك.",
+      "sourceLabel": "مؤسسة سميثسونيان — رأسيات الأرجل",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+      "sourceNote": "للأخطبوط ثمانية أذرع، ولرأسيات الأرجل ثلاثة قلوب؛ القلبان الخيشوميان يضخان الدم إلى الخياشيم.",
+      "id": "nature-076",
+      "visualHint": [
+        "🐙",
+        "🦶",
+        "🫧"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما وظيفة القمع لدى رأسيات الأرجل؟",
+      "answer": "إخراج الماء لتوليد الدفع.",
+      "hint": "يرتبط بالحركة النفاثة.",
+      "sourceLabel": "مؤسسة سميثسونيان — رأسيات الأرجل",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+      "sourceNote": "للأخطبوط ثمانية أذرع، ولرأسيات الأرجل ثلاثة قلوب؛ القلبان الخيشوميان يضخان الدم إلى الخياشيم.",
+      "id": "nature-077",
+      "visualHint": [
+        "🦑",
+        "💦",
+        "➡️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "لماذا لا تكون المياه الجوفية عادة بحيرة جوفية واسعة؟",
+      "answer": "لأنها تشغل مسامًا وشقوقًا دقيقة في الصخور.",
+      "hint": "تنتشر بين المواد تحت السطح.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-078",
+      "visualHint": [
+        "🪨",
+        "💧",
+        "🔬"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "ما مسارات عودة المطر إلى المحيط بعد سقوطه على اليابسة؟",
+      "answer": "الجريان في الأنهار أو التسرب ثم التصريف.",
+      "hint": "الماء يواصل دورته.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-079",
+      "visualHint": [
+        "🌧️",
+        "🏞️",
+        "🌊"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "كيف تخفف الأراضي الرطبة ارتفاع ذروة الفيضان؟",
+      "answer": "تحتجز الماء مؤقتًا وتطلقه تدريجيًا.",
+      "hint": "تبطئ التدفق.",
+      "sourceLabel": "وكالة حماية البيئة الأمريكية — أهمية الأراضي الرطبة",
+      "sourceUrl": "https://www.epa.gov/wetlands/why-are-wetlands-important",
+      "sourceNote": "تخزن الأراضي الرطبة مياه الفيضان وتطلقها ببطء.",
+      "id": "nature-080",
+      "visualHint": [
+        "🌾",
+        "💧",
+        "🧽"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "medium",
+      "question": "لماذا تعد الشعاب موائل متنوعة؟",
+      "answer": "تحتوي بنى مختلفة توفر مأوى وغذاء لكائنات متعددة.",
+      "hint": "تدعم أنواعًا كثيرة.",
+      "sourceLabel": "NOAA — النظم البيئية للشعاب المرجانية",
+      "sourceUrl": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "sourceNote": "الشعاب من أكثر النظم تنوعًا، والمرجان حيوان يبني الشعاب.",
+      "id": "nature-081",
+      "visualHint": [
+        "🪸",
+        "🐠",
+        "🪨"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "كيف قد تساهم المانغروف في خفض ثاني أكسيد الكربون الجوي؟",
+      "answer": "تخزن الكربون في النبات والرواسب الساحلية.",
+      "hint": "تعمل كمصرف للكربون.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — بيئة إيفرغليدز",
+      "sourceUrl": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-everglades-national-park",
+      "sourceNote": "المانغروف أشجار متحملة للملوحة وجذورها تمتص طاقة الأمواج.",
+      "id": "nature-082",
+      "visualHint": [
+        "🌳",
+        "🌱",
+        "🌍"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "ما الفرق البيئي بين المرجان الضحل والعميق؟",
+      "answer": "بعضه يعيش دافئًا وضحلًا وبعضه باردًا عميقًا.",
+      "hint": "توجد أنواع مرجان في الأعماق.",
+      "sourceLabel": "NOAA — النظم البيئية للشعاب المرجانية",
+      "sourceUrl": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+      "sourceNote": "الشعاب من أكثر النظم تنوعًا، والمرجان حيوان يبني الشعاب.",
+      "id": "nature-083",
+      "visualHint": [
+        "🪸",
+        "🌊",
+        "🌑"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "ما فائدة حبوب اللقاح للنبات؟",
+      "answer": "تحمل الخلايا الذكرية اللازمة لتكاثره.",
+      "hint": "ينقلها الملقح أو الرياح أو الماء.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "ينقل الملقح حبوب اللقاح؛ يساعد ذلك على الإخصاب وتكوين البذور والثمار.",
+      "id": "nature-084",
+      "visualHint": [
+        "🌼",
+        "🟡",
+        "🌱"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "كيف تساعد الملقحات في إنتاج غذاء الإنسان؟",
+      "answer": "تسهم في تكوين بذور وثمار ومحاصيل.",
+      "hint": "تزور الأزهار وتنقل حبوب اللقاح.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "ينقل الملقح حبوب اللقاح؛ يساعد ذلك على الإخصاب وتكوين البذور والثمار.",
+      "id": "nature-085",
+      "visualHint": [
+        "🐝",
+        "🌸",
+        "🍎"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "ما العلاقة بين البرق والرعد؟",
+      "answer": "الرعد صوت ينتج من التسخين السريع للهواء بفعل البرق.",
+      "hint": "البرق يسبق الصوت عادة في وصوله.",
+      "sourceLabel": "هيئة الأرصاد الجوية الوطنية — أخطار العواصف الرعدية",
+      "sourceUrl": "https://www.weather.gov/key/tstmhazards",
+      "sourceNote": "البرق يحدث مع جميع العواصف الرعدية، وتسخين الهواء السريع يسبب موجة الصوت المعروفة بالرعد.",
+      "id": "nature-086",
+      "visualHint": [
+        "⚡",
+        "🔊",
+        "⛈️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "لماذا تتكتل نحل العسل شتاءً؟",
+      "answer": "للاحتفاظ بحرارة الخلية وإنتاجها.",
+      "hint": "تحرك عضلات أجنحتها.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-087",
+      "visualHint": [
+        "🐝",
+        "❄️",
+        "🔥"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "كيف تختلف استراتيجية حشرة مهاجرة عن حشرة ساكنة؟",
+      "answer": "المهاجرة تنتقل لمناخ أدفأ، والساكنة تختبئ أو تدخل طور سكون.",
+      "hint": "كلاهما يتجاوز البرد.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-088",
+      "visualHint": [
+        "🦋",
+        "❄️",
+        "🌿"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "ما الظاهرة التي تنقل الماء من الثلج مباشرة للجو؟",
+      "answer": "التسامي.",
+      "hint": "انتقال من الصلب إلى الغاز.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-089",
+      "visualHint": [
+        "❄️",
+        "💨",
+        "🌡️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "ما القوى التي تعيد قطرات السحب إلى الأرض؟",
+      "answer": "الجاذبية بعد تكون الهطول.",
+      "hint": "تسحب الماء إلى أسفل.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-090",
+      "visualHint": [
+        "☁️",
+        "🌧️",
+        "⬇️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "كيف تسهم الجذور الساحلية في الحد من أثر الأمواج؟",
+      "answer": "تمتص بعض طاقتها وتخفف اندفاعها.",
+      "hint": "جذور المانغروف متينة.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — بيئة إيفرغليدز",
+      "sourceUrl": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-everglades-national-park",
+      "sourceNote": "المانغروف أشجار متحملة للملوحة وجذورها تمتص طاقة الأمواج.",
+      "id": "nature-091",
+      "visualHint": [
+        "🌳",
+        "🌊",
+        "🌬️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "أين يتجه الماء الجوفي أثناء حركته تحت السطح؟",
+      "answer": "يتحرك عبر الخزانات والشقوق نحو مناطق التصريف.",
+      "hint": "قد يعود إلى الأنهار أو الينابيع.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-092",
+      "visualHint": [
+        "💧",
+        "🪨",
+        "♨️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "ما مصدر بعض بخار الماء فوق اليابسة غير التبخر؟",
+      "answer": "النتح من النباتات.",
+      "hint": "تطلقه الأوراق إلى الجو.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-093",
+      "visualHint": [
+        "🌿",
+        "🍃",
+        "💨"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "ما الذي يحول بخار الماء إلى قطرات سحب؟",
+      "answer": "تبريد الهواء الرطب وحدوث التكاثف.",
+      "hint": "الغاز يتحول إلى سائل.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — دورة الماء",
+      "sourceUrl": "https://www.usgs.gov/water-science-school/water-cycle",
+      "sourceNote": "الشمس والجاذبية تحركان دورة الماء، وتشمل التبخر والتكاثف والهطول والجريان والتسرب.",
+      "id": "nature-094",
+      "visualHint": [
+        "☁️",
+        "💧",
+        "🌡️"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "ما دور البحار في دورة الماء العالمية؟",
+      "answer": "تعد مخزنًا كبيرًا للماء ومصدرًا رئيسًا للتبخر.",
+      "hint": "تغطي معظم سطح الأرض.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-095",
+      "visualHint": [
+        "🌊",
+        "☀️",
+        "💨"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "كيف تنقل الحشرات الملقحة اللقاح دون قصد؟",
+      "answer": "يلتصق بجسمها وهي تتغذى أو تهبط على الزهرة.",
+      "hint": "تحمله إلى زهرة تزورها لاحقًا.",
+      "sourceLabel": "خدمة المتنزهات الوطنية الأمريكية — الملقحات",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+      "sourceNote": "ينقل الملقح حبوب اللقاح؛ يساعد ذلك على الإخصاب وتكوين البذور والثمار.",
+      "id": "nature-096",
+      "visualHint": [
+        "🐝",
+        "🌸",
+        "🟡"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "ما اسم الحالة التي تقضي فيها بعض الحشرات الشتاء كحشرة بالغة؟",
+      "answer": "البيات أو السكون الشتوي.",
+      "hint": "تختبئ في مواضع محمية.",
+      "sourceLabel": "متحف سميثسونيان الوطني للتاريخ الطبيعي — الحشرات في الشتاء",
+      "sourceUrl": "https://www.si.edu/spotlight/buginfo/winter",
+      "sourceNote": "تنجو حشرات شتاءً بالهجرة أو البيات أو مراحل اليرقة والبيضة والعذراء.",
+      "id": "nature-097",
+      "visualHint": [
+        "🐞",
+        "🍂",
+        "🪵"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "ما مصدر الأكسجين الذي يحمله دم الأخطبوط؟",
+      "answer": "يمر عبر الخياشيم من الماء.",
+      "hint": "القلبان الخيشوميان يضخان الدم إليها.",
+      "sourceLabel": "مؤسسة سميثسونيان — رأسيات الأرجل",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+      "sourceNote": "للأخطبوط ثمانية أذرع، ولرأسيات الأرجل ثلاثة قلوب؛ القلبان الخيشوميان يضخان الدم إلى الخياشيم.",
+      "id": "nature-098",
+      "visualHint": [
+        "🐙",
+        "🫁",
+        "💧"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "كيف تتكون الأمطار من بخار الماء؟",
+      "answer": "يتكاثف البخار إلى قطرات تكبر ثم تهطل.",
+      "hint": "تتشكل السحب أولًا.",
+      "sourceLabel": "مرصد الأرض التابع لناسا — دورة الماء",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+      "sourceNote": "تطلق النباتات بخار الماء بالنتح، ويتكاثف البخار في الهواء مكونًا قطرات السحب.",
+      "id": "nature-099",
+      "visualHint": [
+        "☁️",
+        "🌧️",
+        "💧"
+      ]
+    },
+    {
+      "categoryId": "nature",
+      "difficulty": "challenge",
+      "question": "لماذا تفيد المانغروف التنوع الحيوي الساحلي؟",
+      "answer": "توفر موائل ساحلية وتدعم كائنات متعددة.",
+      "hint": "نظامها بين اليابسة والبحر.",
+      "sourceLabel": "هيئة المسح الجيولوجي الأمريكية — بيئة إيفرغليدز",
+      "sourceUrl": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-everglades-national-park",
+      "sourceNote": "المانغروف أشجار متحملة للملوحة وجذورها تمتص طاقة الأمواج.",
+      "id": "nature-100",
+      "visualHint": [
+        "🌳",
+        "🌊",
+        "🐟"
+      ]
+    }
+  ]
+}
